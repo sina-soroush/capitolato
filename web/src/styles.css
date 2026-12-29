@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/standard.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #ffffff;
+  --color-tint: rgb(35 71 184 / 0.07);
+  --color-rule: #cfdcea;
+  --color-margin: #9db8d6;
+  --color-ink: #17233a;
+  --color-soft: #53627a;
+  --color-pencil: #2347b8;
+  --color-red: #c0272d;
+}
+
+:root {
+  --left: 4rem;
+  --right: 0rem;
+
+  @variant md {
+    --left: 9rem;
+    --right: 11rem;
+  }
+
+  @variant xl {
+    --left: 14rem;
+    --right: 15rem;
+  }
+}
+
+.dark {
+  --color-paper: #121a2e;
+  --color-tint: rgb(148 181 255 / 0.1);
+  --color-rule: #28344f;
+  --color-margin: #40567f;
+  --color-ink: #e6ecf7;
+  --color-soft: #a3b2cc;
+  --color-pencil: #94b5ff;
+  --color-red: #ff9189;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-pencil);
+    outline-offset: 2px;
+  }
+}
+
+/* A sheet of ruled paper: one line at the left margin and, where there is room, one at the right. */
+@utility sheet {
+  --line: linear-gradient(var(--color-margin), var(--color-margin)) no-repeat;
+
+  min-height: 100svh;
+  background: var(--line) var(--left) 0 / 1px 100%;
+
+  @variant md {
+    background:
+      var(--line) var(--left) 0 / 1px 100%,
+      var(--line) calc(100% - var(--right)) 0 / 1px 100%;
+  }
+}
+
+@utility cols {
+  display: grid;
+  grid-template-columns: var(--left) minmax(0, 1fr);
+
+  @variant md {
+    grid-template-columns: var(--left) minmax(0, 1fr) var(--right);
+  }
+}
+
+@utility numeral {
+  font-stretch: 62%;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -0.01em;
+  line-height: 0.8;
+}
+
+/* A blank in the sentence. The real field lies on top of the text, so the text can wrap. */
+@utility blank {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  padding-bottom: 0.05em;
+  border-bottom: 2px solid currentColor;
+  color: var(--color-pencil);
+  line-height: 1.2;
+
+  &:hover {
+    background: var(--color-tint);
+  }
+
+  &:has(:focus-visible) {
+    outline: 3px solid var(--color-pencil);
+    outline-offset: 2px;
+  }
+}

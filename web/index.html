@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Capitolato</title>
+    <meta
+      name="description"
+      content="Le gare d'appalto informatiche aperte in Italia, in ordine di scadenza."
+    />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <script>
+      // Runs before anything is drawn, so a dark page never flashes white.
+      {
+        let saved = null
+        try {
+          saved = localStorage.getItem('theme')
+        } catch {}
+        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.classList.toggle('dark', dark)
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
