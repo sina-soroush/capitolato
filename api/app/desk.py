@@ -1,4 +1,4 @@
-"""What can be looked up about tenders."""
+"""What can be looked up about tenders. The assistant and the MCP server share these tools."""
 
 from datetime import datetime
 from decimal import Decimal

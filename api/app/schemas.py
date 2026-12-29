@@ -27,7 +27,7 @@ Line = Annotated[str, AfterValidator(one_line)]
 
 
 class Filters(BaseModel):
-    """One search, the same for the website, the assistant and the emails."""
+    """One search, the same for the website, the assistant, MCP and the emails."""
 
     q: Line = Field("", max_length=200, description="Words to look for")
     kind: Kind | None = None
