@@ -18,10 +18,11 @@ jobs:
       - uses: actions/checkout@v7
       - run: docker compose up --build --wait api
       - run: docker compose run --rm importer
-      - run: curl --fail --silent --show-error "http://localhost:8000/api/v1/tenders?limit=100" --output tenders.json
-      - run: jq --exit-status '.total > 0' tenders.json
-      - uses: actions/upload-artifact@v7
-        with:
-          name: tenders
-          path: tenders.json
-          retention-days: 14
+      - run: curl --fail --silent --show-error http://localhost:8000/api/v1/overview | jq --exit-status '.open > 0'
+      - name: Show what came in
+        run: |
+          docker compose exec -T db psql -U capitolato -At <<'SQL'
+          select to_jsonb(t) - 'search' || jsonb_build_object('lots', (
+            select jsonb_agg(to_jsonb(l) - 'tender_id' order by l.number) from lots l where l.tender_id = t.id
+          )) from tenders t order by t.first_deadline
+          SQL
