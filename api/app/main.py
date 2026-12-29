@@ -1,7 +1,8 @@
 from fastapi import FastAPI
 from sqlalchemy import select
 
-from app.tenders import Db, router
+from app.db import Db
+from app.tenders import router
 
 app = FastAPI(title="Capitolato API", version="0.1.0")
 app.include_router(router)

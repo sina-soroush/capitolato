@@ -7,7 +7,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy import ColumnElement, Select, case, func, or_, select
 from sqlalchemy.orm import Session, selectinload, with_expression
 
-from app.db import get_session
+from app.db import Db
 from app.models import Import, Lot, Tender
 from app.schemas import Kind, Overview, TenderDetail, TenderList
 
@@ -18,7 +18,6 @@ def get_now() -> datetime:
     return datetime.now(UTC)
 
 
-Db = Annotated[Session, Depends(get_session)]
 Now = Annotated[datetime, Depends(get_now)]
 
 
