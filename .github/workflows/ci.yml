@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  api:
+    name: API
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose run --rm --no-deps api ruff check .
+      - run: docker compose run --rm --no-deps api ruff format --check .
+      - run: docker compose run --rm api pytest
+
+  importer:
+    name: Importer
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose run --rm --no-deps importer npm run check
+      - run: docker compose run --rm importer npm test
+      - run: docker compose run --rm --no-deps importer npm run build /tmp/dist
+
+  web:
+    name: Website
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose run --rm --no-deps web npm run check
+      - run: docker compose run --rm --no-deps web npm test
+      - run: docker compose run --rm --no-deps web npm run build -- --outDir /tmp/dist
+
+  start:
+    name: One command starts everything
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose up --build --wait
+      - run: curl --fail --silent --show-error http://localhost:8000/health
+      - run: curl --fail --silent --show-error --output /dev/null http://localhost:5173/
+      - run: curl --fail --silent --show-error http://localhost:5173/api/v1/overview
+      - if: failure()
+        run: docker compose logs

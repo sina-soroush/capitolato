@@ -1,0 +1,27 @@
+name: Source
+
+# The tests never contact TED. Once a week, this checks that it still answers as they assume.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  import:
+    name: Import from TED
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose up --build --wait api
+      - run: docker compose run --rm importer
+      - run: curl --fail --silent --show-error "http://localhost:8000/api/v1/tenders?limit=100" --output tenders.json
+      - run: jq --exit-status '.total > 0' tenders.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: tenders
+          path: tenders.json
+          retention-days: 14
