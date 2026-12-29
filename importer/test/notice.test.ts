@@ -98,7 +98,52 @@ describe('readNotice', () => {
     })
   })
 
-  it.each(['-1', '0.00', '1.00', undefined])('treats a value of %s as not stated', (value) => {
+  it('reads what buyers type in odd ways', () => {
+    const { tender } = readNotice(
+      notice('907319-2026', {
+        'title-proc': { ita: 'SERVIZI PER IL COMUNE DI SANT&#8217;ELIA' },
+        'buyer-name': { ita: ['Comune di Sant&#039;Elia'] },
+        'buyer-city': { ita: ["Sant'Elia (FR)"] },
+      }),
+    )
+
+    expect(tender).toMatchObject({
+      title: 'Servizi per il Comune di Sant’Elia',
+      official_title: 'SERVIZI PER IL COMUNE DI SANT’ELIA',
+      buyer: "Comune di Sant'Elia",
+      city: "Sant'Elia",
+    })
+  })
+
+  it('does not take a street for a town', () => {
+    const { tender } = readNotice(
+      notice('907319-2026', { 'buyer-city': { ita: ['Piazza Simonetti 36'] } }),
+    )
+
+    expect(tender.city).toBeNull()
+  })
+
+  it('looks further when the title only names the procedure', () => {
+    const procedure = { 'title-proc': { ita: 'Procedura aperta telematica' } }
+    const description = 'APPALTO DEI SERVIZI INFORMATICI PER L’AGENDA URBANA. Il termine è fissato…'
+
+    const oneLot = readNotice(
+      notice('907319-2026', { ...procedure, 'title-lot': { ita: ['SERVIZIO AUTOVELOX'] } }),
+    )
+    const threeLots = readNotice(
+      notice('905914-2026', { ...procedure, 'description-proc': { ita: description } }),
+    )
+    const nothing = readNotice(
+      notice('905914-2026', { ...procedure, 'description-proc': undefined }),
+    )
+
+    expect(oneLot.tender.title).toBe('Servizio autovelox')
+    expect(threeLots.tender.title).toBe('Servizi informatici per l’agenda urbana')
+    expect(nothing.tender.title).toBe('Procedura aperta telematica')
+    expect(oneLot.tender.official_title).toBe('Procedura aperta telematica')
+  })
+
+  it.each(['-1', '0.00', undefined])('treats a value of %s as not stated', (value) => {
     const { tender } = readNotice(notice('907319-2026', { 'estimated-value-proc': value }))
 
     expect(tender).toMatchObject({ value: null, currency: null })
@@ -137,6 +182,10 @@ describe('readNotice', () => {
 describe('kindOf', () => {
   it.each([
     [['72230000'], 'development'],
+    [['72268000'], 'software'],
+    [['72416000'], 'software'],
+    [['72500000'], 'services'],
+    [['72512000'], 'data'],
     [['72267000'], 'support'],
     [['72220000'], 'consulting'],
     [['48218000'], 'software'],

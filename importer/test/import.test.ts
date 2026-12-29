@@ -24,7 +24,7 @@ describe('importTenders', () => {
 
     const [tender] = await db('tenders').where('publication_number', '905914-2026')
     expect(tender).toMatchObject({
-      buyer: 'Alfa S.R.L.',
+      buyer: 'Alfa S.r.l.',
       value: '4973261.19',
       cpv_codes: ['72250000'],
       first_deadline: new Date('2027-01-28T11:30:00Z'),

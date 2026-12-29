@@ -1,6 +1,7 @@
+import { decodeHTML } from 'entities'
 import { z } from 'zod'
 import { kindOf, type Kind } from './kinds.ts'
-import { properName, readableTitle } from './title.ts'
+import { properName, readableTitle, saysWhat, withAccents } from './title.ts'
 
 const list = z.array(z.string()).default([])
 const text = z.record(z.string(), z.string())
@@ -72,7 +73,10 @@ export function readNotice(raw: unknown): Entry {
   const id = notice['procedure-identifier']
   const officialTitle = tidy(italian(notice['title-proc']) ?? '')
   const description = tidy(italian(notice['description-proc']) ?? '')
-  const city = italian(notice['buyer-city'])?.[0]
+  const city = town(italian(notice['buyer-city'])?.[0])
+  const buyer = unique(
+    (italian(notice['buyer-name']) ?? []).map((name) => properName(withAccents(tidy(name)))),
+  ).join(', ')
   const cpvCodes = unique([...notice['main-classification-proc'], ...notice['classification-cpv']])
   const deadlines = readDeadlines(notice)
   const [first, last] = [Math.min(...deadlines.map(Number)), Math.max(...deadlines.map(Number))]
@@ -86,7 +90,7 @@ export function readNotice(raw: unknown): Entry {
   // They can only be matched when there is one entry for every lot.
   const lotIds = notice['identifier-lot']
   const perLot = <T>(values: T[] = []) => (values.length === lotIds.length ? values : [])
-  const titles = perLot(italian(notice['title-lot']))
+  const titles = perLot(italian(notice['title-lot'])).map(tidy)
   const values = perLot(notice['estimated-value-lot'])
   const lotDeadlines = perLot(deadlines)
 
@@ -95,13 +99,14 @@ export function readNotice(raw: unknown): Entry {
       id,
       publication_number: notice['publication-number'],
       published_on: notice['publication-date'].slice(0, 10),
-      title: readableTitle(officialTitle, city),
+      title: readableTitle(
+        withAccents(subject(officialTitle, titles, description)),
+        `${buyer} ${city ?? ''}`,
+      ),
       official_title: officialTitle,
       description: description && description !== officialTitle ? description : null,
-      buyer: unique(
-        (italian(notice['buyer-name']) ?? []).map((name) => properName(tidy(name))),
-      ).join(', '),
-      city: city ? properName(tidy(city)) : null,
+      buyer,
+      city,
       kind: kindOf(cpvCodes),
       cpv_codes: cpvCodes,
       regions: unique(
@@ -121,7 +126,7 @@ export function readNotice(raw: unknown): Entry {
     lots: lotIds.map((lotId, i) => ({
       tender_id: id,
       number: Number(lotId.replace(/\D/g, '')),
-      title: titles[i] ? tidy(titles[i]) : null,
+      title: titles[i] || null,
       value: money(values[i]),
       deadline: lotDeadlines[i] ?? null,
     })),
@@ -145,7 +150,8 @@ function instant(date: string, time: string): Date {
   return result
 }
 
-const tidy = (value: string) => value.replace(/\s+/g, ' ').trim()
+/** Some buyers' software sends "Sant&#039;Elia". */
+const tidy = (value: string) => decodeHTML(value).replace(/\s+/g, ' ').trim()
 const unique = <T>(values: T[]) => [...new Set(values)]
 
 /** The Italian version, or else whichever there is: Bolzano also publishes in German. */
@@ -153,9 +159,23 @@ function italian<T>(versions: Record<string, T>): T | undefined {
   return versions.ita ?? Object.values(versions)[0]
 }
 
-/** Some buyers enter 0, 1 or -1 when they don't want to state a value. */
+/** When the title only says "Procedura aperta", the single lot or the description says more. */
+function subject(officialTitle: string, lotTitles: string[], description: string): string {
+  const others = [
+    lotTitles.length === 1 ? lotTitles[0] : undefined,
+    description.match(/^.{15,200}?(?=\.\s|\.?$)/)?.[0],
+  ]
+  return [officialTitle, ...others].find((title) => title && saysWhat(title)) ?? officialTitle
+}
+
+/** "Roma (RM)" and "roma" are both Roma. A few buyers enter their street here. */
+function town(value: string | undefined): string | null {
+  const name = withAccents(tidy(value ?? '')).replace(/\s*\(.*\)$/, '')
+  return name && !/\d/.test(name) ? properName(name) : null
+}
+
 function money(value: string | null | undefined): string | null {
-  return value && Number(value) > 1 ? value : null
+  return value && Number(value) > 0 ? value : null
 }
 
 function webAddress(addresses: string[]): string | null {
