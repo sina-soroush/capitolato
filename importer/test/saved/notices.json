@@ -1,0 +1,208 @@
+{
+  "notices": [
+    {
+      "deadline-receipt-tender-date-lot": ["2027-01-15+01:00"],
+      "publication-number": "907319-2026",
+      "main-classification-proc": ["72200000"],
+      "submission-url-lot": ["https://portaleacquisti.cdp.it/"],
+      "procedure-identifier": "09436d9e-422a-4b1e-8e3d-748f6335d8f0",
+      "document-url-lot": [
+        "https://portaleacquisti.cdp.it/esop/guest/go/opportunity/detail?opportunityId=26214"
+      ],
+      "publication-date": "2026-12-29+01:00",
+      "estimated-value-proc": "942600.00",
+      "links": { "xml": { "MUL": "https://ted.europa.eu/en/notice/907319-2026/xml" } },
+      "identifier-lot": ["LOT-0001"],
+      "buyer-city": { "mul": ["Roma"] },
+      "title-proc": {
+        "ita": "PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS N. 36/2023 PER L’AFFIDAMENTO IN SERVIZIO DI UNA PIATTAFORMA SOFTWARE DI DIGITAL TWIN PER LA GESTIONE EVOLUTA DEI SERVIZI DI BUILDING"
+      },
+      "place-of-performance-subdiv-lot": ["ITI43"],
+      "estimated-value-lot": ["942600.00"],
+      "estimated-value-cur-lot": ["EUR"],
+      "estimated-value-cur-proc": "EUR",
+      "procedure-type": "open",
+      "deadline-receipt-tender-time-lot": ["12:00:00+01:00"],
+      "classification-cpv": ["72200000", "72210000"],
+      "contract-nature": ["services", "services"],
+      "buyer-name": { "ita": ["Cassa Depositi e Prestiti S.p.A."] },
+      "title-lot": {
+        "ita": [
+          "PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS N. 36/2023 PER L’AFFIDAMENTO IN SERVIZIO DI UNA PIATTAFORMA SOFTWARE DI DIGITAL TWIN PER LA GESTIONE EVOLUTA DEI SERVIZI DI BUILDING"
+        ]
+      },
+      "description-proc": {
+        "ita": "PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS N. 36/2023 PER L’AFFIDAMENTO IN SERVIZIO DI UNA PIATTAFORMA SOFTWARE DI DIGITAL TWIN PER LA GESTIONE EVOLUTA DEI SERVIZI DI BUILDING"
+      }
+    },
+    {
+      "deadline-receipt-tender-date-lot": ["2027-02-12+01:00"],
+      "publication-number": "907274-2026",
+      "main-classification-proc": ["48820000"],
+      "submission-url-lot": ["https://www.acquistinretepa.it"],
+      "procedure-identifier": "ed3fdb99-ec65-4eaa-82dd-755c9971f75f",
+      "document-url-lot": [
+        "https://www.acquistinretepa.it/bandi/aperta/gara-delega/b7ffffc4beafc2f8"
+      ],
+      "publication-date": "2026-12-29+01:00",
+      "estimated-value-proc": "29372354.40",
+      "links": { "xml": { "MUL": "https://ted.europa.eu/en/notice/907274-2026/xml" } },
+      "identifier-lot": ["LOT-0001"],
+      "buyer-city": { "mul": ["ROMA"] },
+      "title-proc": {
+        "ita": "Accordo Quadro per la fornitura di Sistemi di Storage DELL Objectscale e relativi servizi per Sogei – ID 3015"
+      },
+      "place-of-performance-subdiv-lot": ["ITI43"],
+      "estimated-value-lot": ["29372354.40"],
+      "estimated-value-cur-lot": ["EUR"],
+      "estimated-value-cur-proc": "EUR",
+      "procedure-type": "open",
+      "deadline-receipt-tender-time-lot": ["16:00:00+01:00"],
+      "classification-cpv": ["48820000", "48820000"],
+      "contract-nature": ["supplies", "supplies"],
+      "buyer-name": { "ita": ["CONSIP SPA"] },
+      "title-lot": { "ita": ["Sistemi di storage dell Objectscale e relativi servizi"] },
+      "description-proc": {
+        "ita": "L’appalto ha come oggetto l’acquisizione di sistemi di Storage DELL Objectscale e relativi servizi"
+      }
+    },
+    {
+      "deadline-receipt-tender-date-lot": ["2027-01-29+01:00"],
+      "title-proc": {
+        "ita": "APPALTO DEL SERVIZIO DI: GESTIONE, MANUTENZIONE ORDINARIA ED EVOLUTIVA IN MODALITÀ CLOUD SAAS DEI MODULI APPLICATIVI DELLA SUITE ACQUISITA A RIUSO SIMEL 2, DEI PORTALI AL CITTADINO E DEI SERVIZI DIGITALI CORRELATI."
+      },
+      "publication-number": "906755-2026",
+      "estimated-value-lot": ["943500.00"],
+      "main-classification-proc": ["72000000"],
+      "submission-url-lot": ["https://www.sintel.regione.lombardia.it/"],
+      "estimated-value-cur-lot": ["EUR"],
+      "procedure-identifier": "889fc325-6924-4ddd-88d4-06889ee0d817",
+      "estimated-value-cur-proc": "EUR",
+      "document-url-lot": ["https://www.sintel.regione.lombardia.it/"],
+      "procedure-type": "open",
+      "deadline-receipt-tender-time-lot": ["09:00:00+01:00"],
+      "classification-cpv": ["72000000", "72000000", "72000000"],
+      "contract-nature": ["services", "services"],
+      "publication-date": "2026-12-29+01:00",
+      "buyer-name": { "ita": ["Comune di Pavia"] },
+      "estimated-value-proc": "943500.00",
+      "links": { "xml": { "MUL": "https://ted.europa.eu/en/notice/906755-2026/xml" } },
+      "identifier-lot": ["LOT-0001"],
+      "buyer-city": { "mul": ["PAVIA"] },
+      "title-lot": {
+        "ita": [
+          "APPALTO DEL SERVIZIO DI: GESTIONE, MANUTENZIONE ORDINARIA ED EVOLUTIVA IN MODALITÀ CLOUD SAAS DEI MODULI APPLICATIVI DELLA SUITE ACQUISITA A RIUSO SIMEL 2, DEI PORTALI AL CITTADINO E DEI SERVIZI DIGITALI CORRELATI."
+        ]
+      },
+      "description-proc": {
+        "ita": "APPALTO DEL SERVIZIO DI: GESTIONE, MANUTENZIONE ORDINARIA ED EVOLUTIVA IN MODALITÀ CLOUD SAAS DEI MODULI APPLICATIVI DELLA SUITE ACQUISITA A RIUSO SIMEL 2, DEI PORTALI AL CITTADINO E DEI SERVIZI DIGITALI CORRELATI."
+      }
+    },
+    {
+      "deadline-receipt-tender-date-lot": ["2027-02-04+01:00"],
+      "title-proc": { "ita": "Fornitura prodotti e servizi MONGODB" },
+      "place-of-performance-subdiv-lot": ["ITI43"],
+      "publication-number": "906330-2026",
+      "estimated-value-lot": ["14257838.51"],
+      "main-classification-proc": ["48218000"],
+      "submission-url-lot": ["https://portaleacquisti.terna.it"],
+      "estimated-value-cur-lot": ["EUR"],
+      "procedure-identifier": "379b700a-f194-4c88-af47-23b47b725ceb",
+      "estimated-value-cur-proc": "EUR",
+      "procedure-type": "open",
+      "deadline-receipt-tender-time-lot": ["12:00:00+01:00"],
+      "classification-cpv": ["48218000", "48218000"],
+      "contract-nature": ["supplies", "supplies"],
+      "publication-date": "2026-12-29+01:00",
+      "buyer-name": { "ita": ["Terna SpA", "Terna Rete Italia SpA"] },
+      "estimated-value-proc": "14257838.51",
+      "links": { "xml": { "MUL": "https://ted.europa.eu/en/notice/906330-2026/xml" } },
+      "identifier-lot": ["LOT-0001"],
+      "buyer-city": { "mul": ["Roma", "Roma"] },
+      "title-lot": { "ita": ["Gara 2600056961 - Fornitura prodotti e servizi MONGODB"] },
+      "description-proc": { "ita": "2600056961 - Fornitura prodotti e servizi MONGODB" }
+    },
+    {
+      "deadline-receipt-tender-date-lot": [
+        "2027-01-28+01:00",
+        "2027-01-28+01:00",
+        "2027-01-28+01:00"
+      ],
+      "title-proc": {
+        "ita": "Alfa_Manutenzione e Sviluppo di Sistemi di Automazione Hardware e Software, Sistemi di Automazione, Reti Dati e Attività Accessorie di Installazione per Impianti di Acquedotto, Fognatura, Depurazione, Vasche Volano e Vasche Di Prima Pioggia in 3 lotti"
+      },
+      "publication-number": "905914-2026",
+      "estimated-value-lot": ["1875390.66", "1002084.66", "2095785.87"],
+      "main-classification-proc": ["72250000"],
+      "submission-url-lot": [
+        "https://acquisti.gruppocap.it/esop/toolkit/opportunity/current/list.si",
+        "https://acquisti.gruppocap.it/esop/toolkit/opportunity/current/list.si",
+        "https://acquisti.gruppocap.it/esop/toolkit/opportunity/current/list.si"
+      ],
+      "estimated-value-cur-lot": ["EUR"],
+      "procedure-identifier": "add8d40a-0104-4ad8-b00a-feb844ea3c90",
+      "estimated-value-cur-proc": "EUR",
+      "document-url-lot": [
+        "https://dati.anticorruzione.it/superset/dashboard/p/XYLMAx0lG1x/",
+        "https://dati.anticorruzione.it/superset/dashboard/p/XYLMAx0lG1x/",
+        "https://dati.anticorruzione.it/superset/dashboard/p/XYLMAx0lG1x/"
+      ],
+      "procedure-type": "open",
+      "deadline-receipt-tender-time-lot": ["12:30:00+01:00", "12:30:00+01:00", "12:30:00+01:00"],
+      "classification-cpv": ["72250000", "72250000", "72250000", "72250000"],
+      "contract-nature": ["services", "services", "services", "services"],
+      "publication-date": "2026-12-29+01:00",
+      "buyer-name": { "ita": ["ALFA S.R.L."] },
+      "estimated-value-proc": "4973261.19",
+      "links": { "xml": { "MUL": "https://ted.europa.eu/en/notice/905914-2026/xml" } },
+      "identifier-lot": ["LOT-0001", "LOT-0002", "LOT-0003"],
+      "buyer-city": { "mul": ["Gallarate"] },
+      "title-lot": {
+        "ita": [
+          "Manutenzione e Sviluppo di Sistemi di Automazione Hardware e Software, Sistemi di Automazione, Reti Dati e Attività Accessorie di Installazione in 3 lotti - Lotto 1",
+          "Manutenzione e Sviluppo di Sistemi di Automazione Hardware e Software, Sistemi di Automazione, Reti Dati e Attività Accessorie di Installazione in 3 lotti - Lotto 2",
+          "Manutenzione e Sviluppo di Sistemi di Automazione Hardware e Software, Sistemi di Automazione, Reti Dati e Attività Accessorie di Installazione in 3 lotti - Lotto 3"
+        ]
+      },
+      "description-proc": {
+        "ita": "Alfa_Manutenzione e Sviluppo di Sistemi di Automazione Hardware e Software, Sistemi di Automazione, Reti Dati e Attività Accessorie di Installazione per Impianti di Acquedotto, Fognatura, Depurazione, Vasche Volano e Vasche Di Prima Pioggia in 3 lotti"
+      }
+    },
+    {
+      "deadline-receipt-tender-date-lot": ["2027-01-22+01:00"],
+      "publication-number": "905495-2026",
+      "main-classification-proc": ["72212000"],
+      "submission-url-lot": ["https://sater.regione.emilia-romagna.it"],
+      "procedure-identifier": "dd0197eb-d79c-4b5a-814c-d5fc7c051929",
+      "document-url-lot": [
+        "https://intercenter.regione.emilia-romagna.it/trovabando/BANDO_GARA_PORTALE@19463433"
+      ],
+      "publication-date": "2026-12-29+01:00",
+      "estimated-value-proc": "1020199.60",
+      "links": { "xml": { "MUL": "https://ted.europa.eu/en/notice/905495-2026/xml" } },
+      "identifier-lot": ["LOT-0001"],
+      "buyer-city": { "mul": ["Salsomaggiore Terme (PR)"] },
+      "title-proc": {
+        "ita": "PROCEDURA TELEMATICA APERTA SOPRA SOGLIA COMUNITARIA PER L’AFFIDAMENTO DELLA GESTIONE INTEGRATA DEI SOFTWARE UTILIZZATI DAGLI UFFICI COMUNALI"
+      },
+      "place-of-performance-subdiv-lot": ["ITH52"],
+      "estimated-value-lot": ["1020199.60"],
+      "estimated-value-cur-lot": ["EUR"],
+      "estimated-value-cur-proc": "EUR",
+      "procedure-type": "open",
+      "deadline-receipt-tender-time-lot": ["09:30:00+01:00"],
+      "classification-cpv": ["72212000", "48600000", "72212000", "48600000"],
+      "contract-nature": ["services", "services"],
+      "buyer-name": {
+        "ita": ["CENTRALE UNICA DI COMMITTENZA DEI COMUNI DI SALSOMAGGIORE TERME E FIDENZA"]
+      },
+      "title-lot": { "ita": ["Gestione integrata software in modalità SaaS"] },
+      "description-proc": {
+        "ita": "PROCEDURA TELEMATICA APERTA SOPRA SOGLIA COMUNITARIA PER L’AFFIDAMENTO DELLA GESTIONE INTEGRATA DEI SOFTWARE UTILIZZATI DAGLI UFFICI COMUNALI DEL COMUNE DI FIDENZA"
+      }
+    }
+  ],
+  "totalNoticeCount": 6,
+  "iterationNextToken": "AAABosJe",
+  "timedOut": false
+}
