@@ -1,0 +1,121 @@
+{
+  "icsc-disciplinare": {
+    "tender": "852393-2026",
+    "url": "https://creditosportivo.garetelematiche.info/allegati/open.php?codice=6543&filename=aWNzYy1henVyZS1kaXNjaXBsaW5hcmUtZGktZ2FyYS5wZGY=&sourceID=1780&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+    "topics": {
+      "deadline": {"answer": "11 gennaio 2027, ore 16.", "pages": [17], "has": ["11/01/2027|11 gennaio 2027", "16"]},
+      "questions": {"answer": "21 dicembre 2026, ore 12.", "pages": [7], "has": ["21/12/2026|21 dicembre 2026", "12"]},
+      "duration": {"answer": "Il documento rimanda al capitolato tecnico.", "pages": [8], "has": ["capitolato"], "or_nothing": true},
+      "turnover": {"answer": "Due volte il valore della gara, nei tre anni migliori degli ultimi cinque.", "pages": [11], "has": ["due volte|2 volte|doppio|1989906"]},
+      "experience": {"answer": "3 contratti per risorse Microsoft Azure negli ultimi dieci anni.", "pages": [12], "has": ["azure", "\\b3\\b|tre", "\\b10\\b|dieci"]},
+      "certificates": {"answer": "Cloud Solution Provider di Microsoft.", "pages": [14], "has": ["csp|cloud solution provider"]},
+      "team": null,
+      "guarantee": {"answer": "Il 2% del valore.", "pages": [14], "has": ["2 ?%|due per cento|2 per cento"]},
+      "visit": {"answer": "Non è previsto.", "pages": [16], "has": ["\\bno\\b|non"]},
+      "award": {"answer": "Vince il prezzo più basso.", "pages": [4, 25], "has": ["prezzo"]},
+      "subcontracting": {"answer": "Sì, ma non tutto. Quello che si subappalta va indicato nell'offerta.", "pages": [14], "has": ["\\b20\\b|integral|indic|dichiar"]},
+      "penalties": null,
+      "payment": null
+    }
+  },
+  "vesuvio-disciplinare": {
+    "tender": "859176-2026",
+    "url": "https://piattaforma.asmecomm.it/allegati/open.php?codice=445063&filename=ZGlzY2lwbGluYXJlLWRpLWdhcmEtc2lnbmVkLnBkZg==&sourceID=125911&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+    "topics": {
+      "deadline": {"answer": "11 gennaio 2027, ore 12.", "pages": [15], "has": ["11/01/2027|11 gennaio 2027", "12"]},
+      "questions": {"answer": "30 dicembre 2026, ore 12.", "pages": [15], "has": ["30/12/2026|30 dicembre 2026", "12"]},
+      "duration": {"answer": "4 anni, prorogabili di altri 4.", "pages": [8], "has": ["\\b4\\b|quattro", "ann"]},
+      "turnover": {"answer": "900.000 euro, nei tre anni migliori degli ultimi cinque.", "pages": [11], "has": ["900000"]},
+      "experience": {"answer": "Una piattaforma in ambito turistico o culturale, gestita per almeno due anni.", "pages": [11], "has": ["piattaforma", "turis|cultur|bigliett"]},
+      "certificates": {"answer": "Nessuna è obbligatoria. La ISO 27001 vale un punto.", "pages": [14, 25], "has": ["27001|9000"], "or_nothing": true},
+      "team": {"answer": "Nessuna è obbligatoria. I curricula del team danno punti.", "pages": [24, 25], "has": ["curricul|team|referent"], "or_nothing": true},
+      "guarantee": {"answer": "17.280 euro, il 2% del valore.", "pages": [13], "has": ["17280|2 ?%"]},
+      "visit": null,
+      "award": {"answer": "80 punti alla parte tecnica, 20 al prezzo.", "pages": [23], "has": ["\\b80\\b", "\\b20\\b"]},
+      "subcontracting": {"answer": "Sì, ma non tutto. Quello che si subappalta va indicato nell'offerta.", "pages": [13], "has": ["\\b20\\b|integral|indic|dichiar"]},
+      "penalties": null,
+      "payment": null
+    }
+  },
+  "sogesid-disciplinare": {
+    "tender": "847438-2026",
+    "url": "https://sogesid.tuttogare.it/allegati/open.php?codice=12098&filename=ZGlzY2lwbGluYXJlLWRpLWdhcmEucGRm&sourceID=1817&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+    "topics": {
+      "deadline": {"answer": "18 gennaio 2027, ore 13.", "pages": [13], "has": ["18/01/2027|18 gennaio 2027", "13"]},
+      "questions": {"answer": "8 giorni prima della scadenza.", "pages": [3], "has": ["\\b8\\b|otto"]},
+      "duration": {"answer": "38 mesi, di cui 36 di servizio.", "pages": [5], "has": ["\\b36\\b|\\b38\\b"]},
+      "turnover": {"answer": "720.000 euro, nei tre anni migliori degli ultimi cinque.", "pages": [8], "has": ["720000"]},
+      "experience": {"answer": "2 servizi analoghi da almeno 200.000 euro negli ultimi dieci anni.", "pages": [8], "has": ["\\b2\\b|due", "200000|procurement"]},
+      "certificates": {"answer": "La qualifica cloud ACN di livello QC1.", "pages": [4, 10], "has": ["qc1|acn"]},
+      "team": {"answer": "Nessuna è obbligatoria. Le competenze delle figure impiegate danno punti.", "pages": [24, 25, 26], "has": ["competenz|specializz|figure|account"], "or_nothing": true},
+      "guarantee": {"answer": "11.200 euro, il 2% del valore.", "pages": [11], "has": ["11200|2 ?%"]},
+      "visit": null,
+      "award": {"answer": "80 punti alla parte tecnica, 20 al prezzo.", "pages": [21], "has": ["\\b80\\b", "\\b20\\b"]},
+      "subcontracting": {"answer": "Sì, ma non tutto. Quello che si subappalta va indicato nell'offerta.", "pages": [10], "has": ["\\b20\\b|integral|indic|dichiar"]},
+      "penalties": null,
+      "payment": null
+    }
+  },
+  "sogesid-capitolato": {
+    "tender": "847438-2026",
+    "url": "https://sogesid.tuttogare.it/allegati/open.php?codice=12099&filename=YWxsLi1sLWNhcGl0b2xhdG8tc3BlY2lhbGUtZGVzY3JpdHRpdm8tcHJlc3RhemlvbmFsZS5wZGY=&sourceID=1817&sourceType=Z2FyZS1wdWJsaWM=&general_connection=1",
+    "topics": {
+      "deadline": null,
+      "questions": null,
+      "duration": {"answer": "38 mesi, di cui 36 di servizio.", "pages": [5], "has": ["\\b38\\b|\\b36\\b"]},
+      "turnover": null,
+      "experience": null,
+      "certificates": {"answer": "La certificazione Cloud per la PA di ACN, livello QC1, e quella di AgID.", "pages": [5, 6], "has": ["qc1|acn|cloud per la pa"]},
+      "team": {"answer": "Un project manager, un account manager e tre specialisti.", "pages": [29, 30], "has": ["project manager|account manager|specialist"]},
+      "guarantee": null,
+      "visit": null,
+      "award": null,
+      "subcontracting": null,
+      "penalties": {"answer": "Da 18 a 300 euro, secondo il ritardo.", "pages": [33, 34, 35], "has": ["\\b(300|250|200|50|45|22|18)\\b"]},
+      "payment": {"answer": "Il 20% alla fine del phase in, l'80% in rate trimestrali posticipate.", "pages": [35], "has": ["\\b20\\b", "\\b80\\b|trimestr"]}
+    }
+  },
+  "ancona-disciplinare": {
+    "tender": "896073-2026",
+    "url": "https://anconaentrate.tuttogare.it/gare/dettaglio.php?codice=81",
+    "held_out": true,
+    "topics": {
+      "deadline": {"answer": "5 febbraio 2027, ore 12.", "pages": [23], "has": ["05/02/2027|5 febbraio 2027", "12"]},
+      "questions": {"answer": "10 giorni prima della scadenza.", "pages": [8], "has": ["\\b10\\b|dieci"]},
+      "duration": {"answer": "60 mesi, prorogabili di altri 6.", "pages": [10], "has": ["\\b60\\b|sessanta|\\b5\\b|cinque"]},
+      "turnover": {"answer": "525.000 euro, nei tre anni migliori degli ultimi cinque.", "pages": [15], "has": ["525000"]},
+      "experience": {"answer": "Una piattaforma SaaS per le entrate di un Comune di almeno 100.000 abitanti, per 12 mesi.", "pages": [15, 16, 17], "has": ["entrate|tribut|\\bimu\\b", "saas|100000|\\b12\\b|dodici"]},
+      "certificates": {"answer": "La qualificazione cloud di ACN. Altre certificazioni danno punti.", "pages": [35, 39], "has": ["\\bacn\\b"]},
+      "team": {"answer": "Nessuna è obbligatoria. L'esperienza del gruppo di lavoro dà punti.", "pages": [40], "has": ["gruppo di lavoro|esperienz|project|figur"], "or_nothing": true},
+      "guarantee": {"answer": "14.950 euro, il 2% del valore.", "pages": [20], "has": ["14950|2 ?%|due per cento"]},
+      "visit": {"answer": "Non è previsto.", "pages": [22], "has": ["\\bno\\b|non"]},
+      "award": {"answer": "80 punti alla parte tecnica, 20 al prezzo.", "pages": [38], "has": ["\\b80\\b", "\\b20\\b"]},
+      "subcontracting": {"answer": "Sì, ma non tutto. Quello che si subappalta va indicato nell'offerta.", "pages": [19], "has": ["\\b20\\b|integral|indic|dichiar"]},
+      "penalties": null,
+      "payment": null
+    }
+  },
+  "molise-disciplinare": {
+    "tender": "889265-2026",
+    "url": "https://cuc.regione.molise.it/announcements/123",
+    "held_out": true,
+    "topics": {
+      "deadline": null,
+      "questions": {"answer": "Entro i termini indicati sulla piattaforma.", "pages": [9, 10], "has": ["piattaforma"], "or_nothing": true},
+      "duration": {"answer": "24 mesi, senza proroghe.", "pages": [11, 13], "has": ["\\b24\\b|ventiquattro"]},
+      "turnover": {"answer": "2 milioni di euro, nei tre anni migliori degli ultimi cinque.", "pages": [18], "has": ["2000000|2 milioni|due milioni"]},
+      "experience": {"answer": "Un servizio analogo negli ultimi dieci anni.", "pages": [18], "has": ["analog|simil", "\\b10\\b|dieci"]},
+      "certificates": {"answer": "Nessuna è obbligatoria. La ISO 9000 e altre riducono la garanzia.", "pages": [22, 23], "has": ["9000|14001|45001"], "or_nothing": true},
+      "team": {"answer": "Nessuna è obbligatoria. Le competenze del gruppo di lavoro danno punti.", "pages": [40, 44], "has": ["ruol|senior|competen|gruppo di lavoro|curricul|\\bcv\\b"], "or_nothing": true},
+      "guarantee": {"answer": "Il 2% del valore.", "pages": [22], "has": ["2 ?%|due per cento|2 per cento"]},
+      "visit": null,
+      "award": {"answer": "80 punti alla parte tecnica, 20 al prezzo.", "pages": [42], "has": ["\\b80\\b", "\\b20\\b"]},
+      "subcontracting": {"answer": "Sì, ma non tutto. Quello che si subappalta va indicato nell'offerta.", "pages": [22], "has": ["\\b20\\b|integral|indic|dichiar"]},
+      "penalties": null,
+      "payment": null
+    }
+  },
+  "planted": {
+    "tender": "888035-2026"
+  }
+}

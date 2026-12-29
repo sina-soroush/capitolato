@@ -1,0 +1,2247 @@
+
+Servizio Centrale Unica di Committenza
+SOGGETTO AGGREGATORE DELLA REGIONE MOLISE
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER
+LA DEFINIZIONE, LO SVILUPPO E LA VALORIZZAZIONE DEL CONCEPT
+TECNOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECURITY – FASE I –
+COMPONENTI P1 E P3
+Disciplinare di garaDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 2 di 56
+INDICE
+PREMESSE ................................................................................................................................................................................5
+1 PIATTAFORMA TELEMATICA ..................................................................................................................................6
+1.1 Piattaforma telematica di negoziazione ..............................................................................................................6
+1.2 Dotazioni tecniche ...............................................................................................................................................8
+1.3 Identificazione .....................................................................................................................................................9
+2 DOCUMENTAZIONE DI GARA, CHIARIMENTI E COMUNICAZIONI ..............................................................9
+2.1 Documenti di gara ...............................................................................................................................................9
+2.2 Chiarimenti ..........................................................................................................................................................9
+2.3 Comunicazioni ................................................................................................................................................... 10
+3 OGGETTO DELL’APPALTO E IMPORTO .............................................................................................................. 10
+3.1 Revisione prezzi ................................................................................................................................................. 13
+4 DURATA DELL’APPALTO, OPZIONI E RINNOVI ................................................................................................ 13
+4.1 Durata ............................................................................................................................................................... 13
+4.2 Modifica del contratto in corso di esecuzione ................................................................................................... 13
+5 SOGGETTI AMMESSI IN FORMA SINGOLA E ASSOCIATA E CONDIZIONI DI PARTECIPAZIONE ..... 14
+6 REQUISITI GENERALI ............................................................................................................................................... 15
+6.1 Self cleaning ...................................................................................................................................................... 16
+7 REQUISITI SPECIALI E MEZZI DI PROVA ........................................................................................................... 17
+7.1 Requisiti di idoneità professionale .................................................................................................................... 17
+7.2 Requisiti di Capacità economica e finanziaria .................................................................................................... 18
+7.3 Requisiti di Capacità tecnica e professionale ..................................................................................................... 18
+7.4 Indicazioni per i raggruppamenti temporanei, consorzi ordinari, aggregazioni di imprese di rete, GEIE ............ 19
+7.5 Indicazioni per i consorzi di cooperative e di imprese artigiane e i consorzi stabili ............................................ 19
+8 AVVALIMENTO ............................................................................................................................................................ 20
+9 SUBAPPALTO ................................................................................................................................................................ 22DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 3 di 56
+10 GARANZIA PROVVISORIA........................................................................................................................................ 22
+11 PAGAMENTO DEL CONTRIBUTO A FAVORE DELL’ANAC ............................................................................. 25
+12 MODALITA’ DI PRESENTAZIONE DELL’OFFERTA E SOTTOSCRIZIONE DEI DOCUMENTI DI GARA
+ 26
+12.1 Regole per la presentazione dell’offerta ............................................................................................................ 27
+13 CONTENUTO DELLA BUSTA A – BUSTA AMMINISTRATIVA ......................................................................... 28
+13.1 Domanda di partecipazione ............................................................................................................................... 30
+13.2 Documento di Gara Unico Europeo ................................................................................................................... 32
+13.3 Dichiarazioni da rendere a cura degli operatori economici ammessi al concordato preventivo con continuità
+aziendale di cui all’art. 372 del Decreto Legislativo 12 Gennaio 2019, n. 14 ....................................................... 34
+13.4 Documentazione in caso di avvalimento ........................................................................................................... 34
+13.5 Dichiarazioni integrative per i soggetti associati ................................................................................................ 35
+14 SOCCORSO ISTRUTTORIO ....................................................................................................................................... 38
+15 CONTENUTO DELLA BUSTA B – OFFERTA ......................................................................................................... 39
+16 CONTENUTO DELLA BUSTA C – OFFERTA ECONOMICA............................................................................... 41
+17 CRITERIO DI AGGIUDICAZIONE DELL’APPALTO ........................................................................................... 42
+17.1 Criteri di valutazione dell’Offerta Tecnica .......................................................................................................... 42
+17.2 Metodo di attribuzione del coefficiente per il calcolo del punteggio dell’Offerta Tecnica ................................. 46
+17.3 Metodo di attribuzione del coefficiente per il calcolo del punteggio dell’Offerta Economica ............................ 48
+17.4 Metodo per il calcolo dei punteggi totali ........................................................................................................... 48
+18 COMMISSIONE GIUDICATRICE .............................................................................................................................. 48
+19 SVOLGIMENTO OPERAZIONI DI GARA ............................................................................................................... 49
+20 VERIFICA DELLA DOCUMENTAZIONE AMMINISTRATIVA .......................................................................... 49
+21 VALUTAZIONE DELLE OFFERTE TECNICHE ED ECONOMICHE ................................................................ 50
+22 VERIFICA DI ANOMALIA DELLE OFFERTE ........................................................................................................ 51
+23 AGGIUDICAZIONE DELL’APPALTO E STIPULA DEL CONTRATTO ............................................................ 51
+24 OBBLIGHI RELATIVI ALLA TRACCIABILITA’ DEI FLUSSI FINANZIARI ................................................... 53DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 4 di 56
+25 ACCESSO AGLI ATTI .................................................................................................................................................. 54
+26 DEFINIZIONE DELLE CONTROVERSIE ................................................................................................................ 55
+27 TRATTAMENTO DEI DATI PERSONALI ................................................................................................................ 55DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 5 di 56
+PREMESSE
+Il presente documento disciplina le modalità di svolgimento della procedura, indetta dal Servizio Centrale
+Unica di Committenza della Regione Molise (di seguito anche “Servizio”), per l’affidamento di servizi
+integrati per la definizione, sviluppo e la valorizzazione del concept tecnologico dell’Ecosistema Molise
+CyberSecutiry – Fase I – Componenti P1 e P3.
+Il Codice Identificativo di Gara (CIG) associato alla procedura è indicato in Piattaforma.
+Al presente appalto si applicano le disposizioni di cui al d. lgs. 31 marzo 2023, n. 36 recante “Codice dei
+contratti pubblici in attuazione dell'articolo 1 della legge 21 giugno 2022, n. 78, recante delega al
+Governo in materia di contratti pubblici”, come modificato dal d. lgs. 31 dicembre 2024, n. 209 recante
+“Disposizioni integrative e correttive al codice dei contratti pubblici, di cui al decreto legislativo 31
+marzo 2023, n. 36" (di seguito anche “Codice”).
+L’affidamento avviene mediante procedura aperta ai sensi dell’art. 71 del Codice, con applicazione del
+criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità-prezzo, ai sensi dell’art. 108, commi 1 e 4 del Codice.
+In conformità a quanto previsto dall’art. 25 del Codice, la presente procedura è interamente svolta
+attraverso l’utilizzo della piattaforma “MolisEprocurement” (d’ora in poi anche “Piattaforma”),
+accessibile a partire dall’indirizzo https://cuc.regione.molise.it (d’ora in poi anche “Portale”). Le modalità
+di accesso ed utilizzo della piattaforma sono indicate nel presente Disciplinare di gara.
+La durata del procedimento è pari a 9 mesi dalla pubblicazione del bando.
+La presente procedura rientra tra le iniziative di committenza ausiliaria svolte a favore della Molise Dati
+spa, società in house della Regione Molise.
+Con nota n. prot.165955 del 15/12/2026 e integrazione prot. 167292 del 17/12/2026 la Molise Dati spa ha
+trasmesso alla Centrale Unica di Committenza di Regione Molise i propri fabbisogni e le specifiche
+tecniche richieste per l’erogazione del servizio/della fornitura oggetto del presente Appalto, approvati con
+Determina del Direttore Generale del 15/12/2026.
+Il Servizio Centrale Unica di Committenza, in qualità di Soggetto Aggregatore, ai sensi dell’art. 9 del D.L.
+24 aprile 2014, n. 66, è responsabile della pubblicazione e della successiva aggiudicazione della procedura
+in oggetto.
+Molise Dati è responsabile della stipula del Contratto con l’Operatore Economico aggiudicatario della
+procedura e della gestione di eventuali contenziosi emersi successivamente a tale data.
+Il luogo di svolgimento del servizio è la Regione Molise (codice NUTS ITF2).
+Il Responsabile Unico del Progetto, nominato dalla stazione appaltante ai sensi dell’articolo 15 comma 1
+del Codice è l’Ing [nome] Direttore Area Infrastrutture Cloud e sicurezza ICT di Molise Dati spa.
+In conformità a quanto previsto dall’art. 15, comma 4, il Responsabile del procedimento per la fase di
+affidamento è l’Ing [nome] Direttore del Servizio Centrale Unica di Committenza della Regione
+Molise.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 6 di 56
+La presente procedura è riferita alla Fase I dell’intervento unitario “Ecosistema Molise CyberSecurity”,
+ammesso al cofinanziamento del PR Molise FESR FSE+ 2021-2027 e sviluppato in attuazione degli
+indirizzi approvati con Deliberazione della Giunta regionale n. 84 del 30 marzo 2026 e dei successivi atti
+attuativi.
+Il Progetto Tecnico-Economico della Fase I, predisposto da Molise Dati S.p.A., è stato approvato con
+Determinazione del Servizio Sistemi Informativi e Transizione al Digitale n. 5312 dell’8 settembre 2026,
+unitamente alla rimodulazione interna del quadro economico, ferma restando la dotazione complessiva
+della Fase I pari a euro 2.700.000,00.
+La Regione Molise mantiene la titolarità dell’intervento e le funzioni di indirizzo, programmazione,
+monitoraggio, controllo e rendicontazione. Molise Dati S.p.A., nell’ambito del modello di auto-organizzazione definito dagli atti regionali e dalla convenzione attuativa, opera quale soggetto attuatore
+tecnico-operativo e cura le procedure di affidamento di propria competenza, nel rispetto del D.Lgs.
+36/2023, della disciplina regionale in materia di committenza e delle verifiche di competenza della
+Centrale Unica di Committenza regionale.
+Il presente Disciplinare disciplina l’affidamento integrato, in lotto unico, delle componenti P1 «Servizi
+specialistici tecnologici e progettuali, software, piattaforme e integrazioni» (dotazione € 1.900.000,00
+IVA inclusa) e P3 «Azione di sistema per il posizionamento e il marketing territoriale» (dotazione €
+200.000,00 IVA inclusa), per una dotazione complessiva di € 2.100.000,00 IVA inclusa. Restano estranee
+al presente affidamento le azioni di sistema scientifiche P2 (€ 300.000,00), attuate mediante cooperazione
+con Università e organismi di ricerca con rimborso dei costi, e le attività tecnico-operative direttamente
+svolte da Molise Dati S.p.A. P4 (€ 300.000,00, al costo). L’accorpamento è coerente con la possibilità di
+procedura integrata espressamente contemplata dal paragrafo 2.2.3, lettera b), dell’Allegato 1 alla DGR
+n. 84/2026, ferma la motivazione del lotto unico ai sensi dell’art. 58 del Codice.
+1 PIATTAFORMA TELEMATICA
+1.1 Piattaforma telematica di negoziazione
+L’utilizzo della Piattaforma comporta l’accettazione tacita ed incondizionata di tutti i termini, le
+condizioni di utilizzo e le avvertenze contenute nei documenti di gara e, in particolare, del Regolamento
+UE n. 910/2014 (di seguito anche “Regolamento eIDAS - electronic IDentification Authentication and
+Signature”), del d.lgs. n. 82/2005 recante “Codice dell’amministrazione digitale” (di seguito anche
+“CAD”) e delle Linee Guida AgID, approvate con Determinazione n. 137/2023, nonché di quanto portato
+a conoscenza degli utenti tramite le comunicazioni sulla Piattaforma medesima.
+L’utilizzo della Piattaforma avviene nel rispetto dei principi di autoresponsabilità e di diligenza
+professionale, secondo quanto previsto dall’art. 1176, comma 2, del Codice civile.
+La presentazione dell’offerta mediante la Piattaforma è a totale ed esclusivo rischio dell’Operatore
+Economico, il quale si assume qualsiasi rischio in caso di mancata o tardiva ricezione dell’offerta
+medesima, dovuta, a mero titolo esemplificativo e non esaustivo, a malfunzionamenti degli strumenti
+telematici utilizzati, a difficoltà di connessione e trasmissione, a lentezza dei collegamenti o a qualsiasi
+altro motivo, restando esclusa qualsivoglia responsabilità della Stazione Appaltante ove per ritardoDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 7 di 56
+o disguidi o motivi tecnici o di altra natura, l’offerta non pervenga entro il previsto termine
+perentorio di scadenza. Si invitano pertanto gli Operatori Economici concorrenti ad avviare tali attività
+con congruo anticipo rispetto alla scadenza prevista onde evitare la non completa e quindi mancata
+trasmissione dell’offerta entro il termine previsto.
+La Stazione Appaltante non assume alcuna responsabilità per perdita di documenti e dati,
+danneggiamento di file e documenti, ritardi nell’inserimento di dati, documenti e/o nella
+presentazione della domanda, malfunzionamento, danni, pregiudizi derivanti all’Operatore
+Economico, da:
+ difetti di funzionamento delle apparecchiature e dei sistemi di collegamento e programmi impiegati
+dal singolo Operatore Economico per il collegamento alla Piattaforma;
+ utilizzo della Piattaforma da parte dell’Operatore Economico in maniera non conforme a quanto
+previsto negli atti di gara o in specifiche guide.
+In caso di mancato funzionamento della Piattaforma o di malfunzionamento dello stesso, non dovuti alle
+predette circostanze, che impediscono la corretta presentazione delle offerte, al fine di assicurare la
+massima partecipazione, la Stazione Appaltante può disporre la sospensione del termine di presentazione
+delle offerte per un periodo di tempo necessario a ripristinare il normale funzionamento dello stesso e la
+proroga dei termini per una durata proporzionale alla durata del mancato o non corretto funzionamento,
+tenuto conto della gravità dello stesso.
+La proroga o la riapertura del termine di scadenza di presentazione delle offerte limitata ad un
+periodo massimo di 48 ore dalla data di scadenza indicata nel bando è resa nota sulla Piattaforma,
+sul Portale e sul sito internet della Stazione Appaltante, unitamente all’indicazione della durata e
+dei motivi del malfunzionamento. In tali casi, non è richiesta la pubblicazione di una rettifica al
+bando di gara ai sensi dell’articolo 27 del codice, né la riedizione della procedura.
+Nel caso in cui la proroga dei termini per la presentazione delle offerte abbia una durata superiore,
+la stazione appaltante rettifica il bando di gara con indicazione della nuova scadenza.
+Nei soli casi in cui la sospensione o la proroga dei termini non siano considerati idonei a garantire
+la par condicio dei partecipanti e/o la segretezza delle offerte, la stazione appaltante procede alla
+riedizione della procedura.
+La Stazione Appaltante si riserva di agire in tal modo anche quando, esclusa la negligenza dell’Operatore
+Economico, non sia possibile accertare la causa del mancato funzionamento o del malfunzionamento.
+Le attività e le operazioni effettuate nell'ambito della Piattaforma sono registrate e attribuite all’Operatore
+Economico e si intendono compiute nell’ora e nel giorno risultanti dalle registrazioni di sistema.
+Il sistema operativo della Piattaforma è sincronizzato sulla scala di tempo nazionale di cui al decreto del
+Ministro dell'industria, del commercio e dell'artigianato 30 novembre 1993, n. 591, tramite protocollo
+NTP o standard superiore.
+L’acquisto, l’installazione e la configurazione dell’hardware, del software, dei certificati digitali di firma,
+della casella di PEC o comunque di un indirizzo di servizio elettronico di recapito certificato qualificato,DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 8 di 56
+nonché dei collegamenti per l’accesso alla rete Internet, restano a esclusivo carico dell’Operatore
+Economico.
+La piattaforma è accessibile in qualsiasi orario dalla data di pubblicazione del bando alla data di
+scadenza del termine di presentazione delle offerte.
+1.2 Dotazioni tecniche
+Ai fini della partecipazione alla presente procedura, ogni Operatore Economico deve dotarsi, a propria
+cura, spesa e responsabilità della strumentazione tecnica ed informatica conforme a quella indicata nel
+presente disciplinare.
+In ogni caso è indispensabile:
+ disporre almeno di un personal computer conforme agli standard aggiornati di mercato, con
+connessione internet e dotato di un comune browser idoneo ad operare in modo corretto sulla
+Piattaforma;
+ disporre di un sistema pubblico per la gestione dell’identità digitale (SPID) di cui all’art. 64
+del decreto legislativo 7 marzo 2005, n. 82 o di altri sistemi di autenticazione forte (es. CIE o
+CNS); in caso di operatore economico extra-UE, disporre di un’identità digitale compatibile con
+il framework di autenticazione stabilito dalla PAD di riferimento e caratterizzata da un Level of
+Assurance (LoA) pari o superiore a 3, in conformità agli standard ISO/IEC 29115 (e relative
+evoluzioni);
+ avere un domicilio digitale presente negli indici di cui agli articoli 6-bis e 6 ter del decreto
+legislativo 7 marzo 2005, n. 82;
+ avere da parte del legale rappresentante dell’Operatore Economico (o da persona munita di
+idonei poteri di firma) un certificato di firma digitale, in corso di validità, rilasciato da:
+o un organismo incluso nell’elenco pubblico dei certificatori tenuto dall’Agenzia per
+l’Italia Digitale (previsto dall’art. 29 del decreto legislativo n. 82/05);
+o un certificatore operante in base a una licenza o autorizzazione rilasciata da uno Stato
+membro dell’Unione europea e in possesso dei requisiti previsti dal Regolamento n.
+910/14;
+o un certificatore stabilito in uno Stato non facente parte dell’Unione europea quando
+ricorre una delle seguenti condizioni;
+ il certificatore possiede i requisiti previsti dal Regolamento n. 910/14 ed è qualificato in uno stato
+membro;
+ il certificato qualificato è garantito da un certificatore stabilito nell’Unione Europea, in possesso
+dei requisiti di cui al regolamento n. 910014;
+ il certificato qualificato, o il certificatore, è riconosciuto in forza di un accordo bilaterale o
+multilaterale tra l’Unione Europea e paesi terzi o organizzazioni internazionali.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 9 di 56
+1.3 Identificazione
+Per poter presentare offerta è necessario accedere alla Piattaforma. L’accesso avviene a partire dal Portale
+https://cuc.regione.molise.it/ attraverso il pulsante “Accedi”, previa registrazione. La registrazione è
+gratuita e l’accesso è consentito a seguito dell’identificazione dell’Operatore Economico.
+L’identificazione avviene o mediante il sistema pubblico per la gestione dell’identità digitale di cittadini
+e imprese (SPID) o attraverso gli altri sistemi di autenticazione forte. In alternativa è consentito l’accesso
+con username e password.
+Eventuali richieste di assistenza di tipo informatico riguardanti l’identificazione e l’accesso al Sistema
+devono essere effettuate attraverso il servizio di supporto telefonico che è attivo nelle giornate dal lunedì
+al venerdì nelle fasce orarie dalle 8:30 alle 13:30 e dalle 14:30 alle 17:30 al seguente numero: +39
+0874429082. Le segnalazioni possono anche essere inviate tramite e-mail all’indirizzo di posta
+elettronica infocuc@regione.molise.it
+2 DOCUMENTAZIONE DI GARA, CHIARIMENTI E COMUNICAZIONI
+2.1 Documenti di gara
+La documentazione di gara, ai sensi dell’art. 82 comma 1 del Codice, comprende:
+ Capitolato Tecnico;
+ Relazione Generale Illustrativa;
+ Disciplinare di gara;
+ Allegato 1 – Schema domanda di partecipazione e dichiarazioni amministrative;
+ Allegato 2 – Schema attestazione pagamento bollo;
+ Allegato 3 - Schema di Contratto;
+ Allegato 4 – Modello di offerta economica;
+ DGUE in formato XML;
+ Determina di indizione;
+ Manuale Operativo
+La documentazione di gara è accessibile gratuitamente, per via elettronica, al seguente link:
+https://cuc.regione.molise.it.
+2.2 Chiarimenti
+È possibile formulare richieste di chiarimenti mediante la proposizione di quesiti scritti da inoltrare entro
+i termini riportati nella Piattaforma, in via telematica, attraverso apposita funzionalità “Richiedi
+Chiarimento” disponibile sulla Piattaforma ed accessibile dal dettaglio della procedura.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 10 di 56
+Le richieste pervenute oltre il termine indicato non saranno prese in considerazione. Non verranno
+evase richieste di chiarimento pervenute in modo difforme a quanto previsto nel presente paragrafo.
+Le richieste di chiarimenti e le relative risposte dovranno essere formulate esclusivamente in lingua
+italiana.
+Le risposte alle richieste di chiarimenti presentate in tempo utile sono fornite in formato elettronico
+almeno 6 giorni prima della scadenza del termine fissato per la presentazione delle offerte, mediante
+pubblicazione delle richieste in forma anonima e delle relative risposte nella sezione denominata
+Chiarimenti, presente nel dettaglio della procedura ovvero nella sezione “Comunicazioni”, concernente
+la procedura in oggetto.
+Si invitano gli Operatori Economici a visionare costantemente tali sezioni della Piattaforma, l’area
+pubblica Bandi di Gara – Gare e Procedure in corso del Portale o il sito istituzionale.
+2.3 Comunicazioni
+Tutte le comunicazioni e gli scambi di informazioni tra Stazione Appaltante e Operatori Economici sono
+eseguiti in conformità con quanto disposto dal decreto legislativo n. 82/05, tramite la Piattaforma.
+L’Operatore Economico elegge domicilio digitale per la partecipazione alla presente iniziativa di gara
+presso la PEC indicata nella Piattaforma, ai sensi degli articoli 6-bis, 6-ter, 6-quater del decreto legislativo
+n. 82/05.
+In caso di malfunzionamento della Piattaforma, la Stazione Appaltante provvederà all’invio di qualsiasi
+comunicazione al domicilio digitale presente negli indici di cui ai richiamati articoli 6-bis,6-ter, 6-quater
+del decreto legislativo n. 82/05.
+In caso di raggruppamenti temporanei, GEIE, aggregazioni di rete o consorzi ordinari, anche se non ancora
+costituiti formalmente, gli operatori economici raggruppati, aggregati o consorziati eleggono domicilio
+digitale presso il mandatario/capofila al fine della ricezione delle comunicazioni relative alla presente
+procedura.
+In caso di consorzi di cui all’art. 65 lett. b), c), d) del Codice, la comunicazione recapitata nei modi sopra
+indicati al consorzio si intende validamente resa a tutte le consorziate.
+In caso di avvalimento, la comunicazione recapitata all’offerente nei modi sopra indicati si intende
+validamente resa a tutti gli operatori economici ausiliari.
+3 OGGETTO DELL’APPALTO E IMPORTO
+La presente procedura ha ad oggetto i servizi integrati per la definizione, lo sviluppo e la valorizzazione
+del concept tecnologico dell’Ecosistema Molise CyberSecurity. Sono ricomprese: P1 – progettazione
+specialistica, modelli strategici e industriali, architetture e cybersicurezza, software, piattaforme, prototipi,
+integrazioni, testing e capacity building, P3 – strategia di posizionamento, identità istituzionale,
+comunicazione digitale, sito web, materiali, eventi e networking, osservatorio pubblico e indicatori
+territoriali, nei limiti dei dati effettivamente disponibili e autorizzati.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 11 di 56
+Il settore dei trasporti e della logistica costituisce nell’ambito applicativo prioritario e dimostrativo, senza
+carattere esclusivo. Le architetture, i modelli e le soluzioni devono essere scalabili, interoperabili e
+riutilizzabili in ulteriori comparti economici, produttivi e istituzionali.
+L’appalto è costituito da un unico lotto, comprendente P1 e P3. L’integrazione tecnica e temporale tra il
+concept tecnologico, le architetture, i prototipi e i contenuti di valorizzazione istituzionale richiede
+coerenza unitaria di identità, dati, piattaforme digitale, sicurezza, accessibilità e risultati comunicati. La
+separazione in lotti esporrebbe l’intervento al rischio di duplicazione di sito e dashboard, disallineamento
+delle interfacce e delle milestone, sovrapposizioni di costi e responsabilità non univoche si integrazione e
+collaudo. Il lotto unico consente un presidio unitario e verifiche coordinate, mantenendo contabilità e
+deliverable distinti per P1 e P3. La motivazione è resa ai sensi dell’art. 58 del D.lgs 36/2023 e
+dell’Allegato 1 alla DGR n. 84/2026, par. 2.2.3 lett. b).
+Il valore complessivo dell’Appalto, per i 24 mesi dell’Appalto, è pari a € 1.721.311,48, IVA esclusa e/o
+di altre imposte e contributi di legge, nonché degli oneri per la sicurezza dovuti a rischi da interferenze
+come di seguito dettagliato:
+n. Descrizione dei servizi CPV
+P
+(principale)
+S
+(Secondaria)
+Valore complessivo
+a base d’asta
+(€, IVA esclusa)
+1
+P1 A – Modello strategico,
+operativo e industriale
+72000000
+79340000
+P
+S
+€ 272.453,45
+P1 B – Architettura tecnologica e
+modello di cybersicurezza € 544.906,90
+P1 C – Piattaforme software,
+prototipi e integrazioni € 428.141,13
+P1 D – Supporto specialistico
+all’attuazione, testing e collaudo € 155.687,69
+P1 E - Capacity building,
+partenariati e finanza
+complementare
+€ 77.843,84
+P3 – Posizionamento e marketing
+territoriale € 155.457,80
+A) Importo a base d’asta € 1.634.490,81
+B) Oneri per la sicurezza da interferenze non soggetti a ribasso € 0,00
+A) +B) Importo complessivo dell’appalto € 1.634.490,81DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 12 di 56
+Gli oneri per la sicurezza da interferenze sono pari a 0,00 € poiché, ai sensi dell’art. 26 comma 3-bis del
+d.lgs 81/2008, i servizi oggetto del presente appalto non rientrano tra quelli obbligatori previsti dal
+medesimo dlgs.
+Le 5 voci A-E rappresentano l’articolazione tecnico indicativa della sola P1; P3 mantiene la propria
+dotazione e autonoma tracciabilità ai fini della verifica dell’avanzamento effettivo e della rendicontazione.
+Non si tratta di lotti autonomi, né di basi d’asta separate. La somma delle componenti costituisce il valore
+del lotto unico.
+L’importo degli oneri della sicurezza è pari a 0,00 € poiché la presente procedura di gara, per la peculiarità
+dell’oggetto, non rientra tra quelle per le quali è previsto l’obbligo di cui al comma 3 dell’art.26 del D.Lgs.
+n. 81/2008 e s.m.
+È comunque obbligo di ciascun Operatore Economico elaborare, relativamente ai costi della sicurezza
+afferenti all’esercizio della propria attività, il documento di valutazione dei rischi e di provvedere
+all’attuazione delle misure di sicurezza necessarie per eliminare o ridurre al minimo i rischi specifici
+connessi con l’attività svolta dallo stesso.
+I valori presunti della procedura sono stati calcolati sulla base dei fabbisogni stimati espressi daMolise
+Dati spa. Pertanto, suddetto Valore non è in alcun modo impegnativo o vincolante né per la Stazione
+Appaltante né per le Amministrazioni contraenti nei confronti dell’Operatore Economico aggiudicatario.
+In considerazione della natura intellettuale dei servizi oggetto dell’affidamento, non sono separatamente
+quantificati i costi della manodopera e, ai sensi dell’art. 108, comma 9, del Codice, non è richiesta
+nell’offerta economica l’indicazione separata dei costi della manodopera e degli oneri aziendali per la
+salute e la sicurezza sui luoghi di lavoro. Restano fermi gli obblighi di legge in materia di lavoro, salute e
+sicurezza.
+Il contratto collettivo applicato è il CCNL Commercio, Terziario individuato tenuto conto del settore e
+della zona nella quale si eseguono le prestazioni e sulla base del criterio di maggiore rappresentatività sul
+piano nazionale e il cui ambito di applicazione sia strettamente connesso all’attività oggetto dell’appalto
+svolta dall’impresa anche in maniera prevalente in conformità alle disposizioni di cui all’articolo 2
+dell’Allegato I.01 del Codice introdotto dall’art. 73 del d. lgs. 209/2024.
+Ai sensi dell’art. 11, comma 3, del Codice – nei casi di cui ai commi 2 e 2-bis - gli Operatori Economici
+possono indicare nella propria offerta il differente contratto collettivo da essi applicato, purché
+garantisca ai dipendenti le stesse tutele di quello indicato dalla Stazione Appaltante.
+Per consentire alla Stazione Appaltante lo svolgimento delle verifiche di equivalenza di cui al comma 4
+del sopracitato art. 11, gli Operatori Economici devono trasmettere, in sede di partecipazione, la
+dichiarazione di equivalenza. Resta ferma l’applicazione della presunzione di equivalenza al verificarsi
+delle fattispecie di cui all’art. 3 dell’Allegato I.01 del Codice introdotto dall’art. 73 del d. lgs. 209/2024.
+L’intervento è finanziato a valere sul PR Molise FESR FSE+ 2021-2027, Priorità 1, Obiettivo specifico
+RSO1.1, Azione 1.1.2, secondo il quadro finanziario e contabile approvato dalla Regione Molise.
+Sono escluse dal corrispettivo contrattuale le attività riservate a P2 e P4. La distinta imputazione dei costi
+e degli output P1/P3 è assicurata dall’offerta economica analitica, dai report di avanzamento e dalle
+evidenze di accettazione, senza doppie imputazioni o benefici selettivi a favore di singole impreseDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 13 di 56
+3.1 Revisione prezzi
+Qualora nel corso di esecuzione del contratto, al verificarsi di particolari condizioni di natura oggettiva,
+si determina una variazione, in aumento o in diminuzione, del costo del servizio superiore al cinque per
+cento dell’importo complessivo, i prezzi sono aggiornati automaticamente, nella misura dell’ottanta per
+cento del valore eccedente la variazione del 5 per cento applicata alle prestazioni da eseguire. Ai fini della
+determinazione della variazione dei costi e dei prezzi si utilizzano gli indici dei prezzi alla produzione dei
+servizi prediligendo i valori degli indici “business to business” (BtoB) per settore economico ATECO
+“Produzione di software, consulenza informativa e attività connesse”.A tal fine, l’Amministrazione
+contraente monitora l’andamento dei suddetti indici con cadenza annuale.
+Ai sensi dell’articolo 3 dell’Allegato II.2-bis del Codice, introdotto dall’art. 86 del d. lgs. n. 209/2024, la
+revisione dei prezzi è attivata automaticamente da parte della Stazione Appaltante qualora la variazione
+dell’indice sintetico superi, in aumento o in diminuzione, la soglia del 5% sopra richiamata.
+Al verificarsi di particolari condizioni di natura oggettiva indicate al primo capoverso, si applica la
+revisione dei prezzi anche ai contratti di subappalto e ai subcontratti comunicati alla stazione appaltante.
+Nel caso di attivazione del subappalto, si applica quanto previsto dall’articolo 8 dell’Allegato II.2-bis
+introdotto dal d. lgs. n. 209/2024.
+4 DURATA DELL’APPALTO, OPZIONI E RINNOVI
+4.1 Durata
+Il Contratto avrà durata di 24 mesi, a decorrere dall’avvio dell’esecuzione contrattuale risultante da
+apposito verbale o ordine del RUP/DEC.
+L’Amministrazione Contraente si riserva, inoltre, la facoltà di risolvere il Contratto in qualunque
+momento, senza ulteriori oneri per la medesima, qualora disposizioni legislative e regolamentari, non ne
+consentano la prosecuzione in tutto o in parte, ovvero negli altri casi stabiliti dal Contratto medesimo.
+Il programma proposto e il Piano di Lavoro approvato devono coordinare i deliverable i P1 (sottoambiti
+A-E) e P3, comprese le consegne P3.1-P3.6 e i controlli a M6, M12, M18 e M24 previsti nel Capitolato
+Tecnico.
+L’esecuzione contrattuale deve restare coerente con il cronoprogramma della Fase I, che prevede la fase
+esecutiva principale tra il T2 2027 e il T2 2029 e il complemento delle verifiche, della rendicontazione e
+della chiusura della fase I entro il T2 2030.
+4.2 Modifica del contratto in corso di esecuzione
+Non sono previste opzioni e/o proroghe.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 14 di 56
+5 SOGGETTI AMMESSI IN FORMA SINGOLA E ASSOCIATA E
+CONDIZIONI DI PARTECIPAZIONE
+Gli Operatori Economici, anche stabiliti in altri Stati membri, possono partecipare alla presente gara in
+forma singola o associata, secondo le disposizioni dell’art. 65 del Codice, purché in possesso dei requisiti
+prescritti dai successivi articoli.
+Ai soggetti costituiti in forma associata si applicano le disposizioni di cui agli artt. 67 e 68 del Codice.
+I consorzi di cui all’art. 65, comma 2, lettere b), c) e d) e dell’art. 66, comma 1, lett. g) del Codice sono
+tenuti ad indicare, in sede di offerta, per quali consorziate il consorzio concorre; qualora la consorziata
+designata sia, a sua volta, un consorzio di cui all’art. 65, comma 2, lettere b) e c), è tenuto ad indicare, in
+sede di partecipazione, le consorziate per le quali concorre.
+La partecipazione alla gara in qualsiasi altra forma da parte delle consorziate designate dal consorzio
+offerente determina l’esclusione del medesimo se sono integrati i presupposti di cui all’art. 95, comma 1,
+lettera d) sempre che l’Operatore Economico non dimostri che la circostanza non ha influito sulla gara,
+né è idonea a incidere sulla capacità di rispettare gli obblighi contrattuali, fatta salva la facoltà di cui
+all’art. 97 del Codice.
+Nel caso di consorzi di cui all’art. 65, comma 2, lettere b), c) e d) del Codice, le consorziate designate dal
+consorzio per l’esecuzione del contratto non possono, a loro volta, a cascata, indicare un altro soggetto
+per l’esecuzione.
+Ai sensi dell’art. 67, comma 7, come novellato dall’art. 27, comma 1, lett. f) del d. lgs. 209/2024, è vietata
+la partecipazione a più di un consorzio stabile di cui all’art. 65, comma 2, lett. d).
+L’Operatore Economico che partecipa alla gara in una delle forme di seguito indicate è escluso nel caso
+in cui la Stazione Appaltante accerti la sussistenza di rilevanti indizi tali da far ritenere che le offerte degli
+Operatori Economici siano imputabili ad un unico centro decisionale a cagione di accordi intercorsi con
+altri Operatori Economici partecipanti alla stessa gara/ al medesimo lotto:
+ partecipazione in più di un raggruppamento temporaneo o consorzio ordinario di concorrenti o
+aggregazione di Operatori Economici aderenti al contratto di rete (nel prosieguo, aggregazione di
+retisti)
+ partecipazione sia in raggruppamento o consorzio ordinario di concorrenti sia in forma
+individuale:
+ partecipazione sia in aggregazione di retisti sia in forma individuale. Tale esclusione non si applica
+alle retiste non partecipanti all’aggregazione, le quali possono presentare offerta, per la medesima
+gara, in forma singola o associata;
+ partecipazione di un consorzio che ha designato una consorziata esecutrice la quale, a sua volta,
+partecipa in una qualsiasi altra forma.
+Nel caso venga accertato quanto sopra, si provvede ad informare gli Operatori Economici coinvolti i quali
+possono, entro 10 giorni, dimostrare che la circostanza non ha influito sulla partecipazione né è idonea a
+incidere sulla capacità di rispettare gli obblighi contrattuali eventualmente derivanti dall’aggiudicazione.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 15 di 56
+***
+Le aggregazioni tra imprese aderenti al contratto di rete di cui all’art. 65, comma 2, lett. g), del Codice,
+rispettano la disciplina prevista per i raggruppamenti temporanei di imprese in quanto compatibile. In
+particolare:
+a) nel caso in cui la rete sia dotata di organo comune con potere di rappresentanza e soggettività
+giuridica (cd. rete - soggetto), l’aggregazione di imprese di rete partecipa a mezzo dell’organo
+comune, che assumerà il ruolo della mandataria, qualora in possesso dei relativi requisiti. L’organo
+comune potrà indicare anche solo alcune tra le imprese retiste per la partecipazione alla gara ma
+dovrà obbligatoriamente far parte di queste;
+b) nel caso in cui la rete sia dotata di organo comune con potere di rappresentanza ma priva di
+soggettività giuridica (cd. rete-contratto), l’aggregazione di imprese di rete partecipa a mezzo
+dell’organo comune, che assumerà il ruolo della mandataria, qualora in possesso dei requisiti
+previsti per la mandataria e qualora il contratto di rete rechi mandato allo stesso a presentare
+domanda di partecipazione o offerta per determinate tipologie di procedure di gara. L’organo
+comune potrà indicare anche solo alcune tra le imprese retiste per la partecipazione alla gara ma
+dovrà obbligatoriamente far parte di queste;
+c) nel caso in cui la rete sia dotata di organo comune privo di potere di rappresentanza ovvero sia
+sprovvista di organo comune, oppure se l’organo comune è privo dei requisiti di qualificazione,
+l’aggregazione di imprese di rete partecipa nella forma del raggruppamento costituito o
+costituendo, con applicazione integrale delle relative regole.
+Per tutte le tipologie di rete, la partecipazione congiunta alle gare deve risultare individuata nel contratto
+di rete come uno degli scopi strategici inclusi nel programma comune, mentre la durata dello stesso dovrà
+essere commisurata ai tempi di realizzazione dell’appalto.
+Ad un raggruppamento temporaneo può partecipare anche un consorzio di cui all’art. 65, comma 2, lettera
+b), c), d) e f).
+Ai sensi dell’art. 186-bis, comma 6 del R.D. 16 marzo 1942, n. 267, l’impresa in concordato preventivo
+con continuità aziendale può concorrere anche riunita in RTI purché non rivesta la qualità di mandataria
+e sempre che le altre imprese aderenti al RTI non siano assoggettate ad una procedura concorsuale.
+
+6 REQUISITI GENERALI
+Sono esclusi dalla gara gli Operatori Economici per i quali sussistono cause di esclusione automatica di
+cui all’art. 94 del Codice, mentre la sussistenza delle cause di esclusione non automatica di cui all’art. 95
+dovrà essere accertata previo contraddittorio.
+La stazione appaltante verifica il possesso dei requisiti di ordine generale accedendo al fascicolo virtuale
+dell’operatore economico (di seguito: FVOE), fatto salvo quanto previsto nel paragrafo 25.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 16 di 56
+Nella domanda di partecipazione, gli operatori economici acconsentono al trattamento dei dati tramite il
+FVOE, nel rispetto di quanto previsto dal codice in materia di protezione dei dati personali, di cui al
+decreto legislativo 30 giugno 2003, n.196.
+Costituisce causa di esclusione degli Operatori Economici dalla procedura di gara il mancato rispetto, al
+momento della presentazione dell'offerta, degli obblighi in materia di lavoro delle persone con disabilità
+di cui alla legge 12 marzo 1999, n. 68, oltre che ai sensi dell’art. 94, comma 5, lettera b), del Codice.
+Sono comunque esclusi gli Operatori Economici che abbiano affidato incarichi in violazione dell’art. 53,
+comma 16-ter, del D. Lgs. del 2001 n. 165 a soggetti che hanno esercitato, in qualità di dipendenti, poteri
+autoritativi o negoziali presso l’Amministrazione contraente negli ultimi tre anni.
+In caso di partecipazione dei soggetti di cui all’articolo 65, comma 2, lettera e), f) g) e h) del Codice, i
+requisiti di cui al presente paragrafo sono posseduti da ciascun componente del
+raggruppamento/consorzio/GEIE anche da costituire, nonché dal GEIE medesimo, e da ciascun
+componente dell’aggregazione di rete che partecipa alla gara nonché dall’organo comune nel caso in cui
+questi abbia soggettività giuridica.
+In caso di partecipazione di consorzi di cui all’articolo 65, comma 2, lettere b) e c) e d) del Codice, i
+requisiti di cui al presente paragrafo sono posseduti dal consorzio, dalle consorziate indicate quali
+esecutrici e dalle consorziate che prestano i requisiti.
+La mancata accettazione delle clausole contenute nel Protocollo di legalità/patto di integrità e il mancato
+rispetto dello stesso costituiscono causa di esclusione dalla gara, ai sensi dell’art. 83 bis del decreto
+legislativo n. 159/2011.
+6.1 Self cleaning
+Al ricorrere di fattispecie rilevanti ai sensi degli articoli 94, ad eccezione del comma 6, e dell’art. 95, ad
+eccezione del comma 2, l’Operatore Economico può fornire prova di aver adottato misure di self-cleaning idonee a dimostrare la sua affidabilità ai fini della partecipazione alla procedura in oggetto e
+consentire alla Stazione Appaltante ogni opportuna valutazione.
+Se la causa di esclusione si è verificata prima della presentazione dell’offerta, l’operatore economico
+indica nel DGUE la causa ostativa e, alternativamente:
+- descrive le misure adottate ai sensi dell’articolo 96, comma 6 del Codice;
+- motiva l’impossibilità ad adottare dette misure e si impegna a provvedere successivamente.
+L’adozione delle misure è comunicata alla stazione appaltante.
+Se la causa di esclusione si è verificata successivamente alla presentazione dell’offerta, l’operatore
+economico adotta le misure di cui al comma 6 dell’articolo 96 del Codice dandone comunicazione alla
+stazione appaltante.
+Sono considerate misure sufficienti il risarcimento o l’impegno a risarcire qualunque danno causato dal
+reato o dall’illecito, la dimostrazione di aver chiarito i fatti e le circostanze in modo globale collaborando
+attivamente con le autorità investigative e di aver adottato provvedimenti concreti, di carattere tecnico,
+organizzativo o relativi al personale idonei a prevenire ulteriori reati o illeciti.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 17 di 56
+Le misure adottate dagli Operatori Economici sono valutate da parte della Stazione Appaltante
+considerando la gravità e le particolari circostanze del reato o dell'illecito, nonché la tempestività della
+loro assunzione. Se la Stazione Appaltante ritiene che le misure adottate siano sufficienti e tempestive,
+l’Operatore Economico non è escluso; in caso alternativo, ne comunica le ragioni dell’esclusione.
+Non può avvalersi del self-cleaning l’Operatore Economico escluso con sentenza definitiva dalla
+partecipazione alle procedure di affidamento o di concessione, nel corso del periodo di esclusione
+derivante da tale sentenza.
+Nel caso in cui un raggruppamento/consorzio abbia estromesso o sostituito un partecipante/esecutore
+interessato da una clausola di esclusione di cui agli articoli 94 e 95 del Codice, si valutano le misure
+adottate ai sensi dell’art. 97 del Codice al fine di decidere sull’esclusione.
+7 REQUISITI SPECIALI E MEZZI DI PROVA
+I concorrenti, a pena di esclusione, devono essere in possesso dei requisiti previsti nei successivi sotto-paragrafi, entro il termine di scadenza della presentazione delle offerte.
+La Stazione Appaltante verifica il possesso dei requisiti di ordine speciale accedendo al fascicolo virtuale
+dell’Operatore Economico (di seguito anche “FVOE”), operativo presso la Banca Dati Nazionale Contratti
+Pubblici (BDNCP) gestita dall’Autorità, in conformità alla delibera ANAC n. 464/2022. A tal fine, ai
+sensi del comma 5-bis dell’art. 35, introdotto con d. lgs. n. 209/2024, gli Operatori Economici trasmettono
+in sede di partecipazione il proprio consenso al trattamento dei dati tramite fascicolo virtuale nel rispetto
+di quanto previsto dal Codice in materia di protezione dei dati personali ai fini della suddetta verifica da
+parte della Stazione Appaltante.
+L’Operatore Economico è tenuto ad inserire nel FVOE i dati e le informazioni richieste per la comprova
+dei requisiti, qualora questi non siano già presenti nel fascicolo o non siano già in possesso della Stazione
+Appaltante e non possano essere acquisiti d’ufficio da quest’ultima.
+7.1 Requisiti di idoneità professionale
+Gli Operatori devono essere in possesso dei seguenti requisiti:
+a) Iscrizione, per attività inerenti a quelle oggetto di gara, nel Registro della camera di
+commercio, industria, artigianato e agricoltura dello Stato di residenza, in conformità a quanto
+previsto dall’art. 100, comma 3, del Codice.
+L’Operatore Economico non stabilito in Italia ma in altro Stato Membro o in uno dei Paesi di cui all’art.
+100, comma 3 del Codice, è richiesto di dichiarare di essere iscritto in uno dei registri professionali o
+commerciali degli altri Stati membri di cui all’allegato II.11 del Codice.
+La comprova del requisito è acquisita d’ufficio dalla Stazione Appaltante tramite il FVOE. Gli Operatori
+in altri Stati Membri caricheranno nel fascicolo virtuale i dati e le informazioni utili alla comprova del
+requisito, se disponibili.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 18 di 56
+7.2 Requisiti di Capacità economica e finanziaria
+Ai sensi dell’art. 100, comma 11 del Codice, come novellato dall’art. 32 del d. lgs. n. 209/2024, la Stazione
+Appaltante ha previsto i seguenti requisiti di capacità economica e finanziaria in ragione della durata,
+della complessità e della rilevanza tecnico-organizzativa dell’affidamento:
+a) Fatturato globale maturato nei migliori tre anni degli ultimi cinque precedenti a quello in cui è
+stata pubblicata la gara almeno pari a €2.000.000,00 (IVA esclusa);
+La comprova del requisito è fornita mediante uno dei seguenti documenti:
+ per la società di capitali mediante bilanci, estratti di essi, approvati alla data di scadenza del termine
+per la presentazione delle offerte corredati dalla nota integrativa;
+ per gli operatori economici costituiti in forma d’impresa individuale ovvero di società di persone
+mediante copia del Modello Unico o la Dichiarazione IVA;
+ dichiarazione resa, ai sensi e per gli effetti dell’art. 47 del decreto del Presidente della Repubblica
+n. 445/2000, dal soggetto o organo preposto al controllo contabile della società ove presente,
+attestante la misura e la tipologia del fatturato dichiarato in sede di partecipazione.
+Per le imprese che abbiano iniziato l’attività da meno di tra anni, il requisito di fatturato è rapportato al
+periodo di attività effettivamente svolto.
+7.3 Requisiti di Capacità tecnica e professionale
+a) Esecuzione negli ultimi dieci anni dalla data di pubblicazione della gara di almeno n. 1 servizio
+analogo a quello oggetto del presente affidamento.
+La comprova del requisito è fornita mediante:
+ certificati rilasciati dall’amministrazione/ente contraente, con l’indicazione dell’oggetto,
+dell’importo e del periodo di esecuzione;
+ contratti stipulati con le amministrazioni pubbliche, completi di copia delle fatture quietanzate
+ovvero dei documenti bancari attestanti il pagamento delle stesse;
+ attestazioni rilasciate dal committente privato, con l’indicazione dell’oggetto, dell’importo e del
+periodo di esecuzione;
+ contratti stipulati con privati, completi di copia delle fatture quietanzate ovvero dei documenti
+bancari attestanti il pagamento delle stesse.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 19 di 56
+7.4Indicazioni per i raggruppamenti temporanei, consorzi ordinari, aggregazioni di
+imprese di rete, GEIE
+Nell’ipotesi di partecipazione nelle modalità di cui all’ art. 65, comma 2, lettere e), f), g) e h) del Codice,
+gli Operatori Economici devono possedere i requisiti di partecipazione previsti nel presente Disciplinare
+nei termini di seguito indicati.
+Alle aggregazioni di Imprese aderenti al Contratto di rete, ai Consorzi ordinari ed ai GEIE si applica la
+disciplina prevista per i Raggruppamenti Temporanei di Imprese, in quanto compatibile. Nei Consorzi
+ordinari la consorziata che assume la quota maggiore di attività esecutive riveste il ruolo di capofila che
+deve essere assimilata alla mandataria.
+Nel caso in cui la mandante/mandataria di un raggruppamento temporaneo di imprese sia una sub-associazione, nelle forme di un RTI costituito oppure di un’aggregazioni di imprese di rete, i relativi
+requisiti di partecipazione sono soddisfatti secondo le medesime modalità indicate per i raggruppamenti.
+I requisiti generali di cui agli articoli 94 e 95 del Codice devono essere posseduti da ciascuno degli
+Operatori Economici parte del raggruppamento / consorzio / aggregazione di Rete /GEIE.
+Il requisito di idoneità di cui al paragrafo 7.1 lett. a) deve essere posseduto da:
+ ciascuna delle Imprese raggruppate/ Raggruppande, Consorziate/ Consorziande o GEIE, oppure
+ sia dalle consorziate indicate come esecutrici che dalle consorziate che prestano i requisiti, oppure
+ ciascuna delle imprese aderenti al contratto di rete indicate come esecutrici e dalla rete medesima
+nel caso in cui questa abbia soggettività giuridica.
+Il requisito di capacità economico-finanziaria di cui al punto 7.2 lett. a) deve essere posseduto, ai
+sensi dell’articolo 68, comma 11, complessivamente dal raggruppamento / consorzio.
+Il requisito di capacità tecnico professionale di cui al paragrafo 7.3 lett. a) deve essere soddisfatto, ai
+sensi dell’articolo 68, comma 11, complessivamente dal raggruppamento / consorzio, ferma restando la
+necessità che l’esecutore sia in possesso dei requisiti prescritti per la prestazione che si è impegnato a
+realizzare nell’ambito della procedura.
+Nel caso in cui un raggruppamento abbia estromesso o sostituito un partecipante allo stesso poiché privo
+di un requisito di ordine speciale di cui all’articolo 100 del Codice, si valutano le misure adottate ai sensi
+dell’articolo 97 del Codice al fine di decidere sull’esclusione del raggruppamento.
+7.5 Indicazioni per i consorzi di cooperative e di imprese artigiane e i consorzi stabili
+Nell’ipotesi di partecipazione nelle modalità di cui all’art. 65, comma 2, lettere b), c) e d), gli Operatori
+Economici devono possedere i requisiti di partecipazione previsti nel presente Disciplinare nei termini di
+seguito indicati.
+I requisiti generali di cui agli articoli 94 e 95 del Codice devono essere posseduti:
+ nel caso di consorzi di cui all’art. 65, comma 2, lett. b) da ciascuno degli Operatori Economici
+parte del consorzio,DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 20 di 56
+ nel caso di consorzi di cui all’art. 65, comma 2, lett. c) e d) sia dalle consorziate esecutrici che
+delle consorziate che prestano i requisiti.
+Nel caso in cui un consorzio abbia estromesso o sostituito una consorziata poiché priva di un requisito di
+ordine speciale di cui all’art. 100 del Codice, si valutano le misure adottate ai sensi dell’art. 97 del Codice
+ai fini di decidere sull’esclusione.
+Il requisito di idoneità deve essere posseduto e dichiarato, oltre che dal consorzio, anche da ognuna delle
+imprese consorziate indicate come esecutrici
+I requisiti di capacità tecnica e finanziaria devono essere posseduti e dichiarati:
+ nel caso di consorzi di cui all’art. 65, comma 2, lett. b) e c);
+ nel caso di consorzi di cui all’art. 65, comma 2, lett. d), ai sensi dell’articolo 67, comma 1,
+lett. a), come modificato dall’art. 27 del d. lgs. n. 209/2024, cumulativamente in capo al
+consorzio ancorché posseduti dalle singole imprese consorziate;
+I consorzi di cui all’art. 65, comma 2 lettera b) e c) del Codice utilizzano i requisiti propri e, nel novero
+di questi, fanno valere i mezzi nella disponibilità delle consorziate che li costituiscono.
+8 AVVALIMENTO
+L’Operatore Economico può avvalersi di dotazioni tecniche, risorse umane e strumentali messe a
+disposizione da uno o più operatori economici ausiliari per dimostrare il possesso dei requisiti di ordine
+speciale e/o per migliorare la propria offerta.
+Non è consentito l’avvalimento per la dimostrazione dei requisiti generali di cui agli articoli 94 e 95
+del Codice e di idoneità.
+Nelle ipotesi di partecipazione di consorzi di cui all’articolo 65, comma 2, lett. b), c) e d) e all’articolo
+66, comma 1, lett. g) possono essere oggetto di avvalimento solo i requisiti maturati dallo stesso
+consorzio in proprio.
+Ai sensi dell’art. 104, comma 1, del Codice, il contratto di avvalimento contiene, a pena di nullità, la
+specificazione dei requisiti forniti e delle risorse messe a disposizione dall’ausiliaria. In particolare,
+devono essere specificate le risorse strumentali e umane che l’ausiliario mette a disposizione
+dell’Operatore Economico concorrente e indicano se l’avvalimento è finalizzato ad acquisire un requisito
+di partecipazione o a migliorare l’offerta, o se serve ad entrambe le finalità.
+Nel caso in cui l’avvalimento sia finalizzato a migliorare l’offerta, non è consentito che alla stessa gara
+partecipino sia l’ausiliario che l’Operatore che si avvale delle risorse da questo messe a disposizione, pena
+l’esclusione di entrambi i soggetti, salvo che l’impresa ausiliaria non dimostri, facendo ricorso ad idoneo
+supporto documentale, che non sussistono collegamenti con l’impresa ausiliata tali da ricondurre entrambe
+le imprese ad uno stesso centro decisionale.
+Ai sensi dell’art. 372, comma 4 del Codice della crisi di impresa e dell’insolvenza, per la partecipazione
+alla presente procedura tra il momento del deposito della domanda di cui all’art. 40 del succitato codice e
+il momento del deposito del decreto previsto dall'art. 47 dello stesso è sempre necessario l'avvalimentoDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 21 di 56
+dei requisiti di un altro soggetto. L’avvalimento non è necessario in caso di ammissione al concordato
+preventivo.
+L’Operatore Economico e l’ausiliario sono responsabili in solido nei confronti della Stazione Appaltante
+in relazione alle prestazioni oggetto del contratto.
+In particolare, l’Ausiliaria deve:
+a) possedere i requisiti di ordine generale previsti al paragrafo 6 nonché i requisiti tecnici e le risorse
+oggetto di avvalimento e dichiararli presentando un proprio DGUE, da compilare nelle parti
+pertinenti;
+b) possedere i requisiti di ordine speciale previsti al paragrafo 7;
+c) rilasciare la dichiarazione di avvalimento contenente l’impegno verso l’Operatore Economico e
+verso la Stazione Appaltante, di mettere a disposizione, per tutta la durata dell’appalto, le risorse
+necessarie di cui è carente l’O.E.
+L’Operatore Economico allega nella Busta A – Busta amministrativa il contratto di avvalimento in
+originale o in copia autentica, che deve essere nativo digitale e firmato digitalmente dalle parti, nonché le
+dichiarazioni dell’ausiliario.
+Il contratto di avvalimento, anche premiale e misto, deve essere nativo digitale e firmato digitalmente
+dalle parti.
+In caso di avvalimento premiale, l’Operatore Economico allega nella Busta B – Offerta tecnica il contratto
+di avvalimento in originale o in copia autentica, che deve essere nativo digitale e firmato digitalmente
+dalle parti, nonché le dichiarazioni dell’ausiliario.
+È sanabile, mediante soccorso istruttorio, la mancata produzione delle dichiarazioni dell’ausiliario.
+È sanabile, mediante soccorso istruttorio, la mancata produzione del contratto di avvalimento a condizione
+che il contratto sia stato stipulato prima del termine di presentazione dell’offerta e che tale circostanza sia
+comprovabile con data certa.
+Non è sanabile - e quindi è causa di esclusione dalla gara - la mancata indicazione delle risorse messe a
+disposizione dall’ausiliario in quanto causa di nullità del contratto di avvalimento.
+Qualora per l’ausiliario sussistano motivi di esclusione o laddove esso non soddisfi i requisiti di ordine
+speciale, l’Operatore Economico sostituisce l’ausiliario entro 10 giorni decorrenti dal ricevimento della
+richiesta da parte della Stazione Appaltante. Contestualmente l’Operatore produce i documenti richiesti
+per l’avvalimento.
+Nel caso in cui l’ausiliario si sia reso responsabile di una falsa dichiarazione sul possesso dei requisiti, la
+Stazione Appaltante procede a segnalazione all’Autorità il comportamento tenuto dall’ausiliario per
+consentire le valutazioni di cui all’art. 96, comma 15 del Codice. L’Operatore Economico può indicare
+un altro ausiliario nel termine di dieci giorni, pena l’esclusione dalla gara.
+La sostituzione può essere effettuata soltanto nel caso in cui non conduca a una modifica sostanziale
+dell’offerta. Il mancato rispetto del termine assegnato per la sostituzione comporta l’esclusione
+dell’Operatore Economico.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 22 di 56
+9 SUBAPPALTO
+L’Operatore Economico indica all’atto di sottoscrizione dell’offerta, nell’apposita sezione del DGUE, le
+parti del servizio che intende subappaltare, in conformità a quanto previsto dall’art. 119 del Codice. In
+mancanza di espressa indicazione in sede di offerta, il subappalto è vietato.
+Non può essere affidata in subappalto l’integrale esecuzione delle prestazioni oggetto del contratto.
+Nella domanda di partecipazione il concorrente si impegna a subappaltare alle piccole e medie imprese
+una quota non inferiore al 20 per cento delle prestazioni che intende subappaltare, oppure una quota
+inferiore, dandone nel caso adeguata motivazione con riferimento all'oggetto, alle caratteristiche delle
+prestazioni o al mercato di riferimento.
+Non può essere affidata in subappalto l’integrale esecuzione delle prestazioni oggetto del contratto.
+Al ricorrere delle condizioni di cui all’art. 119 del Codice, la Stazione Appaltante provvede al rilascio
+dell’autorizzazione al subappalto.
+L’aggiudicatario e il subappaltatore sono responsabili in solido nei confronti della Stazione Appaltante
+dell’esecuzione delle prestazioni oggetto del contratto di subappalto.
+Non si configurano come attività affidate in subappalto, per la loro specificità, quelle di cui all’art. 119,
+comma 3, del Codice.
+L'affidatario corrisponde i costi della sicurezza e della manodopera, relativi alle prestazioni affidate
+in subappalto, alle imprese subappaltatrici senza alcun ribasso; la Stazione Appaltante, sentito il
+direttore dei lavori, il coordinatore della sicurezza in fase di esecuzione oppure il direttore dell'esecuzione,
+provvede alla verifica dell'effettiva applicazione della predetta disposizione.
+L'affidatario è solidalmente responsabile con il subappaltatore degli adempimenti, da parte di
+quest’ultimo, degli obblighi di sicurezza previsti dalla normativa vigente.
+Le previsioni di cui al presente paragrafo si applicano anche nel caso in cui le prestazioni affidate in
+subappalto siano oggetto di ulteriore subappalto.
+10 GARANZIA PROVVISORIA
+L’Offerta deve essere corredata, a pena esclusione, da una garanzia provvisoria (intestata al Servizio),
+ai sensi dall’art. 106, comma 1 del Codice, pari al 2% (due per cento) dell’importo complessivo
+dell’appalto come specificato al paragrafo 3 del presente disciplinare, costituita in data certa anteriore al
+termine di presentazione delle offerte, resa a favore della presente stazione appaltante e sottoscritta da un
+soggetto legittimato a rilasciare garanzia ed ad impegnare il concorrente.
+Ai fini della definizione dell’importo della garanzia, si applicano le riduzioni di cui all’art. 106, comma 8
+del Codice come di seguito indicato:
+a) riduzione del 30% in caso di possesso della certificazione di qualità conforme alle norme europee
+della serie UNI CEI ISO 9000. In caso di partecipazione in forma associata, la riduzione si ottiene:DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 23 di 56
+1. per i soggetti di cui all’art. 65, comma 2, lettere e), f), g), h) del Codice solo se tutti soggetti
+che costituiscono il raggruppamento, consorzio ordinario o GEIE, o tutte le imprese retiste
+che partecipano alla gara siano in possesso della certificazione;
+2. per i consorzi di cui all’art. 65, comma 2, lettere b), c), d) del Codice, se il Consorzio ha
+dichiarato in fase di offerta che intende eseguire con risorse proprie, solo se il Consorzio
+possiede la predetta certificazione; se il Consorzio ha indicato in fase di offerta che intende
+assegnare parte delle prestazioni a una o più consorziate individuate nell’offerta, solo se
+sia il Consorzio sia la consorziata designata posseggono la predetta certificazione, o in
+alternativa, se il solo Consorzio possiede la predetta certificazione e l’ambito di
+certificazione del suo sistema gestionale include la verifica che l’erogazione della
+prestazione da parte della consorziata rispetti gli standard fissati dalla certificazione.
+b) riduzione del 50% in caso di partecipazione di micro, piccole e medie imprese e di raggruppamenti
+di operatori economici o consorzi ordinari costituiti esclusivamente da micro, piccole e medie
+imprese. Tale riduzione non è cumulabile con quella indicata alla lett. a).
+c) riduzione del 10% cumulabile con quelle di cui alle precedenti lettere a) e b) in caso di
+presentazione di garanzie fideiussorie, emesse e firmate digitalmente, gestite mediante ricorso a
+piattaforme operanti con registri distribuiti ai sensi del comma 3 dell’art. 106 ovvero mediante
+verifica telematica sul sito internet dell’emittente;
+d) riduzione fino ad un massimo del 20% in caso di possesso di una o più delle seguenti
+certificazioni/marchi, previste dall’allegato II.13 del Codice:
+ Riduzione del 5 % in caso di possesso della Certificazione UNI EN ISO 14001;
+ Riduzione del 5 % in caso di possesso della Certificazione UNI ISO 45001;
+ Riduzione del 5 % in caso di possesso della Certificazione SA8000;
+ Riduzione del 5% in caso di possesso della Certificazione UNI7PdR 125.
+Tale riduzione è cumulabile con quelle indicate alle lett. a) e b). In caso di partecipazione in forma
+associata la riduzione si ottiene:
+1. per i soggetti di cui all’art. 65, comma 2, lettere e), f), g), h) del Codice se uno dei soggetti
+che costituiscono il raggruppamento, consorzio ordinario o GEIE, o una delle imprese
+retiste che partecipano alla gara sia in possesso della certificazione;
+2. per i consorzi di cui all’art. 65, comma 2, lettere b), c), d) del Codice se il consorzio o una
+delle consorziate sia in possesso della certificazione;
+Per fruire delle suddette riduzioni, l’Operatore Economico dichiara in fase di partecipazione, nella
+compilazione del DGUE, il possesso delle certificazioni e inserisce nella Busta A – Documentazione
+Amministrativa, copia delle certificazioni possedute qualora non già presenti nel fascicolo virtuale.
+Ai sensi dell’articolo 117, comma 13 del Codice, in caso di raggruppamenti temporanei le garanzie
+fideiussorie sono presentate, su mandato irrevocabile, dalla mandataria in nome e per conto di tutti i
+concorrenti, ferma restando la responsabilità solidale tra le imprese.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 24 di 56
+La garanzia provvisoria è costituita, a scelta dell’Operatore Economico, sotto forma di cauzione o di
+fideiussione.
+La cauzione, emessa e firmata digitalmente da un soggetto in possesso dei poteri necessari per impegnare
+il garante, è costituita mediante accredito, con bonifico o con altri strumenti e canali di pagamento
+elettronici, presso il conto intestato a REGIONE MOLISE TESORERIA REGIONALE – IBAN
+[IBAN].
+La fideiussione può essere rilasciata:
+- da imprese bancarie o assicurative che rispondono ai requisiti di solvibilità previsti dalle leggi che
+ne disciplinano le rispettive attività;
+- da un intermediario finanziario iscritto nell'albo di cui all'articolo 106 del decreto legislativo 1
+settembre 1993, n. 385, che svolge in via esclusiva o prevalente attività di rilascio di garanzie, che
+è sottoposto a revisione contabile da parte di una società di revisione iscritta nell'albo previsto
+dall'articolo 161 del decreto legislativo 24 febbraio 1998, n. 58; e che abbia i requisiti minimi di
+solvibilità richiesti dalla vigente normativa bancaria assicurativa.
+Non è sanabile - e quindi è causa di esclusione - la sottoscrizione della garanzia provvisoria da parte di
+un soggetto non legittimato a rilasciare la garanzia o non autorizzato ad impegnare il garante.
+Gli operatori economici, prima di procedere alla sottoscrizione della garanzia, sono tenuti a verificare che
+il soggetto garante sia in possesso dell’autorizzazione al rilascio di garanzie, seguendo le indicazioni
+fornite nella Comunicazione congiunta della Banca D’Italia, dell’Istituto per la vigilanza sulle
+assicurazioni e dell’Autorità Nazionale Anticorruzione pubblicata il 18 luglio 2025 e consultabile al
+seguente link: https://www.anticorruzione.it/-/news.garanzie.finanziarie.18.07.2025.
+La garanzia fideiussoria deve essere emessa e firmata digitalmente da un soggetto in possesso dei poteri
+necessari per impegnare il garante.
+L’Operatore Economico può, alternativamente presentare una garanzia fideiussoria:
+ verificabile telematicamente presso l’emittente indicando nella domanda il sito internet presso il
+quale è possibile verificare la garanzia;
+ gestita mediante ricorso a una delle seguenti piattaforme operanti con tecnologie basate su registri
+distribuiti ai sensi dell’art. 8-ter, comma 1, del decreto-legge 14 dicembre 2018, n. 135 convertito
+con modificazioni dalla legge 11 febbraio 2019, n. 12 o su registri elettronici qualificati ai sensi
+del Regolamento (UE) n. 910/2014.
+La fideiussione deve:
+a) contenere espressa menzione dell’oggetto del contratto di appalto e del soggetto garantito;
+b) essere intestata a tutti gli operatori economici del costituito/costituendo raggruppamento
+temporaneo o consorzio ordinario o GEIE, ovvero a tutte le imprese retiste che partecipano alla
+gara ovvero, in caso di consorzi di cui all’art. 65, comma 2 lettere b), c), d) del Codice, al solo
+consorzio;DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 25 di 56
+c) essere conforme allo schema tipo approvato con decreto del Ministro dello sviluppo economico
+del 16 settembre 2022 n. 193;
+d) avere validità per 240 giorni dalla data di presentazione dell’offerta;
+e) prevedere espressamente:
+1. la rinuncia al beneficio della preventiva escussione del debitore principale di cui all’art.
+1944 del Codice civile;
+2. la rinuncia ad eccepire la decorrenza dei termini di cui all’art. 1957, secondo comma, del
+Codice civile;
+3. l’operatività della stessa entro quindici giorni a semplice richiesta scritta della Stazione
+Appaltante;
+In caso di richiesta di estensione della durata e validità dell’offerta e della garanzia fideiussoria,
+l’Operatore Economico potrà produrre nelle medesime forme di cui sopra una nuova garanzia provvisoria
+del medesimo o di altro garante, in sostituzione della precedente, a condizione che abbia espressa
+decorrenza dalla data di presentazione dell’offerta.
+La garanzia fideiussoria deve essere sottoscritta da un soggetto in possesso dei poteri necessari per
+impegnare il garante ed essere inserite sulla Piattaforma in una delle seguenti forme:
+a) originale informatico, ai sensi dell’articolo 1, lett. p) del d.lgs. 7 marzo 2005, n. 82, sottoscritto
+con firma digitale, o altro tipo di firma elettronica qualificata dal soggetto in possesso dei poteri
+necessari per impegnare il garante;
+b) in copia informatica di documento analogico (scansione di documento cartaceo) secondo le
+modalità previste dall’articolo 22, commi 1 e 2, del d.lgs. n. 82/2005;
+c) in duplicato informatico dell’originale informatico conforme alle disposizioni dell’articolo 23- bis
+del D.lgs. n.82/2005.
+In caso di bonifico il Concorrente deve inserire sulla Piattaforma il documento che attesti l’avvenuto
+versamento in una delle forme sopra indicate. Il documento deve indicare il nominativo dell’operatore
+economico che ha operato il versamento stesso.
+È sanabile, mediante soccorso istruttorio, la mancata presentazione della garanzia provvisoria solo a
+condizione che sia stata già costituita prima della presentazione dell’offerta.
+11 PAGAMENTO DEL CONTRIBUTO A FAVORE DELL’ANAC
+Gli Operatori Economici concorrenti effettuano, a pena di esclusione, il pagamento del contributo
+previsto dalla legge in favore dell’Autorità Nazionale Anticorruzione secondo le modalità di cui alla
+delibera ANAC n. 524 del 22 dicembre 2025, recante disposizioni in materia di contribuzione per l'anno
+2026, in attuazione dell'art. 1, commi 65 e 67, della legge 23 dicembre 2005, n. 266.pubblicata sul sito
+dell’ANAC nella sezione “Contributi in sede di gara”.
+Il pagamento del contributo è condizione di ammissibilità dell’offerta.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 26 di 56
+Il pagamento è verificato prima della valutazione dell’offerta, anche in caso di inversione procedimentale.
+Qualora il pagamento non risulti dal sistema, la stazione appaltante può richiedere, mediante soccorso
+istruttorio, la regolarizzazione del pagamento. In caso di mancata regolarizzazione nel termine assegnato,
+l’offerta è dichiarata inammissibile.
+ Il versamento contributivo in favore dell’Autorità Nazionale Anticorruzione dovrà essere effettuato
+esclusivamente tramite Avviso di pagamento pagoPA generato a cura dell’Operatore Economico nella
+sezione “Contributi in sede di gara”. Tale modalità garantisce l’attestazione immediata dell’avvenuto
+pagamento. Qualora si riscontrino problemi nella generazione dell’avviso dovuti alla difformità
+dell’importo contributivo o al mancato riconoscimento del Codice Identificativo Gara (CIG), l’Operatore
+Economico è invitato a contattare l’Agenzia affinché verifichi la corretta trasmissione dei dati alla Banca
+Dati Nazionale dei Contratti Pubblici per il tramite della Piattaforma di Approvvigionamento Digitale
+utilizzata per la gestione della presente procedura.
+Per ulteriori indicazioni sulle modalità di pagamento del contributo, si rimanda al sito dell’Autorità
+Nazionale Anticorruzione (https://www.anticorruzione.it/-/portale-dei-pagamenti-di-anac ).
+Si precisa che, in caso di R.T.I., il versamento dovrà essere effettuato dall’impresa mandataria o designata
+tale, e dal Consorzio di cui alle lettere b), c) e d) dell’art. 65, comma 2 del Codice.
+In caso di mancata presentazione della ricevuta la Stazione Appaltante accerta il pagamento mediante
+consultazione del sistema FVOE.
+Qualora il pagamento non risulti registrato nel sistema, la Stazione Appaltante richiede, mediante soccorso
+istruttorio la presentazione della ricevuta di avvenuto pagamento. L’Operatore Economico che non
+adempia alla richiesta nel termine stabilito dalla Stazione Appaltante è escluso dalla procedura di gara per
+inammissibilità dell’offerta.
+12 MODALITA’ DI PRESENTAZIONE DELL’OFFERTA E SOTTOSCRIZIONE
+DEI DOCUMENTI DI GARA
+L’offerta e tutta la documentazione richiesta devono essere presentate esclusivamente sulla
+Piattaforma, secondo le modalità esplicitate, entro i termini perentori ivi riportati pena
+l’irricevibilità. Non sono considerate valide le offerte presentate attraverso modalità diverse da quelle
+previste dal presente disciplinare. L’offerta e la documentazione devono essere sottoscritte con firma
+digitale o altra firma elettronica qualificata o firma elettronica avanzata.
+La Piattaforma consente all’Operatore Economico di visualizzare l’avvenuta trasmissione della domanda.
+Non sono considerate valide le offerte presentate attraverso modalità diverse da quelle previste nel
+presente Disciplinare. Non sono ammesse offerte incomplete o condizionate. Non sono accettate offerte
+alternative. Nessun rimborso è dovuto per la partecipazione all’Appalto, anche nel caso in cui non si
+dovesse procedere all’aggiudicazione.
+È ammessa la presentazione di un’offerta successiva, previo ritiro della precedente – tramite apposita
+funzionalità “Ritira Offerta” - e purché la ripresentazione avvenga entro il termine di scadenza. La
+funzionalità di Ritiro dell’offerta prevede l’obbligo di firma digitale dell’apposito Modulo Ritiro Offerta.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 27 di 56
+Ad avvenuta scadenza del sopraddetto termine non sarà possibile inserire alcuna offerta, anche se
+sostitutiva di quella precedente. Per l’individuazione della data e dell’ora di arrivo dell’offerta fa fede
+l’orario registrato in Piattaforma. Le offerte tardive saranno escluse in quanto irregolari ai sensi dell’art.
+33, comma 8, lett. b), del Codice.
+Tutta la documentazione da produrre deve essere in lingua italiana o, se redatta in lingua straniera,
+deve essere corredata da traduzione giurata in lingua italiana resa ai sensi del D.P.R. n. 445/2000. In caso
+di mancanza, incompletezza o irregolarità della traduzione della documentazione amministrativa, si
+applica il soccorso istruttorio.
+12.1 Regole per la presentazione dell’offerta
+L’offerta e tutta la documentazione richiesta devono essere sottoscritte digitalmente dal rappresentante
+legale dell’Operatore Economico o da persona con comprovati poteri di firma, la cui procura sia stata
+allegata nella Busta A – Documentazione Amministrativa. Il dichiarante allega copia fotostatica di un
+documento di riconoscimento, in corso di validità (per ciascun dichiarante è sufficiente una sola copia del
+documento di riconoscimento anche in presenza di più dichiarazioni su più fogli distinti).
+Tutte le dichiarazioni sostitutive sono rese ai sensi degli artt. 18, 19, 46 e 47 del D.P.R. 445/2000. L’offerta
+e tutta la documentazione richiesta dovrà essere inserita nelle apposite sezioni della Piattaforma relative
+alla presente procedura ed essere composta dai seguenti documenti:
+ Busta A – Documentazione Amministrativa – denominata in Piattaforma Busta
+Amministrativa;
+ Busta B – Offerta Tecnica – denominata in Piattaforma Busta Tecnica
+ Busta C – Offerta Economica – denominata in Piattaforma Busta Economica.
+Ciascuna busta caricata dovrà avere una dimensione massima di 100 Mb. L’Operatore Economico dovrà
+verificare in Piattaforma il formato consentito per il caricamento dei documenti poiché potrebbe non
+essere consentito il caricamento di determinate estensioni di file.
+Si precisa inoltre che:
+ l’offerta è vincolante per l’Operatore Economico per 240 giorni dalla scadenza del termine
+indicato per la presentazione dell’offerta;
+ con la presentazione dell’offerta, l’Operatore Economico accetta quanto previsto nella
+documentazione di gara, allegati e chiarimenti inclusi.
+La Piattaforma consente all’Operatore di visualizzare l’avvenuta trasmissione della domanda.
+Il concorrente che intenda partecipare in forma associata (per esempio raggruppamento temporaneo di
+imprese/Consorzi, sia costituiti che costituendi) in sede di presentazione dell’offerta indica in Piattaforma
+la forma di partecipazione e indica gli operatori economici riuniti o consorziati.
+Tutta la documentazione da produrre deve essere in lingua italiana.
+Nel caso in cui alla data di scadenza della validità delle offerte le operazioni di gara siano ancora in corso,
+la Stazione Appaltante richiederà agli Operatori Economici di confermare la validità dell’offerta sino alla
+data indicata e di produrre un apposito documento attestante la validità della garanzia prestata in sede di
+gara fino alla medesima data. Il mancato riscontro alla richiesta della Stazione Appaltante entro il termineDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 28 di 56
+fissato da quest’ultima o comunque in tempo utile alla celere prosecuzione della procedura è considerato
+come rinuncia dell’Operatore Economico alla partecipazione alla gara.
+Ai fini della sanatoria la Stazione Appaltante assegna all’Operatore Economico un congruo termine – non
+inferiore a 5 (cinque) e non superiore a 10 (dieci) giorni - perché siano rese, integrate o regolarizzate le
+dichiarazioni necessarie, indicando il contenuto e i soggetti che le devono rendere nonché la sezione della
+Piattaforma dove deve essere inserita la documentazione richiesta.
+Ove l’Operatore Economico produca dichiarazioni o documenti non perfettamente coerenti con la
+richiesta, la Stazione Appaltante può chiedere ulteriori precisazioni o chiarimenti, fissando un termine
+perentorio a pena di esclusione.
+In caso di inutile decorso del termine, la Stazione Appaltante procede all’esclusione dell’Operatore
+Economico dalla procedura.
+13 CONTENUTO DELLA BUSTA A – BUSTA AMMINISTRATIVA
+L’Operatore Economico dovrà produrre e inserire nella Piattaforma, nella sezione denominata “Busta
+Amministrativa”, la seguente documentazione:
+DOCUMENTO OBBLIGATORIETÁ FIRMA DIGITALE
+RICHIESTA
+Domanda di partecipazione e
+Dichiarazioni Amministrative redatte
+sulla base del format di cui all’Allegato
+1 al presente Disciplinare
+ Sì Sì
+Procura Sì, nel caso in cui la documentazione
+sia firmata da un procuratore.
+Non richiesta se dalla visura camerale
+dell’Operatore Economico risulti
+l’indicazione espressa dei poteri
+rappresentativi conferiti al procuratore
+Sì
+copia della ricevuta del pagamento
+dell’imposta di bollo
+Sì No
+Copia del pagamento del contributo
+ANAC;
+Sì No
+DGUE secondo le indicazioni del
+seguente paragrafo
+Sì Sì
+Garanzia provvisoria Sì Sì
+Documentazione in caso di
+avvalimento
+Solo ove ne ricorrano i presupposti Sì, a seconda del documento allegato
+Documentazione per i soggetti
+associati
+Solo ove ne ricorrano i presupposti Sì, a seconda del documento allegatoDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 29 di 56
+Motivazioni per cui l’Operatore ha
+indicato una diversa soglia di
+affidamento del subappalto dedicata
+alle piccole e medie imprese
+Solo ove ne ricorrano i presupposti Sì
+Tutta la documentazione amministrativa deve essere allegata in un’unica cartella compressa, da caricare
+in corrispondenza dell’indicazione “Carica archivio busta amministrativa”.
+La Documentazione Amministrativa deve essere priva, a pena di esclusione dalla gara, di qualsivoglia
+indicazione (diretta e/o indiretta) all’Offerta Economica. Si rammenta che la falsa dichiarazione:
+a) comporta le conseguenze, responsabilità e sanzioni civili e penali di cui agli articoli 75 e 76 del
+D.P.R. 445/2000;
+b) costituisce causa d’esclusione dalla partecipazione alla presente gara;
+c) comporta la segnalazione all’ANAC ai fini dell’avvio del relativo procedimento finalizzato
+all’iscrizione nel casellario informatico ed alla conseguente sospensione dell’Impresa dalla
+partecipazione alle gare;
+d) comporta altresì la segnalazione all’Autorità Giudiziaria territorialmente competente.
+In conformità alla vigente normativa in tema di utilizzo di sistemi di intelligenza artificiale, nella domanda
+il concorrente è tenuto a dichiarare:
+ se nell’elaborazione dell’offerta tecnica si è avvalso dei sistemi di intelligenza artificiale,
+garantendo che l’uso di tali sistemi è avvenuto nel pieno rispetto del Regolamento UE 2024/1689,
+della legge n. 132 del 2025 e della vigente normativa sul trattamento e protezione dei dati
+(Regolamento UE 2016/679, decreto legislativo 196/2003);
+ se, in caso di aggiudicazione dell’appalto, si avvarrà di sistemi di intelligenza artificiale ai fini
+dell’esecuzione della prestazione impegnandosi ad assicurare il rispetto delle medesime condizioni
+e garantendo l’osservanza del medesimo Regolamento UE 2024/1689, della legge n. 132 del 2025
+e della normativa sul trattamento e protezione dei dati.
+La domanda di partecipazione e le relative dichiarazioni sono sottoscritte ai sensi del decreto legislativo
+n. 82/2005:
+ da Operatore Economico che partecipa in forma singola;
+ nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE costituiti, dalla
+mandataria/capofila;
+ nel caso di raggruppamento temporaneo o consorzio ordinario non ancora costituiti, da tutti i
+soggetti che costituiranno il raggruppamento o consorzio o il gruppo;
+ nel caso di aggregazioni di imprese aderenti al contratto di rete si fa riferimento alla disciplina
+prevista per i raggruppamenti temporanei di imprese, in quanto compatibile. In particolare:
+o se la rete è dotata di un organo comune con potere di rappresentanza e con
+soggettività giuridica, ai sensi dell’art. 3, comma 4-quater, del decreto-legge 10 febbraioDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 30 di 56
+2009, n. 5, la domanda di partecipazione deve essere sottoscritta dal solo Operatore
+Economico che riveste la funzione di organo comune;
+o se la rete è dotata di un organo comune con potere di rappresentanza ma è priva di
+soggettività giuridica, ai sensi dell’art. 3, comma 4-quater, del decreto-legge 10 febbraio
+2009, n. 5, la domanda di partecipazione deve essere sottoscritta dall’impresa che riveste
+le funzioni di organo comune nonché da ognuna delle imprese aderenti al contratto di rete
+che partecipano alla gara;
+o se la rete è dotata di un organo comune privo del potere di rappresentanza o se la rete
+è sprovvista di organo comune, oppure se l’organo comune è privo dei requisiti di
+qualificazione richiesti per assumere la veste di mandataria, la domanda di
+partecipazione deve essere sottoscritta dall’impresa aderente alla rete che riveste la
+qualifica di mandataria, ovvero, in caso di partecipazione nelle forme del raggruppamento
+da costituirsi, da ognuna delle imprese aderenti al contratto di rete che partecipa alla gara;
+ nel caso di consorzio di cooperative e imprese artigiane o di consorzio stabile di cui all’art. 45,
+comma 2, lett. b) e c), del Codice, la domanda è sottoscritta dal consorzio medesimo;
+Il caricamento in piattaforma della documentazione in caso di RTI è a cura della mandataria/capofila.
+Ai sensi dell’articolo 101, comma 4, ove sussista un lasso di tempo utile tra la data di chiusura dei termini
+di partecipazione e il giorno fissato per l’apertura delle offerte, l’Operatore Economico può effettuare,
+tramite la Piattaforma, la richiesta di rettifica di un errore materiale contenuto nell’offerta tecnica o
+nell’offerta economica.
+13.1 Domanda di partecipazione
+La domanda di partecipazione contiene tutte le informazioni, non presenti nel DGUE, utili per attestare
+l’insussistenza delle cause di esclusione automatiche e non automatiche dell’Operatore Economico.
+Con riferimento alle sole cause di cui all’art. 94 commi 1 e 2 e all’art. 98, comma 4, lett. g) e h) del Codice,
+l’Operatore Economico rende le dichiarazioni in relazione a tutti i Soggetti indicati al comma 3 e
+individuati dal Comunicato ANAC dell’8 novembre 2017.
+In caso di incorporazione, fusione societaria o cessione d’azienda, le dichiarazioni di cui all’art. 94, commi
+1, 2 del Codice, le dichiarazioni devono riferirsi anche ai Soggetti di cui all’art. 94 comma 3 del Codice
+che hanno operato presso la società incorporata, fusasi o che ha ceduto l’azienda nell’anno antecedente la
+data di invio della lettera di invito. Rispetto al socio unico ed al socio di maggioranza, in caso di società
+con numero di soci pari o inferiori a quattro, assumono rilevanza sia il socio persona fisica che il socio
+persona giuridica, pertanto, l’Operatore deve rendere le dichiarazioni relative all’assenza delle cause di
+esclusione di cui all’art. 94, commi 1 e 2, del Codice anche con riferimento ai soggetti sopraindicati.
+L’Operatore Economico è tenuto a dichiarare, ove presenti e anche nel caso di impugnazione in giudizio
+dei relativi provvedimenti:
+ le gravi infrazioni di cui all’art. 95, comma 1, lettera a) del Codice commesse nei tre anni
+antecedenti la data di pubblicazione del bando di gara;DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 31 di 56
+ gli atti e i provvedimenti indicati all’art. 98 comma 6 del codice emessi nei tre anni antecedenti la
+data di pubblicazione del bando di gara;
+ tutti gli altri comportamenti di cui all’art. 98 del Codice, commessi nei tre anni antecedenti la data
+di pubblicazione del bando di gara.
+L’Operatore Economico dichiara la sussistenza delle cause di esclusione che si sono verificate prima della
+presentazione dell’offerta e indica le misure di self-cleaning adottate, oppure dimostra l’impossibilità di
+adottare tali misure prima della presentazione dell’offerta.
+Se l’Operatore Economico omette di comunicare alla Stazione Appaltante la sussistenza dei fatti e dei
+provvedimenti che possono costituire una causa di esclusione ai sensi degli articoli 94 e 95 del Codice e
+detti fatti o provvedimenti non risultino nel FVOE, il triennio inizia a decorrere dalla data in cui la Stazione
+Appaltante ha acquisito gli stessi, anziché dalla commissione del fatto o dall’adozione del provvedimento.
+In caso di raggruppamento temporaneo, consorzio ordinario, aggregazione di retisti, GEIE, l’Operatore
+Economico fornisce i dati identificativi ed il ruolo di ciascun partecipante.
+In caso di consorzio di cooperative, consorzio imprese artigiane o di consorzio stabile di cui all’art. 65,
+comma 2, lettera b), c), d) del Codice, il consorzio indica il consorziato per il quale concorre alla gara.
+La domanda di partecipazione è redatta secondo il modello di cui all’Allegato 1, quest’ultima e le relative
+dichiarazioni sono sottoscritte ai sensi del decreto legislativo n. 82/2005, secondo le modalità di cui al
+precedente paragrafo 14:
+ dal concorrente che partecipa in forma singola;
+ nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE costituiti, dalla
+mandataria/capofila;
+ nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE non ancora costituiti, da
+tutti i soggetti che costituiranno il raggruppamento o il consorzio o il gruppo;
+ nel caso di aggregazioni di retisti:
+- se la rete è dotata di un organo comune con potere di rappresentanza e con soggettività giuridica,
+ai sensi dell’articolo 3, comma 4-quater, del decreto-legge 10 febbraio 2009, n. 5, la domanda di
+partecipazione deve essere sottoscritta dal solo operatore economico che riveste la funzione di
+organo comune;
+- se la rete è dotata di un organo comune con potere di rappresentanza ma è priva di soggettività
+giuridica, ai sensi dell’articolo 3, comma 4-quater, del decreto-legge 10 febbraio 2009, n. 5, la
+domanda di partecipazione deve essere sottoscritta dall’impresa che riveste le funzioni di organo
+comune nonché da ognuno dei retisti che partecipa alla gara;
+- se la rete è dotata di un organo comune privo del potere di rappresentanza o se la rete è sprovvista
+di organo comune, oppure se l’organo comune è privo dei requisiti di qualificazione richiesti per
+assumere la veste di mandataria, la domanda di partecipazione deve essere sottoscritta dal retista
+che riveste la qualifica di mandatario, ovvero, in caso di partecipazione nelle forme del
+raggruppamento da costituirsi, da ognuno dei retisti che partecipa alla gara.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 32 di 56
+ nel caso di consorzio di cooperative e imprese artigiane o di consorzio stabile di cui all’articolo
+65, comma 2, lettera b), c) e d) del Codice, la domanda è sottoscritta digitalmente dal consorzio
+medesimo.
+La domanda di partecipazione deve essere presentata nel rispetto di quanto stabilito dal Decreto del
+Presidente della Repubblica n. 642/72 in ordine all’assolvimento dell’imposta di bollo. Il pagamento della
+suddetta imposta del valore di € 16,00 viene effettuato tramite F24, bollo virtuale previa autorizzazione
+rilasciata dall’Agenzia delle Entrate o tramite il servizio @e.bollo dell'Agenzia delle Entrate o per gli
+operatori economici esteri tramite il pagamento del tributo con bonifico utilizzando il codice Iban
+[IBAN] e specificando nella causale la propria denominazione, codice fiscale
+(se presente) e gli estremi dell'atto a cui si riferisce il pagamento.
+A comprova del pagamento, l’Operatore Economico allega la ricevuta di pagamento elettronico
+rilasciata dal sistema @e.bollo ovvero del bonifico bancario.
+In alternativa l’Operatore Economico può acquistare la marca da bollo da euro 16,00 ed inserire il suo
+numero seriale all'interno della dichiarazione contenuta nell'istanza telematica e allegare,
+obbligatoriamente copia del contrassegno in formato.pdf. L’Operatore Economico si assume ogni
+responsabilità in caso di utilizzo plurimo dei contrassegni.
+Le stazioni appaltanti considerano le esenzioni dal pagamento dell’imposta di bollo di cui al Decreto del
+Presidente della Repubblica n. 642/72, allegato B e al Decreto legislativo n. 117/17, art. 82.
+13.2 Documento di Gara Unico Europeo
+Ai sensi dell’articolo 91, commi 1, lett. b), 3 e 4 del Codice, la compilazione del DGUE è richiesta per
+dichiarare il possesso dei requisiti di ordine generale di cui al Titolo IV, Capo II del Libro II, dei requisiti
+di ordine speciale di cui all’articolo 100 nonché l’osservanza delle ulteriori specifiche prescrizioni previste
+di cui al presente Disciplinare.
+Il DGUE dovrà essere compilato in modalità telematica e ricaricato firmato in Piattaforma, seguendo
+le indicazioni di seguito riportate.
+La Stazione Appaltante provvede ad inserire tra la documentazione di gara il DGUE in formato XML.
+Sarà cura dell’Operatore Economico scaricare il file XML dalla sezione “Documenti” del dettaglio di gara
+e provvedere alla compilazione dello stesso attraverso l’apposita funzionalità denominata “DGUE”. Tale
+funzionalità, accessibile dal menù di sinistra, consente all’Operatore Economico di importare il DGUE
+tramite caricamento del file XML e compilarlo attraverso l’apposito form.
+Al termine della compilazione tramite funzionalità dedicata, il DGUE dovrà essere esportato in pdf,
+firmato digitalmente ed allegato all’interno della busta Documentazione Amministrativa.
+In caso di RTI tutti i componenti del RTI – preventivamente registrati in piattaforma - dovranno
+provvedere alla compilazione tramite funzionalità della piattaforma “DGUE” sopra descritta e dovranno
+apporre la propria firma digitale.
+In caso di avvalimento o di indicazione dell’impresa esecutrice dei lavori anche le imprese ausiliarie e le
+consorziate esecutrici – preventivamente registrate in piattaforma - dovranno provvedere allaDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 33 di 56
+compilazione tramite funzionalità della piattaforma “DGUE” sopra descritta e dovranno apporre la propria
+firma digitale.
+Tutti i DGUE firmati digitalmente dai componenti del RTI, dalle imprese ausiliarie e dalle consorziate
+esecutrici dovranno essere caricati nella Busta A – Documentazione Amministrativa.
+Il modello presente nel Sistema è conforme al modello di formulario approvato con Regolamento di
+esecuzione UE 2016/7 della Commissione Europea del 5 gennaio 2016 ed è strutturato come segue:
+ Parte I – Informazioni sulla procedura di appalto e sull’amministrazione aggiudicatrice o
+ente aggiudicatore
+ Parte II – Informazioni sull’Operatore Economico.
+In questa sezione, l’Operatore:
+o dichiara, ai sensi dell’articolo 91, comma 4 del Codice, nel caso di partecipazione nelle
+forme giuridiche previste dagli articoli 65 e 66, la ripartizione della prestazione tra i
+componenti del raggruppamento o tra le imprese consorziate (Sezione A e B);
+o rende eventuali informazioni concernenti l’avvalimento e il relativo affidamento delle
+capacità di altri soggetti nel soddisfare i criteri di selezione della parte IV e V, ai sensi
+dell’art. 89 del Codice (Sezione C);
+o rende eventuali informazioni concernenti il subappalto e i relativi subappaltatori ai sensi
+dell’art. 105 del Codice (Sezione D). Occorre qui specificare l’eventuale volontà, da parte
+dell’Operatore Economico di dedicare una soglia diversa rispetto a quella minima prevista
+per le piccole e medie imprese.
+ Parte III – Motivi di esclusione
+In questa sezione, l’Operatore:
+o dichiara le gravi infrazioni di cui all’articolo 95, comma 1, lettera a) del Codice commesse
+nei tre anni antecedenti la data di pubblicazione del bando di gara;
+o dichiara, gli atti e i provvedimenti indicati all’articolo 98 comma 6 del codice emessi nei
+tre anni antecedenti la data di pubblicazione del bando di gara;
+o dichiara tutti gli altri comportamenti di cui all’articolo 98 del Codice, commessi nei tre
+anni antecedenti la data di pubblicazione del bando di gara.
+ Parte IV – Criteri di selezione
+ Parte VI – Dichiarazioni finali
+Il DGUE deve essere compilato:
+ nel caso di raggruppamenti temporanei, consorzi ordinari, GEIE, da tutti gli Operatori economici
+che partecipano alla procedura in forma congiunta;
+ nel caso di aggregazioni di imprese di rete da ognuna delle imprese retiste, se l’intera rete
+partecipa, ovvero dall’organo comune e dalle singole imprese retiste indicate;DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 34 di 56
+ nel caso di consorzi cooperativi, di consorzi artigiani e di consorzi stabili, dal consorzio e dai
+consorziati per conto dei quali il consorzio concorre;
+La dichiarazione di cui sopra deve essere resa anche nel caso di impugnazione in giudizio dei relativi
+provvedimenti, fatta eccezione per la fattispecie di cui all’ articolo 98, comma 3, lett. e), per la quale va
+resa soltanto in caso di accertamento definitivo della violazione.
+L’operatore economico dichiara la sussistenza delle cause di esclusione che si sono verificate prima della
+presentazione dell’offerta e indica le misure di self-cleaning adottate, oppure dimostra l’impossibilità di
+adottare tali misure prima della presentazione dell’offerta.
+L’operatore economico adotta le misure di self-cleaning che è stato impossibilitato ad adottare prima della
+presentazione dell’offerta e quelle relative a cause di esclusione che si sono verificate dopo tale momento.
+Se l’operatore economico omette di comunicare alla stazione appaltante la sussistenza dei fatti e dei
+provvedimenti che possono costituire una causa di esclusione ai sensi degli articoli 94 e 95 del Codice e
+detti fatti o provvedimenti non risultino nel FVOE, il triennio inizia a decorrere dalla data in cui la stazione
+appaltante ha acquisito gli stessi, anziché dalla commissione del fatto o dall’adozione del provvedimento.
+13.3 Dichiarazioni da rendere a cura degli operatori economici ammessi al concordato
+preventivo con continuità aziendale di cui all’art. 372 del Decreto Legislativo 12
+Gennaio 2019, n. 14
+L’Operatore Economico deve indicare gli estremi del provvedimento di ammissione al concordato e del
+provvedimento di autorizzazione a partecipare alle gare, nonché dichiara che le altre imprese aderenti al
+raggruppamento non sono assoggettate ad una procedura concorsuale, ai sensi dell’art. 95, commi 4 e 5,
+del decreto legislativo n. 14/2019
+L’Operatore Economico presenta una relazione di un professionista in possesso dei requisiti di cui all’art.
+2, comma 1, lettera o) del decreto legislativo succitato che attesta la conformità al piano e la ragionevole
+capacità di adempimento del contratto.
+13.4 Documentazione in caso di avvalimento
+L’Operatore indica la denominazione dell’Operatore Economico ausiliario e i requisiti oggetto di
+avvalimento.
+L’impresa ausiliaria rende le dichiarazioni sul possesso dei requisiti di ordine generale mediante
+compilazione del DGUE secondo le dichiarazioni sostitutive rese disponibili.
+L’Operatore, per ciascuna ausiliaria, allega:
+1. il contratto di avvalimento, anche misto, con il quale l’impresa ausiliaria si obbliga a mettere a
+disposizione dell’Operatore Economico che concorre, dotazioni tecniche e risorse umane e
+strumentali per tuta la durata dell’appalto. Si specifica che nel caso di avvalimento finalizzato al
+miglioramento dell’offerta, il contratto di avvalimento è presentato nell’offerta tecnica;DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 35 di 56
+2. una dichiarazione sostitutiva di cui all’art. 104, comma 12 del Codice sottoscritta dall’ausiliaria
+con la quale quest’ultima attesta, nei soli casi in cui l’avvalimento sia finalizzato a migliorare
+l’offerta, di non partecipare alla gara in proprio o come associata o consorziata;
+3. (In caso di operatori economici ausiliari aventi sede, residenza o domicilio nei paesi inseriti nelle
+c.d. “black list”) la dichiarazione dell’ausiliaria del possesso dell’autorizzazione in corso di
+validità rilasciata ai sensi del d.m. 14 dicembre 2010 del Ministero dell’economia e delle finanze
+ai sensi (art. 37 del d.l. 78/2010, conv. in l. 122/2010) oppure dichiarazione dell’ausiliaria di aver
+presentato domanda di autorizzazione ai sensi dell’art. 1, comma 3, del d.m. 14.12.2010 con
+allegata copia conforme (copia per immagine, es: scansione di documento cartaceo, resa conforme
+con dichiarazione firmata digitalmente) dell’istanza di autorizzazione inviata al Ministero.
+4. Il contratto di avvalimento premiale.
+13.5 Dichiarazioni integrative per i soggetti associati
+Per i Raggruppamenti temporanei già costituiti:
+ copia informatica/per immagine (scansione di documento cartaceo) del mandato collettivo
+irrevocabile con rappresentanza conferito alla mandataria per atto pubblico o scrittura privata
+autenticata;
+ dichiarazione delle parti del servizio, ovvero la percentuale in caso di servizio indivisibile, che
+saranno eseguite dai singoli operatori economici riuniti o consorziati.
+Per i Consorzi ordinari o GEIE già costituiti:
+ copia informatica/per immagine (scansione di documento cartaceo) dell’atto costitutivo e statuto
+del consorzio o GEIE, con indicazione del soggetto designato quale capofila;
+ dichiarazione sottoscritta dalle parti del servizio, ovvero la percentuale in caso di servizio
+indivisibile, che saranno eseguite dai singoli Operatori Economici consorziati.
+Per i Raggruppamenti temporanei o Consorzi ordinari o GEIE non ancora costituiti:
+ dichiarazione resa da ciascun Operatore Economico attestante:
+o l’Operatore Economico al quale, in caso di aggiudicazione, sarà conferito mandato speciale
+con rappresentanza o funzioni di capogruppo;
+o l’impegno, in caso di aggiudicazione, ad uniformarsi alla disciplina vigente con riguardo
+ai raggruppamenti temporanei o consorzi o GEIE ai sensi dell’art. 68 del Codice
+conferendo mandato collettivo speciale con rappresentanza all’impresa qualificata come
+mandataria che stipulerà il contratto in nome e per conto delle mandanti/consorziate;
+o dichiarazione in cui si indicano, del servizio, ovvero la percentuale in caso di servizio
+indivisibile, che saranno eseguite dai singoli operatori economici riuniti o consorziati.
+Per le Aggregazioni di imprese aderenti al contratto di rete: se la rete è dotata di un organo comune
+con potere di rappresentanza e soggettività giuridica:DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 36 di 56
+ copia informatica/per immagine (scansione di documento cartaceo) del contratto di rete, con
+indicazione dell’organo comune che agisce in rappresentanza della rete;
+ dichiarazione che indichi per quali imprese la rete concorre;
+ copia del mandato collettivo irrevocabile con rappresentanza conferito all’organo comune;
+ dichiarazione sottoscritta con firma digitale che indichi le parti del servizio, ovvero la percentuale
+in caso di servizio indivisibile, che saranno eseguite dai singoli operatori economici aggregati in
+rete.
+Per le Aggregazioni di imprese aderenti al contratto di rete: se la rete è dotata di un organo comune
+con potere di rappresentanza ma è priva di soggettività giuridica:
+ copia informatica/per immagine (scansione di documento cartaceo) del contratto di rete;
+ copia del mandato collettivo irrevocabile con rappresentanza conferito alla mandataria;
+ dichiarazione che indichi le parti del servizio, ovvero la percentuale in caso di servizio indivisibile,
+che saranno eseguite dai singoli operatori economici aggregati in rete.
+Per le aggregazioni di imprese aderenti al contratto di rete: se la rete è dotata di un organo comune
+privo del potere di rappresentanza o se la rete è sprovvista di organo comune, ovvero, se l’organo
+comune è privo dei requisiti di qualificazione richiesti, partecipa nelle forme del RTI costituito o
+costituendo:
+in caso di RTI costituito:
+ copia informatica/per immagine (scansione di documento cartaceo) del contratto di rete;
+ copia del mandato collettivo irrevocabile con rappresentanza conferito alla mandataria;
+ dichiarazione delle parti del servizio o della fornitura, ovvero la percentuale in caso di servizio
+indivisibile, che saranno eseguite dai singoli operatori economici aggregati in rete.
+in caso di RTI costituendo:
+ copia informatica/per immagine (scansione di documento cartaceo) del contratto di rete;
+ dichiarazioni, rese da ciascun Operatore Economico aderente al contratto di rete, attestanti:
+o a quale O.E., in caso di aggiudicazione, sarà conferito mandato speciale con rappresentanza
+o funzioni di capogruppo;
+o l’impegno, in caso di aggiudicazione, ad uniformarsi alla disciplina vigente in materia di
+raggruppamenti temporanei;
+o le parti del servizio, ovvero la percentuale in caso di servizio indivisibile, che saranno
+eseguite dai singoli operatori economici aggregati in rete.
+Per i consorzi di cui all’art. 65, comma 2, lett. b), c) e d) del Codice
+ DGUE compilato e sottoscritto da ciascuna consorziata esecutrice e da ciascuna consorziata che
+presta i requisiti;DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 37 di 56
+ dichiarazione resa da ciascuna consorziata esecutrice e da ciascuna consorziata che presta i
+requisiti, attestante:
+o (Eventuale in caso di adozione di misure di self-cleaning) di avere inserito nel FVOE la
+relazione che illustra le misure di self cleaning adottate in relazione alle cause di esclusione
+verificate prima della presentazione della presente domanda e di aver indicato nel DGUE, il
+riferimento al documento caricato nel FVOE;
+ oppure
+o di essere stato impossibilitato ad adottare misure di self cleaning per i seguenti motivi
+_____________ (indicare le motivazioni) e si impegna ad adottare misure idonee e a comunicare
+le stesse tempestivamente e comunque prima dell’aggiudicazione;
+o (Eventuale, in caso di sottoposizione a concordato preventivo con continuità aziendale) che il
+provvedimento di ammissione al concordato è stato emesso il ______ da _______ e che il
+provvedimento di autorizzazione a partecipare alle gare è stato emesso il _____ da _____;
+o (Eventuale, in caso di sottoposizione a sequestro o confisca ai sensi dell'articolo 240-bis del
+codice penale o degli articoli 20 e 24 del decreto legislativo 6 settembre 2011, n. 159, e
+affidamento a custode o amministratore giudiziario o finanziario. La dichiarazione è resa per
+gli effetti dell’articolo 96, comma 13, del codice) che è stato emesso il provvedimento ________
+(indicare il tipo di provvedimento: sottoposizione a sequestro o confisca ai sensi dell'articolo
+240-bis del codice penale o degli articoli 20 e 24 del decreto legislativo 6 settembre 2011, n.
+159, e affidamento a custode o amministratore giudiziario o finanziario) in data ______ da parte
+di ____;
+o (solo per i consorzi stabili) di non partecipare a più di un consorzio stabile;
+o di non partecipare alla medesima gara contemporaneamente in forme diverse (singola/associata,
+in più forme associate, in forma singola e quale consorziato esecutore di un consorzio) e come
+impresa ausiliaria di altro concorrente che sia ricorso all’avvalimento per migliorare la propria
+offerta;
+ oppure
+o di partecipare in più di una forma, ________ (indicare quali) e inserisce nel FVOE idonea
+documentazione atta a dimostrare che la circostanza non ha influito sulla gara, né è idonea a
+incidere sulla capacità di rispettare gli obblighi contrattuali;
+ oppure
+o di avere prestato risorse, in qualità di impresa ausiliaria, al concorrente _______ (indicare il
+nominativo), che se ne è avvalso ai fini del miglioramento dell’offerta, e inserisce nel FVOE
+idonea documentazione atta a dimostrare che non sussistono collegamenti tali da ricondurre
+entrambe le imprese allo stesso centro decisionale;
+o di prestare il consenso al trattamento dei dati tramite il FVOE, nel rispetto di quanto previsto dal
+D.lgs. 196 del 30 giugno 2003, ai fini della verifica da parte della stazione appaltante del
+possesso dei requisiti dichiarati.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 38 di 56
+14 SOCCORSO ISTRUTTORIO
+Le carenze di qualsiasi elemento formale della documentazione amministrativa presentata possono essere
+sanate attraverso la procedura di soccorso istruttorio di cui all’art. 101 del Codice.
+Con la medesima procedura può essere sanata ogni omissione, inesattezza o irregolarità della domanda di
+partecipazione e di ogni altro documento richiesto per la partecipazione alla procedura di gara, con
+esclusione della documentazione che compone l’offerta tecnica e l’offerta economica. Non sono sanabili
+le omissioni, le inesattezze e irregolarità che rendono assolutamente incerta l’identità del concorrente.
+A titolo esemplificativo, si chiarisce che sono sanabili:
+ il mancato o parziale pagamento del contributo ANAC anche laddove non effettuato entro la
+scadenza del termine di presentazione delle offerte;
+ l’omessa o incompleta nonché irregolare presentazione delle dichiarazioni sul possesso dei
+requisiti di partecipazione e ogni altra mancanza, incompletezza o irregolarità della domanda;
+ la mancata produzione del contratto di avvalimento anche premiale o misto, della dichiarazione di
+impegno dell’impresa ausiliaria, della garanzia provvisoria, del mandato collettivo speciale o
+dell’impegno a conferire mandato collettivo, solo se i citati documenti sono preesistenti e
+comprovabili con data certa anteriore al termine di presentazione dell’offerta risultante
+dall’apposizione della marca temporale o da ulteriori riferimenti temporali equivalenti ai sensi
+della vigente normativa;
+ il non corretto ammontare della garanzia provvisoria;
+ l’erronea indicazione del beneficiario della garanzia provvisoria che non comporti la costituzione
+di una nuova polizza;
+ l’intestazione della garanzia provvisoria non a tutti i componenti del costituendo RTI;
+ il difetto di sottoscrizione della domanda di partecipazione, delle dichiarazioni richieste e
+dell’offerta, a condizione che la mancanza della sottoscrizione non precluda la riconoscibilità della
+provenienza dell’offerta e non comporti un’incertezza assoluta sulla stessa;
+ la mancata, incompleta o irregolare traduzione in italiano della documentazione di gara:
+Non sono sanabili:
+ il mancato possesso dei prescritti requisiti di partecipazione;
+ le false dichiarazioni circa il possesso dei prescritti requisiti di partecipazione;
+ la mancata indicazione nel contratto di avvalimento delle risorse messe a disposizione
+dell’ausiliario, in quanto causa di nullità del contratto di avvalimento;
+ la sottoscrizione della garanzia provvisoria da parte di un soggetto non legittimato a rilasciare la
+garanzia o non autorizzato ad impegnare il garante.
+Ai fini del soccorso istruttorio la stazione appaltante assegna al concorrente un termine non inferiore a
+cinque e non superiore a dieci giorni, affinché siano rese, integrate o regolarizzate le dichiarazioniDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 39 di 56
+necessarie, indicando il contenuto e i soggetti che le devono rendere, nonché la sezione della Piattaforma
+dove deve essere inserita la documentazione richiesta.
+In caso di inutile decorso del termine, se la mancata allegazione, integrazione o regolarizzazione riguarda
+la domanda di partecipazione, il DGUE o ogni altro documento richiesto necessariamente ai fini della
+partecipazione alla gara, la stazione appaltante procede all’esclusione del concorrente dalla procedura.
+Restano salvi i casi, che non riguardano un requisito necessario ai fini della partecipazione, come la
+mancata produzione del contratto di avvalimento premiale, che non comporta l’esclusione ma la mancata
+attribuzione del corrispondente punteggio premiale.
+Ove il concorrente produca dichiarazioni o documenti non perfettamente coerenti con la richiesta, la
+stazione appaltante può chiedere ulteriori precisazioni o chiarimenti, limitati alla documentazione
+presentata in fase di soccorso istruttorio, fissando un termine a pena di esclusione.
+La stazione appaltante può sempre chiedere chiarimenti sui contenuti dell’offerta tecnica e dell’offerta
+economica e su ogni loro allegato. L’operatore economico è tenuto a fornire risposta nel termine di 10. I
+chiarimenti resi dall’operatore economico non possono modificare il contenuto dell’offerta.
+15 CONTENUTO DELLA BUSTA B – OFFERTA TECNICA
+Nella sezione denominata “Busta Tecnica” presente sulla Piattaforma, l’Operatore Economico inserisce
+tutta la documentazione tecnica prevista dal presente Disciplinare in un’unica cartella compressa.
+La Busta Tecnica deve contenere i seguenti documenti:
+DOCUMENTO OBBLIGATORIETÁ FIRMA RICHIESTA
+Relazione Tecnica secondo le
+indicazioni di seguito riportate
+Sì Sì
+Contratto di avvalimento premiale,
+pena la mancata attribuzione del
+corrispondente punteggio premiale.
+No Sì
+Dichiarazione firmata contenente i
+dettagli dell’offerta coperti da
+riservatezza, argomentando in modo
+congruo le ragioni per le quali eventuali
+parti dell’offerta sono da segretare. Il
+concorrente a tal fine allega anche una
+copia firmata della relazione tecnica
+adeguatamente oscurata nelle parti
+ritenute costituenti segreti tecnici e
+commerciali
+No Sì
+Copia del pagamento del contributo
+ANAC;
+Si Si
+La Relazione contiene una proposta tecnico-organizzativa che illustra, con riferimento ai criteri e sub-criteri di valutazione indicati nella tabella di cui al successivo paragrafo, le modalità proposte per lo
+svolgimento del servizio.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 40 di 56
+La struttura deve seguire nell’ordine i criteri di seguito riportati e i rispettivi sottocriteri pubblicati,
+indicando per ciascuno le evidenze a supporto:
+• comprensione del fabbisogno, approccio metodologico e modello di integrazione delle attività;
+• modello strategico, operativo, di governance e sostenibilità dell’Ecosistema;
+• architettura tecnologica e modello di cybersicurezza, inclusi interoperabilità, continuità operativa,
+sicurezza e disegno degli ambienti di sperimentazione/SOC;
+• piattaforme, software, prototipi e integrazioni, con indicazione degli asset che saranno prodotti o
+acquisiti e delle condizioni di riuso;
+• metodologia di testing, validazione, collaudo, gestione delle configurazioni e protezione dei dati;
+• capacity building, fabbisogni formativi, partenariati tecnico-scientifici e mappatura delle opportunità
+di finanza complementare, senza obbligo di cofinanziamento privato della Fase I;
+• organizzazione del gruppo di lavoro, ruoli, seniority, impegno previsto, presidio del progetto e
+modalità di sostituzione delle figure chiave;
+• cronoprogramma, gestione dei rischi e modalità di trasferimento della conoscenza a Regione Molise
+e Molise Dati S.p.A.
+• strategia e attività P3: posizionamento e identità dell’Ecosistema, sito e comunicazione istituzionale,
+eventi, networking, KPI e strumenti informativi di valorizzazione;
+• proposte migliorative senza incremento di costo, con indicatori e verifiche; protocolli d’intesa
+sottoscritti eventualmente presentati ai fini del T10, con evidenza della percentuale di copertura
+finanziaria documentata del piano industriale e di investimento, secondo quanto previsto dal
+sottocriterio 10.1.
+L’offerta tecnica mantiene l’ordine dei criteri e rende individuabili le risposte ai 28 sottocriteri riportati
+nel successivo paragrafo. Per ciascuno sono indicati metodologia, output, evidenze e pagine di
+riferimento. Per il criterio 10 i protocolli d’intesa sottoscritti e la relativa matrice economico-industriale
+sono inseriti esclusivamente nella busta tecnica: non costituiscono documentazione di partecipazione
+obbligatoria né elementi dell’offerta economica. Materiale meramente promozionale o privo di
+verificabilità non attribuisce punteggio
+La Relazione deve essere presentata su fogli singoli di formato DIN A4, in carattere Times New Roman
+12, interlinea multipla (min. 1,2), della lunghezza massima di 35 (trentacinque) pagine solo fronte e più
+precisamente di 35 (trentacinque) facciate. Nel conteggio delle 35 (trentacinque) facciate, non verranno
+computati la copertina e l’indice e sono esclusi i CV e le schede delle esperienze pertinenti che possono
+essere prodotti in allegato per non oltre 30 (trenta) pagine complessive.
+I protocolli sottoscritti per il criterio 10, con le sole evidenze pertinenti, sono allegati separatamente e non
+concorrono al limite delle pagine della proposta principale. Le schede e gli allegati non devono riportate
+il prezzo offerto, il ribasso o la scomposizione economica contrattuale.
+Le proposte migliorative sono ammesse soltanto se pertinenti, misurabili e attuabili senza incremento di
+costo per l’Amministrazione Contraente, senza sostituire obblighi minimi né alterare natura e finalità
+pubblica della Fase I. Ogni miglioria premiata, se presente nell’offerta aggiudicata, è eseguita come
+prestazione contrattuale e verificata secondo le scadenze e gli indicatori successivamente indicati.
+La documentazione all’interno della cartella compressa deve essere firmata digitalmente, ove la
+firma sia richiesta.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 41 di 56
+L’offerta tecnica deve rispettare, pena l’esclusione dalla procedura di gara, le caratteristiche
+minime stabilite nei documenti di gara, nel rispetto del principio di equivalenza.
+L’operatore economico che intende avanzare richiesta di oscuramento di parte dell’offerta tecnica allega,
+oltre all’offerta in chiaro, una versione della stessa con oscuramento delle parti che ritiene riservate in
+quanto costituenti segreti tecnici o commerciali, anche risultanti da scoperte, innovazioni, progetti tutelati
+da titoli di proprietà industriale, nonché di contenuto altamente tecnologico, unitamente a una
+dichiarazione firmata contenente le ragioni della richiesta.
+16 CONTENUTO DELLA BUSTA C – OFFERTA ECONOMICA
+Nella sezione denominata “Busta Economica” presente sulla Piattaforma, l’Operatore Economico, deve
+allegare tutta la documentazione economica prevista dal presente Disciplinare in un’unica cartella
+compressa.
+La documentazione richiesta è la seguente:
+DOCUMENTO OBBLIGATORIETÁ FIRMA RICHIESTA
+Allegato 4 - Modello di Offerta
+Economica debitamente
+compilato secondo quanto
+riportato di seguito e sottoscritto
+Sì Sì
+Dichiarazione di equivalenza
+del CCNL applicato, se diverso
+da quello indicato nel paragrafo
+3, corredato da eventuale
+documentazione probatoria
+utile per consentire la verifica
+dell’equivalenza delle tutele
+economiche e normative in
+conformità con quanto previsto
+all’art. 4 dell’Allegato I.01
+introdotto dal d. lgs. n.
+209/2024;
+No Sì
+Il “Modello di Offerta Economica” di cui all’Allegato 4 va sottoscritto nelle modalità previste dal
+presente disciplinare, ed andranno indicati:
+o Importo complessivamente offerto (P1+P3)
+o Dettaglio dei prezzi complessivi offerti per singola componente/sottoambito
+Si precisa che gli importi offerti per singola componente/sottoambito non possono essere
+superiori ai relativi importi previsti nel Capitolato TecnicoDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 42 di 56
+Per la natura intellettuale dei servizi, non è richiesta l’indicazione separata dei costi della manodopera e
+degli oneri aziendali per la salute e la sicurezza sui luoghi di lavoro, ai sensi dell’art. 108, comma 9, del
+Codice.
+La documentazione all’interno della cartella compressa deve essere firmata digitalmente ove la
+firma sia richiesta.
+Sono inammissibili le offerte economiche che superino l’importo a base d’asta.
+17 CRITERIO DI AGGIUDICAZIONE DELL’APPALTO
+L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla
+base del miglior rapporto qualità/prezzo, ai sensi dell’art. 108, comma 1 del Codice.
+La valutazione dell’offerta tecnica e dell’offerta economica è effettuata in base al seguente mix di
+punteggi:
+CRITERIO PUNTEGGIO
+MASSIMO
+PUNTEGGIO TECNICO (𝑃௧) 80
+PUNTEGGIO ECONOMICO (𝑃௘) 20
+TOTALE (𝑃்ை்) 100
+17.1 Criteri di valutazione dell’Offerta Tecnica
+Il punteggio tecnico verrà attribuito sulla base dei criteri di valutazione elencati nella sottostante tabella,
+con la relativa ripartizione dei punteggi in conformità con quanto previsto all’articolo 108, commi 4 e 6
+del Codice.
+Nella colonna “Modalità di attribuzione del punteggio” vengono indicati:
+- con la lettera T i “Punteggi tabellari”, vale a dire i punteggi fissi e predefiniti che saranno attribuiti o
+non attribuiti in ragione dell’offerta o mancata offerta di quanto specificamente richiesto;
+- con la lettera Q i “Punteggi quantitativi”, vale a dire i punteggi il cui coefficiente è attribuito mediante
+applicazione di una formula matematica;
+- con la lettera D i “Punteggi discrezionali”, vale a dire i punteggi il cui coefficiente è attribuito in
+ragione dell’esercizio della discrezionalità spettante alla Commissione giudicatrice, secondo i
+seguenti indicatori:
+o Efficacia: capacità della proposta di conseguire i risultati attesi;
+o Esaustività: completezza e accuratezza della proposta rispetto alle grandezze;
+o Adeguatezza: rispondenza delle proposte rispetto al contesto in cui le stesse si applicano;
+o Concretezza: presenza nell’offerta di elementi che possano essere effettivamente applicati
+e che possano apportare reali benefici all’esecuzione del servizio/fornitura;DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 43 di 56
+o Chiarezza: la chiarezza riguarda la grafia e l’esposizione. Il testo deve essere chiaramente
+leggibile e comprensibile da coloro che utilizzano il bene/servizio. L’esposizione deve
+essere diretta e non dare adito a diverse interpretazioni;
+o Accuratezza: intesa come garanzia di precisione nella veicolazione dei dati prodotti (e delle
+loro eventuali trascrizioni)
+o Compiutezza dei dati: tutti i dati e/o attività devono essere registrati senza necessità di
+dover ricostruire a posteriori la storia;
+o Completezza e precisione: identificare in modo univoco un dato. La completezza richiede
+che ogni singola annotazione riportata nel documento sia firmata rendendo così possibile
+l’attribuzione a singoli operatori intervenuti nell’attività eseguita: identità degli autori con
+loro denominazione chiaramente leggibile, firma o sigla.
+N° Criteri di valutazione P. Max Sub-criteri di valutazione D T Q
+1 Comprensione del
+fabbisogno, metodologia e
+gestione dei rischi
+7
+1.1
+Fabbisogni e obiettivi della Fase I
+Matrice esigenze-obiettivi P1/P3; casi d’uso
+prioritari, senza esclusività per logistica e
+trasporti
+2
+1.2
+Metodologia di integrazione P1/P3
+WBS unitaria; interfacce tra sottoambiti A–E
+e comunicazione; responsabilità e dipendenze
+3
+1.3
+Pianificazione e gestione dei rischi
+Cronoprogramma, registro rischi, escalation e
+gestione delle modifiche; milestone
+M6/M12/M18/M24
+2
+2
+Modello strategico,
+operativo e industriale (P1-
+A)
+8
+2.1
+Analisi fabbisogni e catena del valore
+Metodo di analisi degli stakeholder e dei casi
+d’uso; collegamento con i benefici pubblici
+dell’Ecosistema.
+2
+2.2
+Governance e modello operativo
+Organigramma funzionale, matrice RACI,
+procedure e sostenibilità della gestione
+pubblica.
+3
+2.3
+Piano industriale e di investimento
+Ipotesi esplicite, investimenti e costi
+evolutivi; scenari di sostenibilità e progetto
+per la logistica nazionale. La prova di partner
+finanziatori è valutata solo in T10.
+3
+3 Architettura tecnologica e
+cybersicurezza (P1-B) 15 3.1
+Architettura tecnologica di riferimento
+Schema logico; requisiti, standard, livelli,
+componenti e interfacce; tracciabilità dei
+vincoli
+4DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 44 di 56
+N° Criteri di valutazione P. Max Sub-criteri di valutazione D T Q
+3.2
+Modello di cybersicurezza e SOC
+Security by design, identità, log, minacce,
+incidenti, SOC e ambienti sperimentali; ruoli
+e flussi operativi
+5
+3.3
+Interoperabilità, scalabilità e riuso
+API e protocolli, interoperabilità, crescita e
+riuso anche oltre il comparto logistico
+3
+3.4
+Continuità operativa e resilienza
+BCP/DR, backup, recupero, test e verifiche;
+scenari di guasto realistici.
+3
+4
+Piattaforme, software,
+prototipi e integrazioni (P1-
+C)
+11
+4.1
+Piattaforme, prototipi e roadmap
+Sequenza realizzativa e roadmap M2–M24;
+componenti e release dimostrative
+3
+4.2
+Integrazioni, dati e interfacce
+Schema delle integrazioni; API, dati,
+protocolli e raccordo tecnico con strumenti
+informativi P3
+3
+4.3
+Qualità software e DevSecOps
+Versionamento, testing automatizzato,
+gestione vulnerabilità, controlli dei rilasci.
+3
+4.4
+Portabilità e prevenzione del lock-in
+Sorgenti, configurazioni, inventario licenze,
+portabilità e piano di uscita
+2
+5 Testing, validazione e
+collaudo (P1-D) 5
+5.1
+Piano di test e tracciabilità
+Matrice requisiti-test-esito, prove e criteri
+pass/fail.
+2
+5.2
+Gestione anomalie e accettazione
+Workflow non conformità, rilievi, risoluzioni
+e verbali di accettazione
+2
+5.3
+Configurazioni ed evidenze
+Registro versioni, audit trail, conservazione
+delle prove e sicurezza dati.
+1
+6
+Capacity building e
+partenariati scientifici (P1-
+E)
+3
+6.1
+Fabbisogni e progettazione formativa
+Matrice competenze e proposta di moduli
+tecnici coerenti con la Fase I.
+1
+6.2
+Trasferimento conoscenze e riuso
+Manuali, workshop tecnici, knowledge
+transfer e misura dell’autonomia operativa.
+1
+6,3
+Reti e programmi complementari
+Mappatura scientifica e programmi di
+cooperazione; distinta dai protocolli
+finanziari premiati in T10.
+1
+7 Gruppo di lavoro e modello
+organizzativo 5 7.1
+Competenze e impegni del team
+Matrice ruoli-figure-seniority-impegno e CV
+su cybersecurity, software e comunicazione
+P3.
+3DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 45 di 56
+N° Criteri di valutazione P. Max Sub-criteri di valutazione D T Q
+7.2
+Coordinamento e continuità
+Presidio interdisciplinare, reporting,
+sostituzioni ed escalation
+2
+8 Proposte migliorative senza
+incremento del corrispettivo 8
+8.1
+Qualità, pertinenza e benefici aggiuntivi
+Matrice baseline-miglioria-beneficio;
+incremento verificabile rispetto al minimo;
+nessuna sostituzione di prestazioni
+obbligatorie
+5
+8.2
+Fattibilità, misurabilità e controllo
+Tempi, persone, milestone, KPI/prove di
+accettazione, costi inclusi nel prezzo e rischio
+esecutivo
+3
+9
+Posizionamento,
+comunicazione e marketing
+territoriale (P3)
+8
+9.1
+Strategia di posizionamento istituzionale
+Analisi destinatari, proposta identitaria,
+messaggi, linee guida istituzionali e piano dei
+KPI
+3
+9.2
+Strumenti e contenuti di valorizzazione
+digitale
+Sito, accessibilità, piano editoriale, prodotti
+editabili, integrazione con dati e dashboard
+autorizzata
+3
+9.3
+Stakeholder, eventi e misurazione dei risultati
+Piano eventi/networking, indicatori di
+partecipazione e diffusione, misure di
+valutazione
+2
+10
+Soci/partner finanziatori e
+sostenibilità dell’iniziativa
+industriale
+10 10.1
+Protocolli sottoscritti e copertura
+finanziaria documentata
+Protocolli d’intesa sottoscritti con soggetti
+pubblici e/o privati, con indicazione degli
+impegni finanziari documentati rispetto agli
+investimenti previsti nel piano industriale.
+Criterio tabellare (max 10 punti):
+ Copertura inferiore al 15%: 0 punti
+ Copertura pari o superiore al 15% e
+inferiore al 20%: 5 punti
+ Copertura pari o superiore al 20% e
+inferiore al 25%: 6 punti
+ Copertura pari o superiore al 25% e
+inferiore al 30%: 8 punti
+ Copertura pari o superiore al 30%: 10
+punti
+La % di copertura sarà determinata mediante
+la seguente formula:
+𝐶 =
+𝐹
+𝐼
+100
+Dove
+10DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 46 di 56
+N° Criteri di valutazione P. Max Sub-criteri di valutazione D T Q
+C= % di copertura finanziaria
+F = ammontare complessivo degli impegni
+finanziari documentati
+I= ammontare complessivo degli investimenti
+previsti nel piano industriale
+Sono computabili gli impegni finanziari
+formalizzati, quantificabili e direttamente
+riconducibili alla realizzazione dell’iniziativa
+industriale. Non sono computabili le mere
+manifestazioni di interesse o dichiarazioni di
+disponibilità prive di uno specifico impegno
+finanziario. Non è ammesso il doppio
+conteggio delle medesime risorse.
+L’ammontare complessivo degli investimenti
+deve essere analiticamente determinato,
+adeguatamente motivato e coerente con il
+dimensionamento tecnico, economico e
+funzionale dell’iniziativa industriale
+proposta. La percentuale è calcolata senza
+arrotondamenti ai fini dell’attribuzione del
+punteggio; in assenza di un valore positivo e
+documentato degli investimenti, non è
+attribuito alcun punteggio al sottocriterio
+10.1.
+Punteggio complessivo 70 10 0
+Punteggio complessivo 80
+17.2 Metodo di attribuzione del coefficiente per il calcolo del punteggio dell’Offerta
+Tecnica
+Il Punteggio Tecnico è determinato dalla sommatoria dei punteggi attribuiti all’offerta in relazione ai
+singoli criteri di valutazione, effettuando le operazioni di seguito indicate.
+L’attribuzione del punteggio tecnico avverrà sulla base del metodo aggregativo compensatore:
+𝑃𝑡(𝑎) = ෍(𝑊𝑖 ∗ 𝑉(𝑎)𝑖)
+௡
+௜ୀଵ
+dove:
+Pt(a) = punteggio tecnico complessivo per l’offerta “a”;
+Wi = punteggio massimo attribuibile all’elemento “i”;DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 47 di 56
+V(a)i = coefficiente della prestazione dell’offerta “a” relativo all’elemento “i”, variabile fra 0 e 1;
+n = numero totale degli elementi.
+In particolare:
+ a ciascuno degli elementi quantitativi cui è assegnato un punteggio nella colonna “Q”, è attribuito
+un coefficiente, variabile tra zero è uno, sulla base della formula indicata nel relativo criterio/ sub-criterio di valutazione;
+ a ciascuno degli elementi quantitativi cui è assegnato un punteggio tabellare identificato dalla
+colonna “T”, il relativo punteggio assegnato, automaticamente e in valore assoluto, sulla base della
+presenza o assenza nell’offerta dell’elemento richiesto;
+ a ciascuno degli elementi qualitativi cui è assegnato un punteggio discrezionale (“D”), è attribuito
+un coefficiente sulla base del metodo dei coefficienti variabili come di seguito specificato.
+In relazione a ciascun criterio, ciascun Commissario procede all’attribuzione di un coefficiente
+preliminare V(a)pi corrispondente alla media dei coefficienti attribuiti discrezionalmente da ciascun
+Commissario mediante l’utilizzazione della seguente scala di valutazione:
+Giudizio Coefficiente
+Eccellente 1
+Buono 0,75
+Adeguato 0,50
+Parzialmente adeguato 0,25
+Non sufficiente 0
+La Commissione calcola la media aritmetica dei coefficienti attribuiti dai singoli commissari all’offerta
+in relazione al sub-criterio in esame, al fine di ottenere il coefficiente medio da applicare al medesimo.
+Per ogni elemento di valutazione, tale coefficiente medio viene moltiplicato per il peso previsto per il
+relativo criterio.
+Si precisa che non è prevista la riparametrazione del punteggio complessivo dell’offerta tecnica.
+Pertanto, qualora nessun concorrente consegua il punteggio massimo previsto per l’offerta tecnica,
+i punteggi complessivi attribuiti alle singole offerte rimarranno invariati.
+***
+Si precisa che, sia con riferimento agli elementi quantitativi, sia con riferimento agli elementi qualitativi,
+i coefficienti medi così determinati, nonché i punteggi tecnici attribuiti in relazione a ciascun elemento di
+valutazione, verranno arrotondati alla seconda cifra decimale, per difetto se la terza cifra decimale è
+compresa tra 0 e 4, e per eccesso se la terza cifra decimale è compresa tra 5 e 9. Ad esempio:
+ 21,23567 viene arrotondato a 21,24;
+ 21,23467 viene arrotondato a 21,23.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 48 di 56
+17.3 Metodo di attribuzione del coefficiente per il calcolo del punteggio dell’Offerta
+Economica
+Il punteggio economico verrà calcolato secondo la seguente formula:
+𝑃𝑒 = 𝐶𝑖 × 20
+Dove:
+Pe = punteggio attribuito all’offerta economica
+ Ci= coefficiente attribuito all’offerta dell’Operatore Economico i-esimo
+20 = punteggio economico massimo attribuibile
+Il coefficiente Ci, variabile da 0 a 1, verrà calcolato secondo la seguente formula:
+𝑪𝒊 = ൬
+𝑷𝒎𝒊𝒏
+𝑷𝒊
+൰
+∝
+Dove:
+𝐶௜ = coefficiente attribuito al concorrente i-esimo
+𝑝௜ = importo complessivo offerto del concorrente i-esimo (Come previsto dall’allegato 4 Modello di
+offerta economica P1+P3)
+𝑃௠௜௡ = importo complessivo più basso tra le offerte ammesse
+α = 0,5
+17.4 Metodo per il calcolo dei punteggi totali
+La Commissione, terminata l’attribuzione dei coefficienti agli elementi qualitativi e quantitativi di cui
+sopra, procederà, in relazione a ciascuna offerta, all’attribuzione dei punteggi totali.
+Il Punteggio Totale (PTOT) attribuito a ciascuna offerta è uguale al punteggio tecnico (Pt) sommato al
+punteggio economico (Pe):
+𝑃்ை் = 𝑃௧ + 𝑃௘
+dove:
+Pt= somma dei punti tecnici;
+Pe = punteggio attribuito all’offerta economica.
+18 COMMISSIONE GIUDICATRICE
+La Commissione Giudicatrice, costituita dopo la scadenza del termine per la presentazione delle offerte,
+è composta da un numero dispari di componenti, in numero massimo di cinque, esperti nello specifico
+settore cui si riferisce l’oggetto del contratto.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 49 di 56
+In capo ai Commissari non devono sussistere cause ostative alla nomina ai sensi dell’art. 93 comma 5 del
+Codice. A tal fine viene richiesta, prima del conferimento dell’incarico, apposita dichiarazione.
+La composizione della Commissione giudicatrice e i curricula dei componenti sono pubblicati sul sito
+istituzionale nella sezione “Amministrazione trasparente”.
+La Commissione Giudicatrice è responsabile della valutazione delle offerte tecniche ed economiche degli
+Operatori Economici concorrenti e può riunirsi con modalità telematiche che salvaguardino la riservatezza
+delle comunicazioni.
+19 SVOLGIMENTO OPERAZIONI DI GARA
+Verrà consentita la partecipazione alle sedute pubbliche da remoto attraverso apposito strumento di
+streaming. La prima seduta avrà luogo nel giorno e nell’orario comunicate tramite la Piattaforma. Le
+successive sedute sono comunicate ai Concorrenti tramite la Piattaforma almeno 1 giorno prima della data
+fissata. Nella convocazione verranno rese note agli Operatori Economici le modalità per la partecipazione
+alla seduta pubblica da remoto.
+La Stazione Appaltante si riserva la facoltà, in base al numero di offerte ricevuto, di avvalersi della
+facoltà cosiddetta di inversione procedimentale. In tal caso, la Stazione appaltante procede
+preliminarmente, nei confronti di tutti i concorrenti, alla verifica del pagamento del contributo ANAC.
+Successivamente, si procede alla valutazione dell’offerta tecnica, poi alla valutazione dell’offerta
+economica, ed infine alla verifica della documentazione amministrativa dei concorrenti. La verifica
+dell’anomalia avviene dopo le operazioni della Commissione di gara.
+20 VERIFICA DELLA DOCUMENTAZIONE AMMINISTRATIVA
+Ai fini dello svolgimento delle verifiche della documentazione amministrativa presentata, il RUP o il
+Seggio di gara procede in seduta pubblica all’apertura della Busta A – Documentazione Amministrativa
+di ciascun Operatore Economico. Anche successivamente all’apertura delle buste amministrative, la
+Piattaforma garantisce la riservatezza dell’offerta tecnica e dell’offerta economica che restano, chiuse,
+segrete e bloccate fino alla loro apertura in seduta pubblica.
+Durante la medesima seduta o in una o più sedute riservate, il RUP procede a:
+a. controllare la completezza della documentazione amministrativa presentata;
+b. verificare la conformità della documentazione amministrativa a quanto richiesto nel presente
+Disciplinare;
+c. attivare la procedura di soccorso istruttorio;
+d. adottare il provvedimento di ammissione ed esclusione. Gli eventuali provvedimenti di esclusione
+dalla procedura di gara sono comunicati entro cinque giorni dalla loro adozione.
+È fatta salva la possibilità di chiedere agli Operatori Economici offerenti, in qualsiasi momento nel corso
+della procedura, di presentare tutti i documenti complementari o parte di essi, qualora sia necessario per
+assicurare il corretto svolgimento della procedura.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 50 di 56
+21 VALUTAZIONE DELLE OFFERTE TECNICHE ED ECONOMICHE
+La data e l’ora in cui si procede all’apertura delle Buste B - Offerte tecniche nonché le modalità di
+partecipazione da remoto, sono comunicate tramite la Piattaforma agli Operatori Economici concorrenti
+che hanno presentato la domanda di partecipazione nei termini previsti dal bando di gara.
+Il Seggio di Gara procede all’apertura delle offerte presentate in seduta pubblica.
+In una o più sedute riservate, la Commissione Giudicatrice procede all’esame delle offerte presentate dagli
+Operatori Economici concorrenti e all’assegnazione dei relativi punteggi applicando i criteri e le formule
+di cui al paragrafo 17 del presente Disciplinare. Gli esiti finali della valutazione sono registrati nel Sistema.
+Il Seggio di Gara rende visibile agli Operatori Economici concorrenti, con le modalità di cui al paragrafo
+“Verifica della documentazione amministrativa”:
+a. i punteggi tecnici attribuiti alle singole offerte tecniche;
+b. le eventuali esclusioni dalla gara degli Operatori Economici concorrenti.
+Al termine delle operazioni di cui sopra, la Piattaforma consente l’apertura delle Buste C – Offerte
+Economiche per i soli Operatori Economici concorrenti ammessi alla successiva fase di valutazione.
+***
+Il Seggio di Gara procede all’apertura delle Buste C - Offerte economiche in seduta pubblica. La
+valutazione delle offerte economiche avviene secondo i criteri e le modalità descritte nel paragrafo 17 del
+presente Disciplinare. La Commissione procede al calcolo del punteggio economico applicando le formule
+previste nel Disciplinare di gara e successivamente, il Seggio di Gara riporta in piattaforma i risultati di
+tale punteggio. La Piattaforma calcola, dunque, per ciascuna offerta non esclusa, il parametro numerico
+finale (punteggio totale) per la formulazione della graduatoria.
+Nel caso in cui le offerte di due o più Operatori Economici concorrenti ottengano lo stesso punteggio
+complessivo, ma punteggi differenti per il prezzo e per tutti gli altri elementi di valutazione, è collocato
+primo in graduatoria l’Operatore Economico che ha ottenuto il miglior punteggio sull’offerta tecnica.
+Nel caso in cui le offerte di due o più Operatori Economici concorrenti ottengano lo stesso punteggio
+complessivo e gli stessi punteggi parziali per il prezzo e per l’offerta tecnica, i predetti Operatori, su
+richiesta della Stazione Appaltante, presentano un’offerta migliorativa sul prezzo entro 7 giorni. La
+richiesta è effettuata secondo le modalità previste dal presente Disciplinare. È collocato primo in
+graduatoria l’Operatore Economico che ha presentato la migliore offerta.
+Ove permanga l’ex aequo il Seggio di Gara procede mediante sorteggio ad individuare l’Operatore
+Economico che verrà collocato primo nella graduatoria e chi sarà collocato al secondo posto ed
+eventualmente (in base al numero delle offerte risultanti in ex aequo) nei posti successivi. La Stazione
+Appaltante comunica il giorno e l’ora del sorteggio. secondo le modalità previste dal presente
+Disciplinare.
+Il Seggio di Gara rende visibile agli Operatori Economici concorrenti, con le modalità di cui al paragrafo
+“Verifica della documentazione amministrativa”, i valori offerti e all’esito delle operazioni di cui sopra,
+redige la graduatoria.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 51 di 56
+L’offerta è esclusa in caso di:
+ mancata separazione dell’offerta economica dall’offerta tecnica, ovvero inserimento di elementi
+concernenti il prezzo nella documentazione amministrativa o nell’offerta tecnica;
+ presentazione di offerte parziali, plurime, condizionate, alternative oppure irregolari in quanto non
+rispettano i documenti di gara, ivi comprese le specifiche tecniche, o anormalmente basse;
+ presentazione di offerte inammissibili in quanto la commissione giudicatrice ha ritenuto sussistenti
+gli estremi per l’informativa alla Procura della Repubblica per reati di corruzione o fenomeni
+collusivi o ha verificato essere in aumento rispetto all’importo a base di gara;
+22 VERIFICA DI ANOMALIA DELLE OFFERTE
+Sono considerate anormalmente basse le offerte che risultano non coerenti con quanto dichiarato in sede
+di gara e, pertanto, non congrue, serie, sostenibili e realizzabili sulla base di un’analisi dei seguenti costi
+della commessa: costi generali d’azienda, costi per le materie prime, costi per la sicurezza, ammortamenti
+e utile di impresa.
+La Stazione Appaltante si riserva la facoltà di sottoporre a verifica un’offerta che, in base anche ad altri
+ad elementi, appaia anormalmente bassa.
+Nel caso in cui la prima migliore offerta appaia anormalmente bassa, il RUP o il Seggio di Gara,
+avvalendosi eventualmente della commissione giudicatrice ne valuta la congruità, serietà, sostenibilità e
+realizzabilità.
+Qualora tale offerta risulti anomala, si procede con le stesse modalità nei confronti delle successive offerte
+ritenute anormalmente basse, fino ad individuare la migliore offerta ritenuta non anomala.
+Il RUP richiede all’Operatore Economico la presentazione delle spiegazioni, se del caso, indicando le
+componenti specifiche dell’offerta ritenute anomale. A tal fine, assegna un termine non superiore a
+quindici giorni dal ricevimento della richiesta.
+Il RUP, esaminate le spiegazioni fornite dall’Operatore Economico offerente, ove le ritenga non sufficienti
+ad escludere l’anomalia, può chiedere, anche mediante audizione orale, ulteriori chiarimenti, assegnando
+un termine perentorio per il riscontro.
+Il RUP esclude le offerte che, in base all’esame degli elementi forniti con le spiegazioni risultino, nel
+complesso, inaffidabili.
+23 AGGIUDICAZIONE DELL’APPALTO E STIPULA DEL CONTRATTO
+La proposta di aggiudicazione è formulata in favore dell’Operatore Economico che ha presentato la
+migliore offerta.
+Qualora nessuna offerta risulti conveniente o idonea in relazione all’oggetto del contratto, la Stazione
+Appaltante può decidere, entro 30 giorni dalla conclusione delle valutazioni delle offerte, di non procedere
+all’aggiudicazione.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 52 di 56
+L’aggiudicazione è disposta all’esito positivo della verifica del possesso dei requisiti prescritti dal presente
+Disciplinare, fatta salva l’eccezione relativa all’acquisizione della documentazione antimafia, ed è
+immediatamente efficace.
+Sono sottoposti alla verifica dell’assenza dei motivi di esclusione e del rispetto dei criteri di selezione, il
+concorrente risultato primo, ai sensi dell’articolo 71 del decreto del Presidente della Repubblica n.
+445/2000. Gli eventuali provvedimenti di esclusione dalla procedura di gara sono comunicati entro cinque
+giorni dalla loro adozione.
+È fatta salva la possibilità di chiedere agli offerenti, in qualsiasi momento nel corso della procedura, di
+presentare tutti i documenti complementari o parte di essi, qualora questo sia necessario per assicurare il
+corretto svolgimento della procedura.
+La verifica è effettuata tramite il FVOE. In caso di malfunzionamento, anche parziale, del fascicolo
+virtuale dell’operatore economico o delle piattaforme, banche dati o sistemi di interoperabilità ad esso
+connessi, la stazione appaltante si riserva di aggiudicare dopo che sono trascorsi trenta giorni dalla
+proposta di aggiudicazione. In tal caso richiede un’autocertificazione all’offerente, resa ai sensi del d.P.R.
+28 dicembre 2000, n. 445, che attesti il possesso dei requisiti e l’assenza delle cause di esclusione che, a
+causa del predetto malfunzionamento, non è stato possibile verificare.
+Per le certificazioni che, allo stato, non sono ancora verificabili tramite il fascicolo virtuale dell’operatore
+economico, la stazione appaltante procede direttamente alla verifica presso gli Enti certificatori e, decorsi
+inutilmente 30 giorni dalla richiesta, si riserva di aggiudicare previa acquisizione di un’autocertificazione
+dall’operatore economico, resa ai sensi del d.P.R. 28 dicembre 2000, n. 445, che attesti il possesso dei
+requisiti e l’assenza delle cause di esclusione che non è stato possibile verificare.
+In caso di esito negativo delle verifiche, si procede all’esclusione e all’eventuale segnalazione all’ANAC
+in presenza delle condizioni di cui all’articolo 96, comma 15.
+Ove ne ricorrano le condizioni, si procede altresì all’incameramento della garanzia provvisoria.
+Successivamente, si procede a ricalcolare i punteggi e a riformulare la graduatoria procedendo altresì, alle
+verifiche nei termini sopra indicati. Nell’ipotesi di ulteriore esito negativo delle verifiche si procede nei
+termini sopra detti, scorrendo la graduatoria.
+In conformità con quanto previsto dal comma 3-bis dell’art. 99 del Codice, introdotto dall’art. 31 del d.
+lgs. n. 209/2024, in caso di malfunzionamento, anche parziale, del FVOE o delle piattaforme, banche dati
+o sistemi di interoperabilità ad esso connessi ai sensi dell’art. 24, decorsi 30 giorni dalla proposta di
+aggiudicazione, la Stazione Appaltante può disporre comunque l’aggiudicazione, che è immediatamente
+efficace, previa acquisizione di un’autocertificazione dell’Operatore Economico primo in graduatoria,
+resa ai sensi del DPR n. 455/2000, che attesti il possesso dei requisiti e l’assenza delle cause di esclusione
+non verificate.
+Il contratto è stipulato non prima di 32 giorni dall’invio dell’ultima delle comunicazioni del
+provvedimento di aggiudicazione e comunque entro 60 giorni dall’aggiudicazione, salvo quanto previsto
+dall’art. 18 comma 2 del Codice.
+A seguito di richiesta motivata proveniente dall’aggiudicatario la data di stipula del contratto può essere
+differita purché ritenuta compatibile con la sollecita esecuzione del contratto stesso.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 53 di 56
+La garanzia provvisoria dell’Operatore Economico aggiudicatario è svincolata automaticamente al
+momento della stipula del contratto; la garanzia provvisoria degli altri concorrenti è svincolata con il
+provvedimento di aggiudicazione e perde, in ogni caso, efficacia entro 30 giorni dall’aggiudicazione.
+All’atto della stipulazione del contratto attuativo, l’aggiudicatario deve presentare la garanzia definitiva
+da calcolare sull’importo contrattuale, secondo le misure e le modalità previste dall’art. 117 del Codice.
+Se la stipula del contratto non avviene nel termine per fatto dell’Amministrazione Contraente,
+l’aggiudicatario può farne constatare il silenzio inadempimento o, in alternativa, può sciogliersi da ogni
+vincolo mediante atto notificato. All’aggiudicatario non spetta alcun indennizzo, salvo il rimborso delle
+spese contrattuali.
+Se la stipula del contratto non avviene nel termine fissato per fatto dell’aggiudicatario può costituire
+motivo di revoca dell’aggiudicazione.
+La mancata o tardiva stipula del contratto al di fuori delle ipotesi predette, costituisce violazione del
+dovere di buona fede, anche in pendenza di contenzioso.
+La garanzia, intestata a favore dell’Amministrazione Contraente, si intende costituita a garanzia
+dell’adempimento di tutti gli obblighi contrattuali, connessi alla stipula del Contratto derivanti
+dall’esecuzione dell’intervento, copre gli oneri e le penali per il mancato od inesatto adempimento e cessa
+di avere effetto solo alla data di emissione del certificato di collaudo.
+L’operatore Economico risultato aggiudicatario è tenuto in qualsiasi momento, su richiesta
+dell’Amministrazione Contaente, ad integrare la cauzione qualora questa, durante l'esecuzione
+dell'intervento, sia in parte utilizzata a titolo di rimborso o di risarcimento danni per qualsiasi inosservanza
+degli obblighi contrattuali. Nessun interesse è dovuto sulle somme e sui valori costituenti la cauzione
+definitiva.
+Sono a carico dell’aggiudicatario tutte le spese contrattuali, gli oneri fiscali quali imposte e tasse - ivi
+comprese quelle di registro ove dovute - relative alla stipulazione del contratto.
+In caso di interpello a seguito di risoluzione, recesso o dichiarazione giudiziale di inefficacia del contratto
+in corso di esecuzione, il nuovo affidamento avviene alle medesime condizioni già proposte dall’
+originario aggiudicatario in sede di offerta, ai sensi dell’art. 124 comma 2 del Codice.
+24 OBBLIGHI RELATIVI ALLA TRACCIABILITA’ DEI FLUSSI FINANZIARI
+Il Contratto è soggetto agli obblighi in tema di tracciabilità dei flussi finanziari di cui alla l. 13 agosto
+2010, n. 136. L’affidatario deve comunicare alla Stazione Appaltante:
+ gli estremi identificativi dei conti correnti bancari o postali dedicati, con l'indicazione dell’appalto
+al quale sono dedicati;
+ le generalità e il codice fiscale delle persone delegate ad operare sugli stessi;
+ ogni modifica relativa ai dati trasmessi.
+La comunicazione deve essere effettuata entro 7 (sette) giorni dall'accensione del conto corrente ovvero,
+nel caso di conti correnti già esistenti, dalla loro prima utilizzazione in operazioni finanziarie relative adDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 54 di 56
+una commessa pubblica. In caso di persone giuridiche, la comunicazione de quo deve essere sottoscritta
+da un legale rappresentante ovvero da un soggetto munito di apposita procura. L'omessa, tardiva o
+incompleta comunicazione degli elementi informativi comporta, a carico del Soggetto inadempiente,
+l'applicazione di una sanzione amministrativa pecuniaria da 500 a 3.000 euro.
+Il mancato adempimento agli obblighi previsti per la tracciabilità dei flussi finanziari relativi all’Appalto
+comporta la risoluzione di diritto del contratto.
+In occasione di ogni pagamento all’appaltatore o di interventi di controllo ulteriori si procede alla verifica
+dell’assolvimento degli obblighi relativi alla tracciabilità dei flussi finanziari.
+Il contratto è sottoposto alla condizione risolutiva in tutti i casi in cui le transazioni siano state eseguite
+senza avvalersi di banche o di Società Poste Italiane S.p.a. o anche senza strumenti diversi dal bonifico
+bancario o postale che siano idonei a garantire la piena tracciabilità delle operazioni per il corrispettivo
+dovuto in dipendenza del presente Contratto.
+25 ACCESSO AGLI ATTI
+L’accesso agli atti della procedura è assicurato in modalità digitale mediante acquisizione diretta dei dati
+e delle informazioni inserite nella Piattaforma, nel rispetto di quanto previsto dall’art. 35 del Codice e
+dalle vigenti disposizioni in materia di diritto di accesso ai documenti amministrativi, secondo le modalità
+indicate all’art. 36.
+A tutti i partecipanti non esclusi in via definitiva sono messi a disposizione, mediante la Piattaforma,
+l’offerta dell’operatore economico risultato aggiudicatario, i verbali di gara e gli atti, i dati e le
+informazioni che sono stati valutati ai fini dell’aggiudicazione. La disponibilità dei documenti è garantita
+tramite invio di una mail pec contenente link ed istruzioni di accesso alla documentazione .
+Ai partecipanti collocatisi nei primi cinque posti della graduatoria sono rese disponibili, reciprocamente,
+le offerte presentate dalla stessa mediante ulteriore mail pec contenente link ed istruzioni per l’accesso
+alla documentazione.
+I partecipanti collocatisi oltre il quinto posto della graduatoria possono accedere alle offerte dei
+concorrenti diversi dal primo presentando apposita istanza ai sensi degli articoli 3 bis e 22 della legge n.
+241/90. L’accesso è consentito previo invio di richiesta all’indirizzo pec della Regione Molise.
+Ai partecipanti collocatisi nei primi cinque posti della graduatoria sono rese disponibili, reciprocamente,
+le offerte presentate dagli stessi, ad eccezione della documentazione amministrativa degli offerenti
+collocati dal secondo al quinto posto della graduatoria che non sia stata verificata dalla stazione appaltante.
+La disponibilità della documentazione è comunicata agli interessati attraverso uno comunicazione in
+piattaforma.
+Nei confronti della documentazione amministrativa che non è stata resa reciprocamente disponibile in
+quanto non verificata dalla stazione appaltante, i primi cinque classificati possono avanzare richiesta di
+accesso ai sensi degli articoli 3 bis e 22 della legge n. 241/90.DISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 55 di 56
+La stessa modalità di accesso ai sensi dei richiamati articoli della legge n. 241/90 è utilizzata dai
+partecipanti collocatisi oltre il quinto posto ai fini dell’acquisizione delle offerte dei concorrenti diversi
+dal primo.
+Nel caso in cui sia richiesto l’oscuramento di parti delle offerte e dei giustificativi, le decisioni in ordine
+all’accoglimento o al rigetto della richiesta sono rese note dal Responsabile unico di progetto al momento
+della comunicazione digitale dell’aggiudicazione. Le decisioni di cui sopra possono essere impugnate
+innanzi al Tribunale amministrativo di competenza nel termine di dieci giorni dalla comunicazione. Prima
+del decorso di tale termine le offerte e i giustificativi dei primi cinque classificati sono messi
+reciprocamente a disposizione, con le modalità suindicate, nella versione oscurata.
+Fatti salvi i casi di esclusione di cui all’articolo 35, comma 4, del codice, gli atti della procedura sono resi
+accessibili ai soggetti che presentino apposita istanza di accesso civico ai sensi dell’articolo 5 del decreto
+legislativo 14/3/2013, n. 33. L’esercizio del diritto di accesso è differito nei casi indicati al comma 2
+dell’articolo 35 del codice.
+26 DEFINIZIONE DELLE CONTROVERSIE
+Per le controversie relative ai rapporti tra l’Operatore Economico e il Servizio Centrale Unica di
+Committenza, in qualità di Stazione Appaltante, è competente in via esclusiva il Foro di Campobasso
+rimanendo espressamente esclusa la compromissione in arbitri.
+Tutte le controversie derivanti dai rapporti tra l’Operatore Economico e l’Amministrazione Contraente
+sono deferite alla competenza dell’Autorità giudiziaria del Foro di competenza dell’ambito territoriale in
+cui opera l’Amministrazione Contraente.
+Trova applicazione la disciplina di cui all’art. 215 del Codice relativamente al collegio consultivo tecnico
+formato secondo le modalità di cui all’allegato V.2 del Codice, al fine di prevenire le controversie o
+consentire la rapida risoluzione delle stesse o delle dispute tecniche di ogni natura che possano insorgere
+nell’esecuzione del contratto. I costi sono ripartiti tra le Parti. Il collegio è costituito da n.3 componenti.
+27 TRATTAMENTO DEI DATI PERSONALI
+I dati raccolti nello svolgimento della presente procedura sono trattati e conservati ai sensi del
+Regolamento UE n. 2016/679 relativo alla protezione delle persone fisiche con riguardo al trattamento
+dei dati personali, nonché alla libera circolazione di tali dati, del decreto legislativo 30 giugno 2003, n.196
+recante “Codice in materia di protezione dei dati personali” e ss mm e ii, del decreto della Presidenza del
+Consiglio dei Ministri n. 148/21 e dei relativi atti di attuazione.
+Con la partecipazione alla presente procedura, ciascun Operatore Economico presta altresì il consenso al
+trattamento dei dati tramite il FVOE, nel rispetto di quanto previsto dal sopra richiamato Codice, ai fini
+della verifica da parte della Stazione Appaltante del possesso dei requisiti di cui all’art. 99 nonché per le
+ulteriori finalità previste dal Codice.
+Ai sensi del Reg. Gen. sulla protezione dei dati R.U.E. 2016/679 e del Cod. Privacy D.Lgs. n. 196/2003
+t.v., la Stazione Appaltante informa l’Operatore Economico aggiudicatario che i dati contenuti nel
+Contratto saranno trattati, anche per mezzo di strumenti informatici, esclusivamente per lo svolgimentoDISCIPLINARE DI GARA
+PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI INTEGRATI PER LA DEFINIZIONE, LO SVILUPPO E
+LA VALORIZZAZIONE DEL CONCEPT TECOLOGICO DELL’ECOSISTEMA MOLISE CYBERSECUTIRY – FASE I –
+COMPONENTI P1 E P3
+Pag. 56 di 56
+dell’attività inerente al Contratto stesso e per l’assolvimento degli obblighi di cui alla normativa vigente
+in materia. In esecuzione della normativa richiamata, tali trattamenti saranno improntati ai principi di
+correttezza, liceità e trasparenza e nel rispetto delle norme di sicurezza.
+Il Titolare del trattamento è il Servizio Centrale Unica di Committenza della Regione Molise, nella figura
+del Direttore Generale. Ogni ulteriore informazione in merito al R.P.D. è disponibile sul rispettivo sito
+web istituzionale https://cuc.regione.molise.it

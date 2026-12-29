@@ -1,0 +1,1557 @@
+Procedura aperta per l’affidamento di una piattaforma di e-Procurement, erogata in modalità
+SaaS qualificata ACN e dei relativi servizi connessi.
+CIG: BE226E84FC
+ALL L) CAPITOLATO SPECIALE DESCRITTIVO PRESTAZIONALE2
+Indice
+1 Premesse e contesto di riferimento..........................................................................................3
+2 Caratteristiche dell’Appalto ....................................................................................................4
+2.1 Oggetto dell’Appalto ..................................................................................................................4
+2.2 Durata dell’Appalto ....................................................................................................................5
+3 Requisiti della Piattaforma di e-Procurement........................................................................5
+3.1 Requisiti tecnici e di sicurezza ...................................................................................................5
+3.2 Requisiti funzionali.....................................................................................................................9
+3.3 Ulteriori moduli software da garantire nell’utilizzo della PAD ...............................................22
+3.4 Ulteriori personalizzazioni della PAD......................................................................................24
+4 Servizio di phase in.................................................................................................................25
+5 Servizio di assistenza tecnica e manutenzione .....................................................................26
+6 Servizio di help desk................................................................................................................26
+7 Servizio di formazione e account management.....................................................................27
+8 Servizio di phase out ...............................................................................................................28
+8.1 Formato di estrazione dei dati ..................................................................................................28
+9 Competenze delle figure professionali ..................................................................................29
+10 Livelli di servizio.....................................................................................................................31
+10.1 SLA per la disponibilità della Piattaforma di e-Procurement erogata in modalità SaaS .........31
+10.2 SLA per il servizio di phase in .................................................................................................31
+10.3 SLA per il servizio di assistenza tecnica e manutenzione ........................................................32
+10.4 SLA per il Servizio di formazione e account management......................................................32
+10.5 SLA relativi alle figure professionali .......................................................................................32
+10.6 SLA per il servizio di phase out ...............................................................................................33
+11 Penali........................................................................................................................................33
+11.1 Penali per gli SLA per la disponibilità della Piattaforma di e-Procurement erogata in modalità
+SaaS ..........................................................................................................................................33
+11.2 Penali per gli SLA per il servizio di phase in...........................................................................33
+11.3 Penali per gli SLA per il servizio di assistenza tecnica e manutenzione..................................33
+11.4 Penali per gli SLA per il Servizio di formazione e account management ...............................34
+11.5 Penali per gli SLA relativi alle figure professionali.................................................................34
+11.6 Penali per gli SLA per il servizio di phase out.........................................................................34
+12 Trattamento dei dati...............................................................................................................35
+13 Fatturazione e pagamenti ......................................................................................................353
+1 Premesse e contesto di riferimento
+La Sogesid S.p.A. (di seguito anche “Sogesid” o “Stazione Appaltante”) svolge attività di
+committenza ausiliaria, ai sensi e per gli effetti dell’art.62, comma 11, e dell’art.3, comma 1, lett. z)
+dell’All. I.1 del Decreto legislativo 31 marzo 2023, n.36 - Codice dei contratti pubblici - come
+integrato e modificato dal Decreto legislativo 31 dicembre 2024, n.209 (di seguito anche “Codice”).
+Sogesid rientra nella definizione di “organismo di diritto pubblico” di cui all’art.1 comma 1 lettera e)
+dell’allegato I.1 del D.Lgs. 31 marzo 2023, n.36 (di seguito anche solo “Codice”) e, pertanto, per
+l’acquisizione di lavori, beni e/o servizi, è tenuta all’osservanza delle disposizioni contenute nel
+predetto Codice.
+In questo contesto, la Società svolge procedure di affidamento con modalità telematiche, secondo
+quanto previsto dalla vigente normativa per i Contratti Pubblici e deve utilizzare una Piattaforma per
+la gestione del processo di affidamento per sé e, in qualità di centrale di committenza, anche per altre
+stazioni appaltanti.
+In particolare, il Codice dei contratti pubblici (D.Lgs. 36/2023) ha introdotto il ciclo di vita dei
+contratti pubblici (art.21) definendo l’Ecosistema nazionale di approvvigionamento digitale (e-procurement) (art.22) basato su Piattaforme di approvvigionamento digitale (art.25), certificate
+secondo le Regole tecniche emesse dall’AGID, ai sensi del co.1 dell’art.26.
+L’affidamento ha per oggetto una soluzione tecnologica, dedicata e personalizzata per la Società, per
+l’utilizzo in modalità SaaS (Software as a Service) di una Piattaforma di Approvvigionamento
+Digitale (PAD) secondo determina n.267/2025 dell’Agenzia per l’Italia Digitale che consenta
+l’esecuzione di gare telematiche, la gestione dell’Albo degli operatori economici e l’esecuzione dei
+contratti garantendo l’integrazione certificata con tutte le necessarie piattaforme dell’Ecosistema
+nazionale di approvvigionamento digitale, dei processi di supporto correlati, comprensivi di
+assistenza e manutenzione, secondo le modalità e le condizioni indicate nei successivi articoli del
+presente Capitolato.
+Per l’erogazione del suddetto servizio, la Società ha necessità di avvalersi di soggetti specializzati e
+certificati in possesso della necessaria competenza ed esperienza, nonché di tutte le autorizzazioni di
+legge per lo svolgimento dell’attività stessa che assumano, in regime d’appalto, con organizzazione
+di mezzi a proprio carico, lo svolgimento del servizio di che trattasi.
+La Società verifica, in sede di analisi dell’offerta tecnica, il rispetto dei requisiti richiesti da parte
+della Piattaforma offerta.
+Di seguito si riportano i principali parametri di utilizzo dell’attuale piattaforma:
+- numero medio di Operatori Economici registrati e/o iscritti a un albo:
+o n.4732 operatori economici registrati;
+o n.1757 operatori economici qualificati – 180 in Albo Professionisti e 1577 in Albo Fornitori;
+- numero medio annuo di affidamenti relativi ai fabbisogni di Sogesid, pari a 492.
+Si riportano di seguito i principali volumi di attività:
+o n.458 procedure sotto soglia;
+o n.34 procedure sopra soglia;
+- numero medio annuo di affidamenti svolti da Sogesid per enti terzi, pari a 4.
+Si riportano di seguito i principali volumi di attività:
+o n.1 procedure sotto soglia;
+o n.3 procedure sopra soglia;
+Il contesto operativo attuale di Sogesid prevede le seguenti abilitazioni alla Piattaforma:4
+• n.18 utenti con profilo da Amministratore;
+• n.18 utenti con profilo Acquisti (Buyer);
+• n.58 RUP interni a Sogesid;
+• n.24 RUP esterni a Sogesid;
+• n.70 utenze per i componenti di commissioni e seggi di gara;
+Con riferimento ai dati e ai documenti potenzialmente da migrare, si stimano 332.50 GB di documenti
+presenti sulla Piattaforma, relativi agli ultimi 3 anni di attività.
+La gestione multi-ente della Piattaforma interessa inoltre 8 enti terzi abilitati e circa 20 soggetti
+appartenenti a tali enti, abilitati a utilizzarla a vario titolo.
+La Piattaforma dovrà consentire l’attivazione di un numero illimitato di utenze per il personale della
+Società, con differenti profili di autorizzazione e livelli di accesso (a titolo esemplificativo:
+Amministratore di sistema, Buyer, Responsabile Unico del Progetto (RUP), componente di
+Commissione giudicatrice, Direttore dell’esecuzione del contratto, utente consultatore, ecc.).
+Si stima inoltre l’attivazione di circa 150 utenze aggiuntive riferite a personale di Stazioni Appaltanti,
+Enti concedenti, Strutture Commissariali o altri soggetti autorizzati, che utilizzeranno la Piattaforma
+esclusivamente per le attività di interoperabilità e comunicazione con i sistemi dell’Autorità
+Nazionale Anticorruzione (ANAC) e della Banca Dati Nazionale dei Contratti Pubblici (BDNCP).
+Tali quantità hanno carattere meramente indicativo e sono finalizzate alla corretta dimensione del
+servizio; l’Impresa aggiudicataria sarà tenuto a garantire le prestazioni richieste senza limitazioni
+quantitative in relazione al numero di utenti attivati dalla Società.
+La Società deve altresì gestire l’Albo fornitori, coerentemente con il vigente Regolamento. L’Impresa
+aggiudicataria dovrà prevedere la gestione dell’Albo fornitori in piattaforma.
+Dovrà essere possibile per la Società poter definire ruoli con differenti privilegi da attribuire ai diversi
+profili di accesso alla Piattaforma.
+La declinazione dei diversi profili sarà definita puntualmente in fase di avvio del contratto, e dovrà
+consentire come minimo di segmentare l’accesso ai moduli applicativi in funzione del profilo utente,
+così come limitare l’accesso a specifiche funzionalità critiche all’interno di uno specifico modulo
+solo a determinati utenti (a titolo esemplificativo: possibilità di determinare l’aggiudicazione di una
+gara, possibilità di approvare la pubblicazione di una gara, ecc.).
+2 Caratteristiche dell’Appalto
+2.1 Oggetto dell’Appalto
+L’appalto ha per oggetto l’acquisizione, in modalità Software as a Service (SaaS), di una Piattaforma
+di e-Procurement qualificata ACN su tutte le fasi del ciclo di vita digitale dei contratti pubblici per la
+gestione di procedure di gare telematiche per l’acquisizione di servizi, forniture e lavori e per la
+gestione dell’albo fornitori di Sogesid.
+In particolare, l’Impresa aggiudicataria dovrà provvedere a:
+A. la Fornitura di una Piattaforma di e-Procurement erogata in modalità SaaS, in possesso delle
+qualificazioni e certificazioni richieste nella documentazione di gara, che:
+- assicuri l’erogazione del servizio secondo i requisiti tecnici, infrastrutturali e di sicurezza di
+cui al par. 3.1, inclusi affidabilità, resilienza e continuità operativa;
+- metta a disposizione le funzionalità inerenti alle modalità di accesso alla Piattaforma, alla
+gestione delle procedure di gara, alle modalità di archiviazione documentale e integrazione
+con altri sistemi, al monitoraggio documentale e ad ulteriori personalizzazioni descritte ai par.5
+3.2, 3.3 e 3.4.
+B. il Servizio di phase in per la configurazione e l’avviamento della Piattaforma in SaaS descritto al
+par. 4;
+C. il Servizio di assistenza tecnica e manutenzione correttiva, adeguativa e preventiva assicurando il
+corretto e continuo funzionamento della Piattaforma descritto al par. 5;
+D. il Servizio di help desk realizzato tramite un Contact Center multicanale, sia per il personale
+Sogesid che per gli Operatori Economici descritto al par. 6;
+E. il Servizio di formazione del personale Sogesid e degli Enti Concedenti e/o delle strutture
+commissariali coinvolte sulle procedure e sulle modalità gestionali ed operative della Piattaforma
+e il Servizio di account management a supporto dei RUP di Sogesid e delle diverse Strutture
+Commissariali e/o Enti concedenti descritti al par. 7;
+F. il Servizio di phase out relativo alla fase di transizione in uscita descritto al par. 8.
+La soluzione SaaS non dovrà comportare alcun investimento in infrastrutture, hardware e licenze
+software, sia per Sogesid che per gli operatori economici coinvolti telematicamente nei processi
+negoziali e di qualificazione, in quanto la gestione dell’intera architettura tecnica ed applicativa sarà
+a carico dell’Impresa aggiudicataria.
+L’Impresa aggiudicataria assumerà il ruolo di “Gestore del Sistema Informatico” dovendosi occupare
+dell’erogazione di un sistema per acquisti basato su Piattaforma di e-procurement in modalità SaaS.
+All’Impresa aggiudicataria è affidata la responsabilità di assicurare, per tutta la durata del contratto,
+la sicurezza sia fisica che logica di tutte le informazioni del ciclo di vita digitale dei contratti pubblici,
+vigilandone l’effettiva attuazione ed efficacia nel rispetto dei requisiti di sicurezza espressi al par.
+3.1.
+2.2 Durata dell’Appalto
+L’Appalto ha una durata di 38 mesi dalla data di sottoscrizione del Verbale di avvio del servizio. Per
+l’intera durata contrattuale dovrà essere garantita la piena operatività delle soluzioni fornite.
+La durata dell’Appalto è articolata come segue:
+- Servizio di phase in: 60 giorni solari decorrenti dalla data di sottoscrizione del Verbale di avvio
+del servizio.
+- Servizio di assistenza tecnica e manutenzione: 36 mesi decorrenti dalla data di sottoscrizione del
+Verbale di conclusione del Servizio di phase in.
+- Servizio di help desk: 36 mesi decorrenti dalla data di sottoscrizione del Verbale di conclusione
+del Servizio di phase in.
+- Servizio di formazione e account management: 36 mesi decorrenti dalla data di sottoscrizione del
+Verbale di conclusione del Servizio di phase in.
+- Servizio di phase out: 30 giorni solari antecedenti al termine del contratto fino all’aggiudicazione
+di tutte le gare in corso al momento del primo scarico dei dati.
+3 Requisiti della Piattaforma di e-Procurement
+3.1 Requisiti tecnici e di sicurezza
+L’Impresa aggiudicataria, nel rispetto delle politiche di sicurezza di Sogesid, dovrà garantire la
+corretta funzionalità dell’applicativo, nonché la sicurezza, l’affidabilità, la resilienza e la continuità
+operativa dell’infrastruttura tecnologica posta a supporto dei servizi oggetto dell’appalto.
+La soluzione proposta dovrà basarsi su un’infrastruttura tecnologica consolidata e idonea che presenti6
+le seguenti caratteristiche:
+- Certificazione AgID ai sensi dell’art.26 co.3 del D.Lgs. n.36/2023. La Piattaforma di e-Procurement oggetto di gara, già in sede di presentazione dell’offerta, dovrà possedere la
+certificazione della Piattaforma di approvvigionamento digitale rilasciata da AgID su tutto il ciclo
+di vita dell’affidamento. La certificazione AgID dovrà esser mantenuta per tutta la durata
+contrattuale. Rimane a carico dell’Impresa aggiudicataria il mantenimento della certificazione e
+tutte le attività necessarie per il raggiungimento di tale scopo, senza alcun onere a carico di
+Sogesid, per tutta la durata dell’appalto. L’eventuale sospensione, revoca o perdita della
+certificazione costituisce grave inadempimento contrattuale.
+- Iscrizione nel Registro piattaforme certificate (RCP) gestito da ANAC per ogni fase del ciclo
+di vita dei contratti pubblici (pianificazione, progettazione, pubblicazione, affidamento ed
+esecuzione). L’iscrizione nel Registro delle Piattaforme Certificate (RPC) dovrà esser mantenuta
+per tutta la durata contrattuale.
+- Certificazione ai sensi del Regolamento Cloud per la PA - adottato da ACN con Decreto
+Direttoriale n.21007/24 del 27 giugno 2024 - con livello di qualificazione minimo pari a 1
+(QC1), con evidenza della relativa pubblicazione nel Catalogo dei servizi Cloud per la PA (Cloud
+Marketplace). In sede di presentazione dell’offerta, la Piattaforma di e-Procurement, oggetto di
+gara, dovrà già possedere tale certificazione. Il Concorrente dovrà indicare nell’ambito della
+Relazione Tecnica i Codici di Qualifica del Servizio Cloud, fornendo le informazioni di dettaglio
+riguardanti l’identificativo univoco di detto Servizio, reperibile all’interno del Catalogo
+dell’ACN. Qualora sia in corso il procedimento di rinnovo della validità di detta Qualifica, il
+Concorrente dovrà presentare copia dell’autorizzazione rilasciata da ACN ad operare in continuità
+fino alla conclusione del procedimento stesso. Al fine di assicurare la continuità della prestazione
+dedotta in contratto, l’Impresa aggiudicataria dovrà garantire, per l’intero periodo di vigenza
+contrattuale, lo stato di validità della qualifica del Servizio Cloud.
+L’infrastruttura dovrà garantire almeno:
+- la riduzione dei rischi connessi all’avviamento del servizio e all’entrata in esercizio della
+Piattaforma;
+- il corretto dimensionamento delle componenti hardware e software in relazione ai volumi di
+utilizzo previsti dalla Società;
+- adeguati livelli di sicurezza infrastrutturale e applicativa, in conformità alla normativa vigente in
+materia di sicurezza informatica, protezione dei dati personali e cybersicurezza;
+- la prevenzione, il monitoraggio e la gestione delle vulnerabilità e degli incidenti di sicurezza.
+La Piattaforma dovrà essere progettata ed erogata secondo i principi di “security by design” e
+“security by default” e dovrà garantire:
+- riservatezza, autenticità, integrità, disponibilità e tracciabilità dei dati e delle comunicazioni;
+- segregazione degli ambienti di produzione, preproduzione, test e disaster recovery;
+- adeguati livelli di ridondanza delle componenti infrastrutturali e applicative, eliminando singoli
+punti di guasto (single point of failure);
+- meccanismi di monitoraggio e registrazione degli eventi (log applicativi e di sistema), conservati
+nel rispetto della normativa vigente e idonei a supportare attività di audit e verifica;
+- sistemi avanzati di protezione perimetrale, rilevazione e prevenzione delle intrusioni e misure di
+sicurezza fisica dei data center;
+- meccanismi di cifratura dei dati in transito e, ove applicabile, dei dati conservati;7
+- connettività ridondata e adeguatamente dimensionata per garantire la continuità del servizio.
+3.1.1 Accesso e compatibilità
+L’accesso alla Piattaforma dovrà avvenire mediante interfaccia web fruibile tramite browser,
+mediante un’interfaccia full web, ovvero basata sull’utilizzo di HTML5, CSS e Javascript, senza
+necessità di installazione di componenti software proprietarie sulla postazione dell’utente, salvo
+quanto strettamente necessario per l’utilizzo di strumenti di firma elettronica o digitale.
+La Piattaforma dovrà garantire la compatibilità almeno con le versioni correnti dei seguenti browser:
+Chrome, Firefox, Safari, Edge/IE, VMware Web Browser. Inoltre, dovrà essere “Responsive” in modo
+da essere fruibile anche da dispositivi mobili (Android e iOS).
+L’accesso dovrà avvenire esclusivamente mediante protocollo HTTPS con utilizzo di certificati
+digitali validi e aggiornati e mediante l’adozione delle più idonee misure di sicurezza per la protezione
+delle comunicazioni.
+Il dominio di accesso alla Piattaforma sarà indicato dalla Società e non dovrà contenere riferimenti
+commerciali riconducibili al Fornitore.
+In particolare, dovranno essere rispettati i requisiti tecnici riportati all’interno delle linee guida di
+accessibilità di AgID. L’Impresa aggiudicataria dovrà fornire la documentazione che attesti il
+raggiungimento del livello di conformità richiesto, specificando gli strumenti e le modalità utilizzate
+per tale verifica e fornendo supporto per la predisposizione della dichiarazione di accessibilità da
+esibire sul servizio in questione. Tale documentazione costituisce condizione necessaria per ottenere
+il nulla osta al rilascio in esercizio della soluzione. I riferimenti utili relativamente ai requisiti di
+accessibilità sono disponibili al link https://docs.italia.it/italia/designers-italia/designlinee-guida-docs/it/stabile/doc/servicedesign/accessibilita.html.
+3.1.2 Autenticazione alla Piattaforma
+L’accesso alla Piattaforma dovrà essere consentito a tutti gli utenti tramite SPID o CIE, in conformità
+alle Linee guida AgID, oppure attraverso i seguenti meccanismi di autenticazione:
+- mezzi di identificazione elettronica che consentano il riconoscimento reciproco transfrontaliero
+ai sensi del Regolamento eIDAS;
+- credenziali locali della Piattaforma.
+3.1.3 Strumenti di verifica della firma digitale
+La Piattaforma dovrà consentire la verifica integrata dei documenti sottoscritti con firma digitale
+basata su un certificato valido, rilasciato da un certificatore iscritto nell’elenco pubblico di AgID, ai
+sensi dell’articolo 29, comma 1, del D.Lgs. 7 marzo 2005, n.82 e successive modificazioni e
+integrazioni (Codice dell’Amministrazione Digitale, CAD). La firma dovrà essere generata mediante
+un dispositivo conforme ai requisiti normativi applicabili, inclusi quelli di cui all’articolo 38, comma
+2, del d.P.R. 28 dicembre 2000, n.445 e all’articolo 65 del CAD.
+La Piattaforma dovrà rendere consultabili le informazioni relative alla firma digitale, consentendone
+la verifica senza ricorrere a software esterni e permettendo l’apertura del documento sottoscritto. Il
+sistema dovrà inoltre verificare l’eventuale presenza e validità della marcatura temporale.
+3.1.4 Tracciabilità e multilinguismo
+La Piattaforma dovrà garantire la completa tracciabilità delle operazioni eseguite dagli utenti interni
+ed esterni mediante appositi sistemi di logging e audit trail.
+Dovrà inoltre essere resa disponibile, almeno per le funzionalità rivolte agli operatori economici, la8
+visualizzazione dei contenuti e delle funzionalità in lingua italiana e inglese.
+3.1.5 Look & Feel
+L’Impresa aggiudicataria dovrà garantire piena aderenza del look&feel della Piattaforma di e-Procurement alla corporate identity di Sogesid in termini di colori, immagini, font utilizzati e logo.
+Nel rispetto dell’impostazione generale approvata al termine del phase in, l’Aggiudicatario
+implementerà tali adeguamenti senza oneri aggiuntivi.
+3.1.6 Ambiente di preproduzione
+L’Impresa aggiudicataria dovrà mettere a disposizione di Sogesid un ambiente di preproduzione per
+consentire l’esecuzione per tutta la durata del contratto di:
+- User Acceptance Test (UAT) o test funzionali finalizzati al rilascio in esercizio;
+- test di performance.
+L’ambiente di preproduzione rappresenterà la replica fedele dell’ambiente di produzione, al netto
+delle nuove funzionalità oggetto di test. In tale ambiente l’Impresa aggiudicataria dovrà garantire
+l’assenza di dati reali eseguendo procedure di anonimizzazione dei dati provenienti dall’ambiente di
+produzione.
+3.1.7 Disponibilità del servizio in SaaS
+La Piattaforma dovrà assicurare una disponibilità mensile pari ad almeno il 99,5%, escludendo i
+periodi di manutenzione programmata comunicati in anticipo. Il relativo dato di disponibilità dovrà
+essere consultabile in ogni momento dalla Stazione Appaltante tramite specifica reportistica
+accessibile via web.
+3.1.8 Affidabilità, dimensionamento e sicurezza dell’infrastruttura
+L’Impresa aggiudicataria, nel rispetto delle politiche di sicurezza di Sogesid, dovrà assicurare la
+corretta funzionalità dell’applicativo, la sicurezza e l’affidabilità della propria infrastruttura
+tecnologica.
+Le funzionalità tecnologiche della soluzione dovranno basarsi su un’infrastruttura collaudata, già
+attiva nell’erogazione di servizi per l’esecuzione di eventi negoziali telematici e degli adempimenti
+ANAC e di tutti gli altri moduli descritti nel presente Capitolato.
+Tali caratteristiche, in ogni caso, dovranno garantire:
+- l’azzeramento dei rischi di avviamento, con conseguenti ritardi o mancate partenze imputabili alla
+componente hardware;
+- il dimensionamento ottimale, bilanciato in base alle esigenze della Società, di tutti i sottosistemi
+che vanno a comporre l’architettura, in quanto tutte le parti costitutive risultano essere già testate
+per l’erogazione ottimale della specifica tipologia di servizi;
+- un livello di sicurezza infrastrutturale complessivo adeguato, a seguito dell’individuazione e
+risoluzione di potenziali elementi di debolezza costituenti la catena di sicurezza, ai sensi delle
+vigenti norme in materia di sicurezza dei siti Internet delle Amministrazioni Centrali e degli Enti
+Pubblici.
+3.1.9 Requisiti di sicurezza nell’erogazione degli strumenti di negoziazione e nella gestione dei
+fornitori
+La Piattaforma tecnologica, inoltre, dovrà rispondere efficacemente ai crescenti requisiti di sicurezza
+richiesti nell’erogazione di strumenti di negoziazione telematica e qualificazione/
+gestione/valutazione dei fornitori online, in termini di:9
+- riservatezza, autenticità, integrità e disponibilità dei collegamenti e/o dei dati;
+- meccanismi estesi di tracciamento delle attività utente, sia interne sia esterne, attraverso
+registrazioni di sistema (log applicativi);
+- sincronizzazione evoluta degli “orologi di sistema” (es., con protocolli in grado di allinearsi al
+“Central European Time” - CET, a sua volta in sincronismo con i diversi orologi ufficiali
+nazionali della maggior parte degli stati UE);
+- sistemi antintrusione evoluti e di presidio della sicurezza fisica dei centri di elaborazione dati;
+- l’appoggio su una rete di interconnessione a banda larga, completamente “magliata”, senza
+“single point of failure” ed in grado di garantire connettività a banda piena in qualsiasi paese;
+- configurazione di rete in grado di estendere il livello di ridondanza anche alla connessione
+internet, intesa come fornitura del servizio di accesso;
+- l’utilizzo di standard aperti (ad es. Linux, JSP, Javascript, J2EE, XML, XLS, ecc.);
+- il dominio di accesso sarà comunicato da Sogesid e non dovrà contenere alcun riferimento al
+gestore della Piattaforma.
+3.1.9.1 Backup e Data Retention
+Con riferimento alle misure di disaster recovery, l’Impresa aggiudicataria dovrà eseguire un backup
+giornaliero e ogni sei mesi un backup completo su supporto idoneo alla conservazione a lungo
+termine. Tali copie semestrali dovranno essere conservate per l’intera durata del contratto.
+In caso di attivazione di procedure di disaster recovery, l’Impresa aggiudicataria dovrà fornire un
+report dettagliato delle operazioni svolte.
+3.1.10 Integrazione con altri sistemi
+La Piattaforma deve consentire l’esportazione dei dati relativi a enti, procedure di gara e Operatori
+Economici verso sistemi esterni e l’importazione di dati da questi ultimi, al fine di garantire
+l’interoperabilità e il riversamento dei dati con le altre componenti dei sistemi informativi aziendali
+di Sogesid. Lo scambio dei dati deve poter avvenire mediante servizi web SOAP o REST e mediante
+esportazione o importazione di file in formato XML o JSON. Le suddette modalità di scambio
+devono, inoltre, consentire il riversamento nel Data Warehouse aziendale di Sogesid delle
+informazioni relative alle procedure di gara, mediante estrazioni mirate e personalizzate nei formati
+XLSX, CSV e XML.
+Il riversamento dei dati archiviati deve inoltre consentire di raggruppare i documenti, ad esempio, per
+gara o per singolo Operatore Economico.
+Le specifiche di dettaglio delle interfacce con gli altri sistemi informativi aziendali utilizzati da
+Sogesid saranno comunicate al Fornitore aggiudicatario, che dovrà realizzare i relativi
+interfacciamenti senza oneri aggiuntivi per Sogesid.
+3.2 Requisiti funzionali
+Ai sensi dell’art.25 del D.Lgs. n.36/2023, la Piattaforma dovrà essere costituita dall’insieme dei
+servizi e dei sistemi informatici, interconnessi e interoperanti, utilizzati nello svolgimento di una o
+più attività di cui all’articolo 21 co. 1 del D.Lgs. n.36/2023 (programmazione, progettazione,
+pubblicazione, affidamento ed esecuzione), al fine di assicurare la piena digitalizzazione dell’intero
+ciclo di vita degli affidamenti. A tal fine, la Piattaforma dovrà interagire con i servizi della Banca dati
+nazionale dei contratti pubblici di cui all’articolo 23 del D.Lgs. n.36/2023 nonché con i servizi della
+Piattaforma digitale nazionale dati di cui all’articolo 50-ter del codice dell’amministrazione digitale10
+(D.Lgs. 7 marzo 2005 n.82).
+La Piattaforma dovrà essere pienamente rispondente a quanto previsto dall’art.22 c.2 D.Lgs.
+n.36/2023.
+In particolare, la Piattaforma dovrà:
+- gestire l’intero ciclo di affidamento;
+- consentire la piena interoperabilità con gli strumenti che compongono l’Ecosistema Nazionale di
+e-Procurement.
+L’Impresa aggiudicataria dovrà rendere disponibile un portale caratterizzato dalle seguenti aree
+logiche, ognuna con una gestione separata degli accessi e con particolari caratteristiche funzionali:
+- Area Pubblica: accessibile da tutti gli utenti senza autenticazione, consente di consultare e
+scaricare informazioni e documenti pubblici, visionare le risposte ai quesiti di chiarimento e gli
+esiti delle procedure di affidamento, consultare le news e i regolamenti pubblicati dalla Stazione
+Appaltante. Inoltre, rende disponibili le informazioni per la registrazione alla Piattaforma e
+l’iscrizione all’Albo fornitori Sogesid, le notizie, i regolamenti, le condizioni generali, le
+Frequently Asked Questions (FAQ) e i contatti dell’Help Desk. L’Area deve prevedere una
+funzione di ricerca delle procedure per tipologia, descrizione, stato e categoria merceologica. La
+pagina principale di accesso deve essere realizzata dall’Impresa aggiudicataria in coordinamento
+con Sogesid, in coerenza con la sua immagine. Sarà facoltà di Sogesid richiedere all’Impresa
+aggiudicataria, durante l’esecuzione del contratto e senza alcun onere aggiuntivo, la modifica
+delle caratteristiche grafiche e funzionali della pagina principale di accesso;
+- Area Fornitori: accessibile dagli Operatori Economici registrati alla Piattaforma, consente di
+gestire e aggiornare l’iscrizione all’Albo fornitori, consultare le procedure pubblicate e quelle per
+le quali è stato ricevuto un invito, accedere alla documentazione di gara, scambiare comunicazioni
+con i soggetti competenti, presentare richieste di chiarimento e predisporre e trasmettere le offerte.
+La visibilità delle procedure e delle comunicazioni deve rispettare le abilitazioni e le regole
+previste per ciascuna procedura;
+- Area Utenti Interni: accessibile agli utenti Sogesid abilitati per le attività di gestione e
+configurazione della Piattaforma, dell’Albo fornitori, delle utenze e dei relativi profili, nonché
+per la supervisione delle procedure di propria competenza. Inoltre, per le procedure svolte per enti
+terzi, gli utenti Sogesid autorizzati devono poter censire l’ente terzo beneficiario e i relativi utenti,
+attribuendo profili e ambiti di accesso secondo quanto previsto dal paragrafo 3.2.1 Gestione multi-ente della Piattaforma;
+- Area Negoziale: accessibile ai soggetti abilitati in relazione a una specifica procedura, inclusi gli
+utenti Sogesid ed il personale esterno che opera per suo conto, gli Operatori Economici e, ove
+previsto, gli utenti degli enti terzi beneficiari. Tale area consente a ciascun soggetto di svolgere
+le attività di propria competenza, nei limiti delle autorizzazioni attribuite. Per le procedure svolte
+per enti terzi beneficiari, la Piattaforma deve inoltre consentire l’abilitazione del RUP di tale ente
+alle attività di competenza nella fase di esecuzione, secondo quanto previsto dal paragrafo 3.2.1
+Gestione multi-ente della Piattaforma. Inoltre, l’interfaccia utente deve essere user friendly,
+configurabile in funzione dei diversi profili e progettata per consentire una gestione agevole ed
+efficiente dei documenti e dei processi, nonché una rappresentazione chiara e completa dei dati
+pertinenti a ciascun utente
+3.2.1 Registrazione degli Operatori Economici e accesso alla Piattaforma
+La Piattaforma proposta deve consentire la registrazione degli Operatori Economici e la gestione e11
+aggiornamento delle relative informazioni, rendendo riutilizzabili i dati acquisiti nel corso dei
+differenti processi, quali:
+- Registrazione dell’Operatore Economico;
+- Partecipazione a gara telematica;
+- Iscrizione all’Albo fornitori Sogesid in una delle diverse categorie previste;
+La Piattaforma deve mettere a disposizione degli Operatori Economici un’unica interfaccia
+accessibile via internet attraverso la quale consultare e aggiornare il proprio profilo e visualizzare lo
+stato delle richieste di iscrizione all’Albo.
+La registrazione alla Piattaforma deve essere distinta dall’iscrizione all’Albo: l’Operatore Economico
+deve poter utilizzare la medesima registrazione per partecipare alle procedure di gara e presentare
+richieste di iscrizione all’Albo, senza registrarsi nuovamente per ciascuna attività.
+La Piattaforma, inoltre, dovrà prevedere almeno le seguenti funzionalità:
+- gestione e fruibilità delle informazioni anagrafiche dell’Operatore Economico e delle
+informazioni richieste per le sezioni e categorie dell’Albo, comprese, ove pertinenti, quelle
+tecniche, economico-finanziarie, organizzative e relative alla qualità, mediante un database unico;
+- utilizzo delle informazioni già presenti nel database della Piattaforma per la configurazione
+delle procedure di gare telematiche; le informazioni trasmesse dall’Operatore Economico
+nell’ambito di una procedura devono poter essere utilizzate per proporre l’aggiornamento dei dati
+della sua anagrafica, senza modificarli automaticamente;
+- gestione e monitoraggio dello stato di lavorazione e dell’esito di ciascuna richiesta di iscrizione
+all’Albo, con possibilità di inserire note e allegati, anche sottoscritti digitalmente a corredo di
+ciascun processo d’iscrizione;
+- la Piattaforma deve consentire la registrazione degli Operatori Economici senza prevedere un
+limite massimo al numero di operatori registrabili;
+- associazione di un codice identificativo univoco a ciascun utente registrato, che consenta di
+ricondurre all’utente tutte le operazioni da esso eseguite che verranno tracciate dalla Piattaforma.
+- controlli per individuare e prevenire la duplicazione delle anagrafiche degli Operatori
+Economici, italiani ed esteri.
+Per le modalità di accesso e autenticazione si applicano i requisiti previsti al 3.1 Autenticazione
+alla Piattaforma.
+3.2.2 Gestione multi-ente della Piattaforma
+La Piattaforma deve consentire a Sogesid di configurare, pubblicare e gestire procedure di
+affidamento svolte per conto di enti beneficiari terzi. Per ciascuna di tali procedure, Sogesid deve
+poter indicare l’ente beneficiario, senza che la sua associazione alla procedura determini
+automaticamente l’attribuzione di abilitazioni ai relativi utenti.
+Gli utenti Sogesid autorizzati devono poter censire e aggiornare i dati identificativi degli enti terzi e
+dei rispettivi utenti, associando ciascun utente all’ente di appartenenza. Le anagrafiche così create
+devono poter essere utilizzate per più procedure; l’accesso e le facoltà operative degli utenti devono
+invece essere attribuiti separatamente per ciascuna procedura.
+Per ciascun utente dell’ente terzo, Sogesid deve poter definire il ruolo, le procedure accessibili, le fasi
+di operatività e le facoltà attribuite, specificando quali informazioni e documenti l’utente può
+consultare e quali attività può svolgere sulla procedura. Le facoltà devono essere configurabili in
+relazione alle attività di competenza dell’utente; l’abilitazione a una procedura non deve consentire
+l’accesso ad altre procedure, anche se associate al medesimo ente.12
+Sogesid deve poter abilitare gli utenti dell’ente terzo a operare sulla procedura di riferimento nelle
+fasi e per le attività di rispettiva competenza, attribuendo a ciascuno specifiche facoltà di
+consultazione e gestione dei dati, dei documenti e delle attività pertinenti.
+Per ogni abilitazione, modifica o revoca relativa agli utenti dell’ente terzo, la Piattaforma deve
+registrare la procedura interessata, l’utente Sogesid che ha effettuato l’operazione, l’utente
+destinatario, la data e l’ora e le facoltà attribuite, modificate o revocate.
+L’abilitazione degli utenti dell’ente terzo nella fase di esecuzione non deve alterare gli atti, i
+documenti e le informazioni già acquisiti nella procedura né lo storico delle operazioni precedenti;
+tali contenuti devono restare accessibili agli utenti autorizzati, secondo le rispettive abilitazioni.
+Anche nella fase di esecuzione, la Piattaforma deve mantenere distinti gli ambiti di operatività di
+Sogesid e dell’ente terzo, consentendo a ciascun utente di accedere e operare esclusivamente nei limiti
+delle facoltà attribuitegli.
+3.2.3 Albo fornitori
+L’Albo fornitori di Sogesid è articolato nelle seguenti sezioni:
+- Servizi di Architettura e Ingegneria;
+- Lavori;
+- Servizi Legali;
+- Collegio Consultivo Tecnico;
+- Comunicazioni e Relazioni Istituzionali;
+- Altri Servizi e/o Forniture di beni.
+La Piattaforma deve consentire di aggiornare e integrare le sezioni dell’Albo e le relative categorie,
+nonché di gestire le candidature di iscrizione secondo le regole applicabili a ciascuna sezione. Deve
+inoltre consentire agli utenti Sogesid autorizzati di configurare gruppi di utenti incaricati della
+valutazione delle candidature, differenziabili in base alla sezione dell’Albo o alla categoria
+merceologica di riferimento, e di assegnare loro le candidature di competenza.
+La Piattaforma deve prevedere, per le richieste di qualificazione all’Albo fornitori, un iter approvativo
+articolato in una verifica preliminare e in una decisione finale.
+Le verifiche preliminari devono essere svolte da un utente Sogesid abilitato, individuato in base
+all’area di competenza. Al termine dell’istruttoria, l’utente deve registrare una proposta di esito,
+favorevole o sfavorevole, corredata dalle relative motivazioni e da eventuali note di dettaglio, e
+trasmettere la richiesta all’utente amministratore dell’area di riferimento, indipendentemente
+dall’esito proposto.
+L’utente amministratore deve poter esaminare la richiesta, le verifiche svolte e la proposta di esito e
+assumere la decisione finale di approvazione o rifiuto della richiesta di qualificazione. La Piattaforma
+deve registrare, per ciascuna richiesta, lo stato di lavorazione, gli utenti intervenuti, le operazioni
+effettuate, le motivazioni, le eventuali note e le date delle decisioni.
+Per ciascun operatore economico iscritto all’Albo, la Piattaforma deve consentire agli utenti Sogesid
+autorizzati di avere immediata evidenza delle numeriche relative allo storico degli inviti ricevuti e
+degli affidamenti aggiudicati, nonché di consultare, nella scheda dell’operatore, l’elenco delle
+procedure alle quali è stato invitato e di quelle che gli sono state aggiudicate.
+Inoltre, il modulo Albo fornitori deve disporre di un motore di ricerca che consenta agli utenti abilitati
+di interrogare i dati gestiti nel modulo mediante criteri combinabili. Deve essere possibile, tra l’altro,
+individuare gli operatori economici appartenenti a una o più categorie merceologiche e visualizzare i
+conteggi degli inviti e degli affidamenti aggiudicati nella vista dei risultati, senza aprire la scheda di13
+ciascun operatore, nel periodo di riferimento indicato.
+La selezione manuale degli operatori economici deve essere supportata da apposito pannello di ricerca
+che consenta di combinare criteri relativi sia alla registrazione dell’operatore, quali codice fiscale e/o
+partita IVA, sia all’iscrizione all’Albo, quali stato dell’iscrizione, sezione, categoria e classe di
+iscrizione, ove prevista dalla sezione o categoria di riferimento. La ricerca non deve imporre un limite
+fisso al numero dei criteri combinabili tra quelli disponibili.
+I risultati delle ricerche devono poter essere esportati nei formati Excel e/o PDF e contenere tutti i
+dati di contatto degli Operatori Economici selezionati, nel rispetto dei profili di accesso. La
+Piattaforma deve inoltre consentire agli utenti abilitati di generare report di sintesi e statistiche sui
+dati gestiti nel modulo Albo fornitori.
+3.2.4 Comunicazioni
+La Piattaforma deve consentire:
+- l’invio e la ricezione di comunicazioni tramite e-mail e PEC nonché la generazione automatica di
+comunicazioni al verificarsi degli eventi configurati da Sogesid per i diversi moduli e processi;
+- le modalità di utilizzo dei canali devono poter essere configurate, ove applicabile, come “solo
+invio”, “solo ricezione” oppure “invio e ricezione”;
+- ciascun utente deve poter disattivare la ricezione delle notifiche e-mail ordinarie destinate alla
+propria casella, integralmente o per specifici moduli o processi. Tale scelta non deve incidere sulla
+disponibilità delle comunicazioni nella Piattaforma;
+- le comunicazioni generate o ricevute dalla Piattaforma devono poter essere consultate dagli utenti
+autorizzati all’interno del sistema, con indicazione almeno della procedura o del processo cui si
+riferiscono, dei soggetti coinvolti, della data e dello stato di invio o ricezione.
+- le comunicazioni da trasmettere via PEC devono essere individuabili e gestite secondo le regole
+applicabili al relativo processo.
+3.2.5 Gestione delle procedure di gara
+La Piattaforma di e-Procurement deve consentire la configurazione e la gestione in modalità
+telematica delle procedure di affidamento previste dalla normativa applicabile, secondo le
+funzionalità descritte nel presente paragrafo. La configurazione deve tenere conto della tipologia di
+procedura e, ove applicabile, del criterio di aggiudicazione prescelto.
+Durante il processo di creazione di una gara, la Piattaforma deve consentire di salvare la
+configurazione in qualsiasi momento e riprenderla successivamente.
+In fase di configurazione devono essere disponibili almeno i dati, opzioni e controlli, secondo quanto
+applicabile alla specifica procedura, dettagliati di seguito.
+Elementi distintivi della procedura:
+- tipologia di procedura;
+- oggetto e descrizione della gara;
+- codice di riferimento interno;
+- ID univoco attribuito dal sistema;
+- Nominativo del RuP;
+- Codice di commessa;
+- Ente beneficiario;
+- Modalità e stato;14
+- collegamento ad altre procedure (eventuale);
+- collegamento ad iniziativa pianificata nel modulo “Programmazione” (eventuale);
+- classificazione del contratto per modalità di realizzazione, tipo e durata prevista (eventuale);
+- categoria merceologica della procedura.
+Suddivisione in lotti:
+- numero di lotti previsto;
+- categoria merceologica specifica per ciascun lotto;
+- CIG per ciascun lotto;
+- Cup (eventuale);
+Configurazione delle offerte:
+- criterio di aggiudicazione: minor prezzo oppure offerta economicamente più vantaggiosa;
+- formule per il calcolo del punteggio delle offerte economiche;
+- modalità di suddivisione delle offerte in “buste”, prevedendo almeno la busta amministrativa e
+quella economica e, ove richiesta, la busta tecnica;
+- in caso di suddivisione in lotti, possibilità di richiedere la presentazione di un’unica busta
+amministrativa;
+- possibilità di configurare l’inversione procedimentale, con valutazione della busta
+amministrativa come ultimo elemento del processo, ferma restando la possibilità di accedere a
+tale busta nella prima seduta per verificare esclusivamente i documenti specificamente indicati
+nel disciplinare di gara;
+- modalità di presentazione dell’offerta economica, prevedendo almeno il listino prezzi o un
+valore totale;
+- in caso di offerta espressa mediante un unico valore totale, relativa unità di misura, quale valuta,
+ribasso o rialzo percentuale oppure quantità;
+- possibilità di scelta del numero di cifre decimali consentite per la formulazione delle offerte,
+fino a tre;
+- controlli che impediscano l’inserimento di offerte non conformi alle configurazioni definite, ad
+esempio un valore superiore alla base d’asta in caso di ribasso;
+- ordinamento delle offerte economiche, al ribasso o al rialzo;
+- possibilità di definire il valore delle eventuali opzioni;
+- possibilità di indicare, per ciascun lotto, il valore degli oneri della sicurezza non ribassabili e
+del costo della manodopera;
+- in caso di offerta economicamente più vantaggiosa, punteggi massimi previsti per la
+componente tecnica e per quella economica, con ripartizione del punteggio tecnico tra i criteri
+di valutazione configurati;
+- in caso di offerta economicamente più vantaggiosa, inserimento di più parametri tecnici da far
+quotare all’operatore economico, specificando per ciascuno di essi almeno il punteggio
+massimo corrispondente e la tipologia di risposta (es. lista di valori, valore numerico con
+corrispondente formula di calcolo del punteggio, assegnazione discrezionale da parte della
+commissione);
+- configurazione del metodo di calcolo della soglia di anomalia, nei casi applicabili ai sensi
+dell’art.54 e dell’Allegato II.2 del D.Lgs. n.36/2023;
+Dati temporali:
+- termine, con indicazione della data e dell’ora, per l’invio dei chiarimenti di gara da parte degli15
+operatori economici;
+- termine, con indicazione della data e dell’ora, per la ricezione delle offerte.
+La Piattaforma deve disporre di appropriate funzionalità per gestire in modo strutturato gli eventi pre-negoziali quali le richieste di informazioni, le indagini di mercato e le consultazioni di mercato.
+Tali eventi devono poter essere collegati alle eventuali procedure di gara telematiche indette
+successivamente.
+Nel caso delle indagini di mercato, deve essere possibile invitare direttamente alla procedura di gara
+conseguente tutti gli Operatori Economici che hanno manifestato interesse oppure un determinato
+numero di essi, definito da Sogesid.
+La Piattaforma deve consentire la configurazione di procedure semplificate da espletare attraverso
+affidamenti diretti, sia nel caso in cui Sogesid interpelli un solo Operatore Economico sia quando
+vengono richiesti preventivi a più Operatori Economici individuati.
+Per le procedure ad inviti semplificate devono poter essere configurate sia attraverso il criterio del
+minor prezzo sia attraverso quello dell’offerta economicamente più vantaggiosa.
+La Piattaforma deve inoltre prevedere le seguenti funzionalità:
+- Dati integrativi: possibilità di configurare informazioni aggiuntive destinate agli Operatori
+Economici, distinguendo tra contenuti di sola visualizzazione e richieste di risposta. Per queste
+ultime devono essere disponibili campi di tipo sì/no, elenco di valori, valore numerico, testo libero
+o area di testo, configurabili come obbligatori o facoltativi.
+- Multi-aggiudicazione: possibilità di valutare e aggiudicare ogni singolo lotto separatamente,
+consentendo a Sogesid di esaminare le offerte e decidere quali aggiudicare o quali non
+aggiudicare.
+- Rilancio reiterato: possibilità per Sogesid di richiedere più volte agli operatori economici un
+rilancio della propria offerta, anche invitando a un successivo rilancio operatori che non hanno
+presentato un’offerta nel rilancio precedente.
+3.2.5.1 Adempimenti ANAC
+La Piattaforma deve essere conforme al modello dati e alle specifiche tecniche applicabili definite da
+ANAC per la digitalizzazione del ciclo di vita dei contratti pubblici. Deve garantire l’integrazione
+con la Piattaforma Contratti Pubblici (PCP) di ANAC e l’adeguamento tempestivo delle relative
+funzionalità a eventuali modifiche delle specifiche e dei servizi messi a disposizione da ANAC stessa.
+Si richiede che l’integrazione con i sistemi ANAC sia in grado di gestire sia l’intero ciclo di vita dei
+contratti pubblici, dalla richiesta del CIG alla fase di esecuzione contrattuale, ivi incluse la
+pubblicazione di Gare e negoziazioni sulla Piattaforma per la pubblicità legale e sulla Gazzetta
+Ufficiale dell’Unione Europea, sia la produzione di tutte le schede da inviare ad ANAC sulla base
+della tipologia di gara/appalto gestito e delle diverse fasi e adempimenti.
+La Piattaforma deve consentire la trasmissione automatizzata di tutte le informazioni richieste dalla
+Banca dati nazionale dei contratti pubblici così come previsto all’art.23 del D.Lgs. n.36/2023.
+3.2.5.2 Gestione documentale
+Deve essere consentito agli utenti interni di allegare i documenti di gara in formato elettronico con e
+senza firma digitale, con la possibilità di specificare per ciascuno la tipologia e il relativo ambito di
+visibilità: Area Pubblica (es. procedura aperta e prima fase della procedura ristretta) oppure soli
+operatori economici invitati (es. procedura negoziata e seconda fase della procedura ristretta).
+Nelle schermate utili al caricamento di documenti, sia lato utente interno sia lato utente esterno, la16
+Piattaforma deve consentire il caricamento contemporaneo di più file.
+Per le richieste di documenti rivolte agli Operatori Economici e per i documenti di gara caricati dalla
+stazione appaltante, la Piattaforma deve consentire di definire e modificare l’ordine di visualizzazione
+di ciascuna richiesta e di ciascun allegato.
+Al momento della definizione del contenuto richiesto per le “buste digitali” amministrativa, tecnica
+ed economica, deve essere possibile specificare, per ciascun documento richiesto agli operatori
+economici, almeno:
+In fase di configurazione dei documenti richiesti nelle buste (amministrativa, tecnica ed economica)
+deve essere possibile specificare almeno:
+- se il documento è obbligatorio o facoltativo; nel primo caso, il sistema non deve consentire l’invio
+dell’offerta se il documento richiesto non è stato caricato;
+- se il documento deve essere firmato digitalmente oppure no: nel primo caso il sistema dovrà
+verificare la corretta apposizione della firma digitale, segnalando all’operatore economico
+eventuali anomalie, comunque senza impedirgli il caricamento del documento nella busta;
+- se deve essere consentito l’upload di un solo file oppure di file multipli per ciascun Operatore
+Economico partecipante. In caso di partecipazione in forma associata (RTI), la stazione appaltante
+deve poter specificare quali documenti sono richiesti a ciascuna delle imprese componenti il RTI
+e quali possono essere presentati una volta sola per l’intero RTI (ad es. atto di costituzione, offerta
+tecnica, offerta economica). Per i documenti richiesti alle singole imprese, la Piattaforma deve
+indicare chiaramente a quale impresa si riferisce ciascun documento.
+3.2.5.3 Pubblicazioni nei termini di legge
+La Piattaforma deve consentire la predisposizione e la trasmissione dei dati e degli avvisi necessari
+alla pubblicazione dei bandi sulla GUUE, laddove prevista, secondo il flusso previsto dai sistemi
+interessati. A seguito della pubblicazione, la Piattaforma deve poter acquisire e visualizzare la data
+effettiva di pubblicazione e il relativo collegamento web.
+La Piattaforma deve consentire la gestione dei formulari europei previsti per la comunicazione degli
+eventi rilevanti della procedura. I formulari devono poter essere compilati nella Piattaforma e
+trasmessi tramite i sistemi previsti, senza richiedere all’utente di accedere a sistemi esterni.
+La Piattaforma deve trasmettere i dati alla Banca dati nazionale dei contratti pubblici secondo le
+prescrizioni di cui all’art.28 del D.Lgs. n.36/2023.
+3.2.5.4 Monitoraggio delle attività e tracciabilità degli operatori economici
+Sogesid deve poter verificare in qualsiasi momento quali Operatori Economici hanno già visualizzato
+la documentazione di gara pubblicata in area riservata.
+Inoltre, durante la presentazione delle offerte, la Piattaforma deve presentare funzionalità che
+consentano di verificare le attività svolte dagli Operatori Economici nell’ambito della procedura, ad
+esempio il download della documentazione di gara e la consultazione dei messaggi trasmessi tramite
+la messaggistica della procedura.
+3.2.5.5 Partecipazione ad una procedura di gara
+Gli Operatori Economici devono poter presentare offerta attraverso un processo guidato che consenta
+di inserire tutte le informazioni richieste dalla Stazione Appaltante e caricare la documentazione
+necessaria. In tutti i passaggi, la Piattaforma deve mostrare chiaramente il tempo rimanente alla
+scadenza del termine della fase di presentazione delle offerte.
+Inoltre, la Piattaforma deve consentire la gestione delle richieste di rettifica di errori materiali17
+contenuti nell’offerta tecnica o economica presentate dal concorrente dopo la scadenza del termine di
+presentazione e prima dell’apertura delle offerte.
+La valutazione della richiesta e dell’eventuale inammissibilità dell’offerta resta di competenza della
+stazione appaltante.
+Gli Operatori Economici devono poter indicare la modalità di partecipazione singola o associata,
+secondo la normativa applicabile, nonché l’eventuale ricorso all’avvalimento.
+In caso di partecipazione in forma associata, gli Operatori Economici devono poter definire modalità
+di partecipazione per ciascuno dei lotti di cui si compone la procedura.
+Per le partecipazioni associate, la Piattaforma deve consentire di associare chiaramente ciascun
+documento e ciascun dato inserito nelle maschere di partecipazione alla specifica impresa del
+raggruppamento, ad esempio, prevedendo la generazione dinamica di tanti campi per l’inserimento
+di dati o allegati quante sono le imprese componenti il raggruppamento.
+La Piattaforma deve generare in modo automatico documenti non modificabili contenenti i dati
+inseriti dai concorrenti nelle buste e richiederne la sottoscrizione con firma digitale per finalizzare la
+presentazione dell’offerta.
+Per gli allegati per i quali Sogesid richiede la firma digitale, la Piattaforma deve verificarne la
+presenza e segnalare l’esito dei controlli tecnici sulla firma, inclusi, ove disponibili, la validità del
+certificato e l’eventuale revoca. Per i documenti generati dalla Piattaforma e successivamente
+sottoscritti, deve inoltre consentire la verifica della corrispondenza tra il documento generato e quello
+caricato dopo la firma.
+La Piattaforma deve inoltre mostrare i nominativi dei firmatari di ciascun documento, anche in caso
+di firma multipla.
+La Piattaforma deve consentire all’operatore economico di ritirare l’offerta e, se necessario,
+presentarne una nuova entro la scadenza del termine per la presentazione delle offerte.
+La Piattaforma deve disporre di appropriati meccanismi di alerting che potranno essere ulteriormente
+definiti durante l’esecuzione del contratto, configurabili per gli eventi rilevanti della procedura, quali
+l’invito, l’approssimarsi della scadenza, la presentazione di un’offerta o la ricezione di un messaggio
+da parte di Sogesid.
+La Piattaforma deve consentire la produzione e presentazione del DGUE in formato elettronico anche
+in fase di presentazione delle offerte.
+Per agevolare la partecipazione alle procedure più complesse, quali ad esempio quelle con un numero
+elevato di lotti, la Piattaforma deve consentire modalità semplificate di presentazione delle offerte.
+Ad esempio, deve essere consentito agli operatori economici di presentare le offerte attraverso il
+caricamento di un tracciato dati (excel o simili) opportunamente configurato che consenta
+all’operatore di inserire tutti i dettagli della propria offerta nei vari lotti.
+3.2.5.6 Area comunicazione della procedura
+Per ciascuna procedura di gara, la Piattaforma deve mettere a disposizione funzionalità di
+messaggistica tra utenti interni abilitati (stazione appaltante) ed esterni (operatori economici
+partecipanti). Fermi restando i requisiti generali sulle comunicazioni di cui al 3.2.3 del presente
+Capitolato Speciale, l’area comunicazione della procedura deve prevedere almeno le seguenti
+caratteristiche:
+- possibilità per la Stazione Appaltante di selezionare i destinatari manualmente oppure in base a
+criteri specifici (ad es. Operatori Economici invitati, Operatori Economici che hanno presentato
+offerta o solo mittente); in caso di invio a più destinatari, gli indirizzi e l’identità degli stessi non18
+dovranno essere visibili a ciascun ricevente;
+- per ogni messaggio, evidenza di mittente e destinatari, oggetto, testo del messaggio, configurabile
+da parte della Stazione Appaltante in caso di comunicazioni automatiche;
+- possibilità di allegare documenti;
+- indicazione di data e ora d’invio;
+- indicazione di data e ora di lettura del messaggio nella Piattaforma e del destinatario che lo ha
+letto;
+- per i messaggi di gara, invio agli utenti esterni destinatari di notifiche via e-mail o PEC secondo
+le regole configurate per la procedura e in coerenza con i requisiti generali sulle comunicazioni
+della Piattaforma;
+- registrazione di ogni messaggio scambiato tra Sogesid e le imprese partecipanti nell’area Messaggi
+della gara, come messaggio inviato per l’utente mittente e ricevuto per ciascun destinatario. La
+Piattaforma deve consentire di tracciare, per ogni destinatario, la ricezione del messaggio e, ove
+disponibile, la sua lettura nell’area Messaggi, indipendentemente dal funzionamento della casella
+e-mail o PEC indicata in fase di registrazione. A tal fine verrà richiesto agli Operatori Economici
+partecipanti alle gare di accettare che l’area Messaggi del Portale venga considerata domicilio
+eletto per le comunicazioni relative alla gara;
+- Sogesid deve avere la facoltà di selezionare in fase di setup quali comunicazioni trasmettere via
+PEC e quali tramite mail ordinaria;
+- le comunicazioni da trasmettere mediante PEC devono essere individuabili e gestibili secondo le
+regole applicabili alla procedura, in coerenza con i requisiti generali sulle comunicazioni della
+Piattaforma.
+3.2.5.7 Valutazione delle offerte
+La Piattaforma deve consentire la gestione del processo di valutazione delle offerte, comprendendo
+almeno le seguenti attività:
+- definizione della commissione di gara e attribuzione dei ruoli di presidente, segretario, membro o
+membro tecnico ad utenti del sistema o registrando nuove utenze specifiche;
+- possibilità di prevedere commissioni diverse per ciascun lotto;
+- possibilità di inserimento in Piattaforma di commenti da parte commissione, nonché di
+documentazione a supporto della valutazione;
+- possibilità di richiedere chiarimenti/integrazioni agli Operatori Economici durante la valutazione;
+- in caso di integrazioni documentali, i nuovi documenti ricevuti devono essere associati all’offerta
+dell’Operatore Economico, mantenendo distinti e immodificati i documenti originariamente
+presentati;
+- valutazione delle offerte economiche e, nei casi applicabili, calcolo della soglia di anomalia
+secondo il metodo previsto per la procedura, con evidenza dei calcoli effettuati; ove ricorrano i
+presupposti previsti dalla normativa e dagli atti di gara, gestione dell’esclusione automatica delle
+offerte anomale e formazione della graduatoria provvisoria;
+- possibilità di gestire il processo di verifica delle offerte anormalmente basse attraverso la creazione
+di apposita commissione di valutazione e richiesta ai Fornitori di informazioni e documentazione
+a supporto;
+- possibilità, per gli utenti abilitati a operare nella commissione, interni o esterni a Sogesid, di
+accedere alle buste degli Operatori Economici secondo le facoltà di visibilità e operatività
+attribuite in base al ruolo; deve inoltre essere possibile aggiungere o sostituire componenti della19
+commissione anche durante il processo di valutazione e tracciare tali operazioni;
+- immediatamente dopo la scadenza del termine per la presentazione delle offerte, la Piattaforma
+deve consentire agli utenti interni autorizzati, per la procedura interessata, la possibilità di
+visualizzazione nell’area riservata di:
+- soggetti che hanno presentato offerta, con evidenza della data ed ora di presentazione
+dell’offerta e della forma di partecipazione nonché dell’eventuale elenco delle imprese facenti
+parte di un operatore economico plurisoggettivo;
+- visualizzazione della documentazione di gara, nell’ordine definito in fase di configurazione.
+I commissari devono poter visualizzare analizzare i documenti presentati dagli operatori economici
+nelle diverse buste, in funzione dei propri diritti di visibilità ed operatività, ed esprimere un giudizio
+di conformità o non conformità per ciascun documento. Sulla base di tale valutazione della risposta
+del Fornitore, la Piattaforma dovrà produrre specifici verbali.
+Durante la valutazione della busta amministrativa, la Piattaforma deve consentire l’esclusione
+parziale degli operatori economici; ad esempio, deve consentire di escludere un Operatore Economico
+da uno o più lotti senza estendere automaticamente l’esclusione agli altri lotti ai quali partecipa.
+Le risultanze del processo di valutazione dovranno essere recepite per ciascun lotto: per il lotto dal
+quale l’Operatore Economico è stato escluso, il sistema non deve consentire l’apertura delle relative
+offerte tecniche o economiche. Analogamente, l’esclusione disposta durante l’esame della
+documentazione tecnica o economica deve riguardare soltanto il lotto in esame, senza interferire con
+la valutazione degli altri lotti.
+In caso di aggiudicazione secondo il criterio dell’offerta economicamente più vantaggiosa, qualora
+alcuni parametri tecnici siano valutati automaticamente, la Piattaforma deve mostrare i punteggi
+assegnati a seguito dell’offerta espressa dall’ Operatore Economico. La commissione deve poter
+modificare tali punteggi, ove necessario, inserendo eventuali commenti sulle motivazioni della
+modifica. La Piattaforma deve tenere traccia sia dei punteggi calcolati automaticamente sia di quelli
+attribuiti dalla commissione, nonché dei relativi commenti.
+3.2.5.8 Verifiche tramite il Fascicolo virtuale ANAC (FVOE)
+La Piattaforma deve supportare gli utenti Sogesid autorizzati nelle verifiche delle cause di esclusione
+di cui agli artt.94 e 95 e dei requisiti di partecipazione di cui agli artt.100 e 103 del D.Lgs. n.36/2023,
+secondo le modalità previste all’art.99 del medesimo decreto, anche mediante la consultazione del
+fascicolo virtuale dell’operatore economico (FVOE) di cui all’art.24, nei limiti delle funzionalità e
+delle modalità di interoperabilità disponibili. La Piattaforma deve consentire di registrare l’esito delle
+verifiche svolte dagli utenti competenti e di associare alla procedura la documentazione pertinente,
+oltre a consultare i documenti allegati dagli Operatori Economici.
+3.2.5.9 Aggiudicazione della procedura
+Dopo che la commissione o il Seggio avranno esaminato i documenti contenuti nelle buste, sarà
+possibile visualizzare la graduatoria in ordine decrescente rispetto all’offerta migliore, con evidenza
+di tutti i dettagli tecnici economici.
+In fase di aggiudicazione deve essere possibile eseguire l’aggiudicazione “parziale” di una procedura
+suddivisa in più lotti, in modo da aggiudicare uno o più lotti ad un Operatore Economico. In tal caso,
+deve essere possibile aggiudicare i restanti lotti agli Operatori Economici, secondo le valutazioni di
+Sogesid.
+3.2.5.10 Accesso agli atti20
+La Piattaforma deve consentire l’accesso agli atti in modalità elettronica ai sensi dell’art.35 del D.Lgs.
+n.36/2023. A tal fine, nella sezione dedicata all’accesso agli atti, deve essere possibile:
+- configurare e visualizzare i partecipanti alla procedura di gara in ordine di graduatoria,
+mantenendo fisse le intestazioni durante lo scorrimento;
+- gestire i documenti, comprese le richieste di integrazione, con le stesse modalità previste per i
+documenti di gara e renderli disponibili direttamente nella sezione;
+- identificare lo stato dei documenti mediante etichette chiare ed intuitive, quali. “Visibile”,
+“Gestito”, “Non Visibile” e “Non gestito”, prevedendo la transizione automatica dello stato quando
+viene gestito un oscuramento;
+- segnalare mediante un avviso la presenza di oscuramenti richiesti;
+- consentire, tramite un pulsante dedicato, la verifica della copia destinata alla pubblicazione.
+3.2.6 Funzionalità trasversali della Piattaforma
+3.2.6.1 Requisiti funzionali, di sicurezza, tracciabilità e conservazione della Piattaforma
+La Piattaforma tecnologica dovrà garantire almeno le seguenti funzionalità e caratteristiche:
+- multiutenza, con differenziazione dei livelli di accesso, dei profili operativi, dei diritti e delle
+visibilità attribuite ai singoli utenti. La Piattaforma deve consentire di attribuire ruoli differenti
+agli utenti Sogesid appartenenti alla medesima area o ufficio, senza che l’appartenenza
+organizzativa determini automaticamente il ruolo operativo nella Piattaforma. A uno stesso utente
+devono poter essere attribuiti più ruoli, anche in relazione a specifiche attività o procedure di gara,
+secondo le abilitazioni configurate;
+- gestione dei verbali, mediante la possibilità di generare automaticamente bozze di verbale,
+personalizzabili dagli utenti autorizzati, per le diverse fasi della procedura – ad esempio
+prequalifica, verifica della documentazione amministrativa, valutazione tecnica, valutazione
+economica e aggiudicazione – e di esportarle nei formati elettronici previsti, tra cui RTF, XLSX,
+PDF e HTML;
+- apertura delle offerte riservata esclusivamente agli utenti Sogesid preventivamente autorizzati,
+con registrazione della data e dell’ora di apertura delle buste presentate dagli Operatori Economici
+e dell’identità dell’utente che ha effettuato l’operazione;
+- monitoraggio dei download, consentendo di verificare quali documenti siano stati scaricati dagli
+Operatori Economici nell’area riservata della procedura, con indicazione della relativa data e ora;
+- storico delle modifiche, apportate da Sogesid alla procedura dopo la sua pubblicazione, con
+possibilità di visualizzare distintamente ciascuna variazione e la relativa data e ora;
+- sistema antivirus, con possibilità di attivare almeno le seguenti funzionalità:
+- blocco del caricamento e della trasmissione di file infetti;
+- avvisi automatici all’utente qualora venga rilevato un virus o una potenziale minaccia nei file
+in trasferimento, consentendo all’utente stesso di interrompere l’operazione;
+- segretezza, integrità e inaccessibilità delle offerte e della documentazione presentata fino alla
+scadenza dei termini previsti dalla documentazione di gara;
+- immodificabilità degli atti e segnalazione degli accessi non autorizzati: impossibilità di
+modificare offerte, documenti, registrazioni di sistema, operazioni di gara e qualsiasi
+rappresentazione informatica o telematica degli atti compiuti nell’ambito della procedura, nonché
+segnalazione automatica di eventuali accessi non autorizzati o tentativi di alterazione dei dati;
+- funzionalità di ricerca, consultazione ed esportazione delle informazioni visualizzate dagli
+utenti;21
+- configurazione e gestione delle autorizzazioni degli utenti, compresi i componenti delle
+commissioni e i soggetti autorizzati all’apertura e alla valutazione delle offerte;
+- interfaccia utente personalizzata e user friendly per consentire un’utile ed efficiente gestione dei
+documenti e dei processi ed una rappresentazione chiara e completa dei dati.
+La Piattaforma deve garantire l’archiviazione, la conservazione e la tracciabilità dei documenti, degli
+atti, dei dati, dei fatti e delle manifestazioni di volontà generati dall’interazione degli utenti con il
+sistema, nel rispetto della normativa vigente.
+A tal fine, il Fornitore deve predisporre e mantenere un sistema di conservazione documentale idoneo
+ad assicurare la disponibilità, l’integrità, l’immodificabilità e la reperibilità delle informazioni per
+tutta la durata del contratto.
+Il Fornitore deve custodire i dati archiviati per tutta la durata del contratto e renderli disponibili a
+Sogesid anche dopo la sua scadenza, prevedendo:
+- l’inibizione dell’accesso alla Piattaforma dalla rete internet, mantenendo l’accesso tramite rete
+aziendale ai soli utenti individuati da Sogesid;
+- la disabilitazione delle utenze degli Operatori Economici, senza alterare i dati conservati e
+impedendo loro qualsiasi ulteriore accesso;
+- la modifica dei profili autorizzativi degli utenti Sogesid affinché possano consultare i contenuti
+esclusivamente in modalità “sola lettura” per il periodo necessario alla conclusione della fase di
+phase out, come disciplinato al capitolo 8 del presente Capitolato Speciale.
+Alla cessazione del rapporto contrattuale, il Fornitore deve consegnare a Sogesid i dati, i documenti
+e le informazioni presenti nella Piattaforma secondo le modalità e nei formati previsti ai paragrafi 8
+Servizio di phase out e 8.1 Formato di estrazione dei dati.
+3.2.6.2 Funzionalità di reportistica e monitoraggio
+La Piattaforma deve consentire agli utenti autorizzati, secondo i rispettivi profili di accesso, di
+effettuare ricerche, in base ad uno o più filtri e di generare report di sintesi e statistiche sulle attività
+svolte.
+Devono essere previste almeno le seguenti funzionalità:
+- Ricerca dei dati: utilizzo combinato di uno o più parametri di ricerca, tra cui categoria
+merceologica, sottocategoria, classe di importo, tipologia di contratto - lavori, servizi o forniture -
+e soglia, comunitaria o non comunitaria, affinché la Piattaforma generi report e statistiche sulla
+base dei dati selezionati;
+- Viste e contenuti dei report: possibilità di produrre report e viste di sintesi per singola procedura
+di affidamento, per singolo Operatore Economico e in forma aggregata, anche con riferimento
+all’elenco dei fornitori e alle procedure di affidamento gestite nella Piattaforma. Per ciascuna
+procedura inclusa nei report, devono poter essere riportati, ove pertinenti e disponibili, dettagli
+riguardo il buyer della procedura, il numero di gara, il numero di pubblicazione, la tipologia di
+affidamento, l’importo di aggiudicazione, la data di pubblicazione del bando, la data di
+sottoscrizione del contratto e altre informazioni disponibili;
+- Estrazioni personalizzate: possibilità di predisporre, su richiesta di Sogesid, estrazioni mirate e
+personalizzate dei dati per la produzione di report e statistiche, riferite a singoli affidamenti o
+Operatori Economici oppure a insiemi aggregati;
+- Esportazione: possibilità per gli utenti Sogesid autorizzati, di esportare report ed estrazioni in
+formato Excel, CSV, PDF, XML nonché in eventuali ulteriori formati aperti previsti dalla
+Piattaforma.22
+- Report consultabili via web: possibilità per gli utenti Sogesid abilitati di creare report all’interno
+di una pagina web utilizzando i dati presenti nella Piattaforma e di scegliere quali rendere
+disponibili nell’area pubblica, affinché possano essere richiamati o integrati in altre pagine web
+tramite frame
+- Monitoraggio dell’utilizzo della Piattaforma: su richiesta di Sogesid, il Fornitore deve
+predisporre report, statistiche e informazioni sull’utilizzo del sistema, comprendenti, a titolo
+esemplificativo, log di accesso, errori di connessione, tentativi di accesso non riusciti, tempi e
+durata delle sessioni.
+In fase di setup, Sogesid concorderà con il Fornitore aggiudicatario l’elenco dei report generabili, le
+informazioni di dettaglio esportabili, le viste e i formati, ferme restando le funzionalità minime sopra
+indicate.
+3.2.6.3 Modalità di archiviazione e di consultazione dei dati, dei documenti e delle
+informazioni
+Il Fornitore deve predisporre e mantenere in uso un adeguato sistema di archiviazione e di
+consultazione elettronica di tutti i documenti, degli atti, dei fatti e delle manifestazioni di volontà
+registrati nella Piattaforma, prodotti o generati dall’interazione degli utenti interni ed esterni con il
+sistema, nel rispetto delle disposizioni normative e regolamentari applicabili.
+Tutti i dati archiviati devono essere custoditi dal gestore per tutta la durata del contratto e resi
+disponibili a Sogesid anche dopo la scadenza dello stesso, per il periodo necessario alla conclusione
+della fase di phase out, come disciplinato al capitolo 8 del presente Capitolato Speciale. Dovrà essere
+assicurato, inoltre, un adeguato livello di back up del software e dei dati.
+Sogesid si riserva la possibilità di richiedere, in qualsiasi momento, il riversamento su richiesta dei
+contenuti archiviati, massivo o selettivo con chiavi di lettura di documenti, dati e atti prodotti o
+generati dall’interazione degli utenti interni ed esterni, individuabili mediante criteri di selezione
+riferiti, ad esempio, a specifiche gare o determinati periodi.
+Il Fornitore deve effettuare il riversamento entro 4 ore dalla richiesta, qualora questa sia subordinata
+ad una esigenza proveniente da un’autorità giudiziaria, ed entro 3 gg lavorativi dalla richiesta in tutti
+gli altri casi.
+3.3 Ulteriori moduli software da garantire nell’utilizzo della PAD
+3.3.1 Modulo dashboard ANAC
+La Piattaforma deve comprendere un modulo che consenta di monitorare tutte le comunicazioni verso
+ANAC relative alle procedure gestite.
+Il modulo deve mostrare agli utenti abilitati, in un’unica schermata e per ciascuna procedura, l’elenco
+delle schede pertinenti, permettendo inoltre di verificarne lo stato, identificando ad esempio, quelle
+pronte per l’invio, quelle confermate ad ANAC e quelle in corso di pubblicazione sulla BDNCP.
+3.3.2 Modulo Programmazione
+La Piattaforma deve comprendere un modulo dedicato alla gestione delle attività relative alla
+programmazione triennale degli acquisti. Il modulo deve consentire agli utenti abilitati di inserire,
+consultare e aggiornare le informazioni sulle iniziative programmate e, ove pertinente, di collegare
+una procedura di affidamento all’iniziativa pianificata cui si riferisce.
+Deve inoltre consentire il collegamento con il sistema di programmazione del Ministero delle
+Infrastrutture e dei Trasporti (MIT), per la trasmissione delle informazioni relative alla
+programmazione triennale secondo le modalità tecniche previste dal sistema ministeriale.23
+3.3.3 Modulo importazione NPA
+La Piattaforma deve comprendere un modulo che consenta di importare i CIG relativi a procedure
+avviate su altre PAD. Il modulo deve permettere di individuare nella Piattaforma la procedura cui il
+CIG si riferisce e di gestire le comunicazioni verso ANAC previste nelle successive fasi del ciclo di
+vita digitale del contratto. L’importazione riguarda procedure già avviate su altre piattaforme e non
+comporta una nuova richiesta del CIG.
+3.3.4 Modulo gestione documentale per la fase di esecuzione
+La Piattaforma deve comprendere un Modulo per la gestione delle richieste documentali nella fase di
+esecuzione dei contratti e per il monitoraggio delle scadenze e della validità dei documenti acquisiti.
+Il Modulo deve poter essere utilizzato sia per i contratti relativi ai fabbisogni di Sogesid sia per quelli
+derivanti da procedure svolte per conto di Strutture Commissariali, Enti concedenti e altri soggetti.
+Il Modulo deve consentire agli utenti abilitati di:
+• creare singole richieste documentali o pacchetti di richieste anche delimitato a uno specifico
+rapporto contrattuale, in funzione delle esigenze documentali della relativa fase di esecuzione;
+• indicare, per ciascuna richiesta, i documenti da acquisire, i soggetti tenuti alla trasmissione e le
+eventuali scadenze;
+• associare richieste e documenti al contratto e al soggetto cui si riferiscono, rendendoli consultabili
+nell’ambito del relativo contratto;
+• ricercare le richieste per titolo, identificativo o denominazione e filtrarle per classe documentale,
+stato della richiesta o stato della verifica.
+Il Modulo deve consentire di configurare la generazione e l’invio automatico di richieste o pacchetti
+documentali, ad esempio Protocolli di legalità, al verificarsi degli eventi previsti per il relativo
+processo, quali l’associazione dell’affidatario a un contratto o l’inserimento di un subappaltatore. I
+documenti da richiedere devono corrispondere a quelli definiti nella richiesta o nel pacchetto
+configurato per l’evento interessato.
+I soggetti abilitati devono poter raccogliere e trasmettere i documenti richiesti e svolgere le verifiche
+di rispettiva competenza, mantenendone distinti gli esiti. Nel caso della documentazione relativa al
+subappalto, l’affidatario deve poter raccogliere i documenti del subappaltatore, verificarne
+preliminarmente la completezza e la coerenza e trasmetterli alla stazione appaltante. La Piattaforma
+deve consentire a quest’ultima di registrare le verifiche di propria competenza sulle dichiarazioni
+relative ai requisiti e la decisione in merito all’autorizzazione al subappalto.
+La Piattaforma deve rendere consultabili separatamente lo stato della richiesta documentale, lo stato
+del documento richiesto o da richiedere, anche prima del suo caricamento, e lo stato della verifica,
+ove prevista:
+• Stato della richiesta documentale: devono essere rappresentabili almeno “In attesa di risposta”
+e “Risposta non idonea” e. “Completata”;
+• Stato del documento: devono essere disponibili gli stati “Da richiedere”, “Richiesto”, “In attesa
+di ricezione”, “Ricevuto”, “Bozza preliminare”, “Scaduto” e “Archiviato”. Deve essere possibile
+inserire una “Bozza preliminare” ai fini della verifica preliminare ed evidenziare il documento “In
+scadenza” o “Scaduto”.
+• Stato della verifica: deve essere visualizzato in un campo distinto, con i valori “n valutazione da
+parte dell’Operatore Economico”, “In valutazione da parte della stazione appaltante”, “Non
+prevista”, “Positiva” e “Negativa”.
+Il Modulo deve rendere consultabili agli utenti autorizzati i documenti trasmessi, le eventuali versioni24
+successive e lo storico delle richieste, delle operazioni e dei passaggi di stato, con indicazione dei
+soggetti intervenuti e delle relative date.
+Deve inoltre consentire il monitoraggio dei documenti non ancora ricevuti, prossimi alla scadenza o
+scaduti e l’invio di avvisi o solleciti secondo le regole configurate per il processo.
+Il Modulo deve infine prevedere una funzione di suggerimento documentale che, tenendo conto della
+fase di esecuzione contrattuale e dell’iter documentale già svolto, indichi agli utenti abilitati la
+successiva richiesta o attività documentale prevista dalle procedure configurate da Sogesid. Il
+suggerimento ha funzione di supporto e non sostituisce le verifiche o le decisioni degli utenti
+competenti.
+3.4 Ulteriori personalizzazioni della PAD
+Personalizzazione del Modulo “Monitoraggio documentale”
+Dovrà essere garantita in continuità con l’attuale Piattaforma il Monitoraggio documentale finalizzato
+all’attuazione del Protocollo di legalità per il Commissario Straordinario per l’adeguamento e la
+messa in sicurezza antisismica delle autostrade A24/A25.
+L’attivazione del software al fine di consentire il monitoraggio documentale e segnatamente:
+• La gestione all’interno del monitoraggio documentale di tutti i soggetti che intervengono
+nell’ambito della commessa specifica secondo una struttura gerarchica preordinata;
+• A titolo esemplificativo e non esaustivo l’automazione dell’invio delle richieste documentali al
+verificarsi dei seguenti eventi:
+Inserimento di un aggiudicatario all’interno di un contratto;
+Inserimento di una società subappaltatrice da parte di un aggiudicatario e/o subappaltatrice
+e/o subcontraente;
+La verifica preliminare e la validazione o meno della documentazione inviata dalla società
+aggiudicataria del contratto nei confronti delle società subappaltatrici e/o subcontraenti;
+La Piattaforma deve supportare gli utenti autorizzati nelle verifiche delle cause di esclusione di cui
+agli artt.94 e 95 e dei requisiti di partecipazione di cui agli artt.100 e 103 del D.Lgs. n.36/2023,
+secondo le modalità previste all’art.99 del medesimo decreto, anche mediante la consultazione del
+fascicolo virtuale dell’operatore economico (FVOE) di cui all’art.24, nei limiti delle funzionalità e
+delle modalità di interoperabilità disponibili. La Piattaforma deve consentire di registrare l’esito delle
+verifiche svolte dagli utenti competenti e di associare alla procedura la documentazione pertinente,
+oltre a consultare i documenti allegati dagli Operatori Economici.
+La Piattaforma deve consentire l’interoperabilità e/o l’esportazione dei dati relativi all’attuazione del
+suddetto Protocollo di Legalità verso sistemi esterni (ulteriori e diverse piattaforme) e l’importazione
+di dati da questi ultimi, al fine di garantire l’interoperabilità e il riversamento dei dati con le altre
+componenti dei sistemi informativi qualora individuati o dai referenti della Sogesid o dai referenti
+della Struttura Commissariale.
+Secondo le esigenze che via via potranno essere richieste nell’ambito delle Convenzioni che la
+Sogesid S.p.A. potrà stipulare in qualità di Società in house providing, oltre la presente funzionalità25
+prevista e ricompresa ne deve essere garantita l’attuazione di un ulteriore personalizzazione del
+predetto modulo per un ulteriore Soggetto Istituzionale ancora da definire.
+3.4.1 Personalizzazione del software e formazione aggiuntiva
+Deve essere previsto un servizio attivabile su richiesta (on demand) da Sogesid, per un monte ore
+aggiuntivo complessivo pari a 320 ore, equivalenti a 40 giorni-uomo convenzionali.
+Il servizio potrà essere utilizzato per:
+• personalizzazioni della piattaforma di approvvigionamento digitale (PAD), in funzione delle
+esigenze che emergeranno nel corso dell’utilizzo;
+• attività di formazione aggiuntiva sull’utilizzo dei moduli software forniti dall’Impresa
+aggiudicataria.
+4 Servizio di phase in
+La fase di phase in è finalizzata a raccogliere tempestivamente i requisiti in termini di conoscenze,
+risorse e asset di Sogesid, necessari per configurare correttamente la Piattaforma, in conformità alle
+caratteristiche e funzionalità previste dal presente Capitolato, fino al completamento del collaudo e
+conseguente rilascio in produzione.
+Le attività rientranti in tale fase solo:
+- personalizzazione grafica (look & feel);
+- predisposizione e configurazione template documentali;
+- predisposizione e configurazione template e-mail;
+- acquisizione e configurazione ruoli e profili;
+- acquisizione e configurazione utenze;
+- migrazione albo fornitori e procedure di gara;
+- personalizzazione url degli ambienti di preproduzione e produzione mediante fornitura di
+certificato SSL di Sogesid e riferimento al dominio di secondo livello “sogesid.it” con
+configurazione DNS.
+Con riferimento alla migrazione dati dall’attuale Piattaforma, si riassumono le sottofasi principali da
+prevedere.
+1. Individuazione del perimetro di migrazione dati albo fornitori e procedure di gara
+In questa fase preliminare è prevista l’organizzazione di un primo incontro tra il fornitore uscente
+e l’Impresa aggiudicataria volto a definire il perimetro di migrazione dati, durante il quale Sogesid
+comunicherà l’insieme complessivo dei dati oggetto di intervento di migrazione. Potranno seguire
+altri incontri tra il fornitore uscente e l’Impresa aggiudicataria al fine di consentire all’Impresa
+aggiudicataria di formulare le modalità di integrazione e i tracciati record verso i propri sistemi e
+al fornitore uscente la predisposizione dei dati nelle modalità tecniche concordate.
+2. Analisi dei dati acquisiti dal fornitore uscente e condivisione analisi
+Una volta ricevuti i dati dal fornitore uscente, l’Impresa aggiudicataria provvederà ad analizzarli
+e verificarne la corrispondenza con le strutture della base dati della Piattaforma offerta. Al termine
+dell’attività, dovrà predisporre un report che documenti gli esiti dell’analisi e le eventuali criticità
+da sottoporre all’attenzione di Sogesid.
+3. Importazione dati in preproduzione
+L’Impresa aggiudicataria provvede all’importazione dei dati acquisiti in ambiente di
+preproduzione e ad organizzare uno o più incontri con Sogesid per ottenerne la validazione.26
+4. Importazione dati in produzione
+Ricevuta la validazione dei dati importati in ambiente di preproduzione, l’Impresa aggiudicataria
+provvederà alla migrazione dall’ambiente di preproduzione a quello di produzione.
+Successivamente, procederà all’eliminazione dei dati migrati nell’ambiente di preproduzione o
+alla loro anonimizzazione.
+Durante la fase di phase in, l’Impresa aggiudicataria dovrà redigere, consegnare e successivamente
+aggiornare durante tutta la durata del contratto la seguente documentazione:
+- Documento di specifica dei requisiti coerentemente con quanto espresso nel presente Capitolato
+Tecnico;
+- Architettura tecnica della Piattaforma con indicazione dei flussi di integrazione con i sistemi
+esterni;
+- Manuali della Piattaforma redatti in lingua italiana e inglese (almeno per le funzionalità rivolte
+agli operatori economici).
+5 Servizio di assistenza tecnica e manutenzione
+Sono da intendersi a totale carico dell’Impresa aggiudicataria tutte le attività di manutenzione
+ordinaria, correttiva e adattiva della Piattaforma fornita.
+Il servizio di manutenzione della Piattaforma tecnologica dovrà prevedere ad effettuare interventi di
+manutenzione ordinaria in termini di:
+- gestione ordinaria delle risorse HW e SW, necessarie per il corretto funzionamento della soluzione;
+- attività volte a garantire il corretto funzionamento del sistema e il monitoraggio di allarmi derivanti
+da eccessivo carico di lavoro, malfunzionamenti di componenti HW e SW, violazione alla
+sicurezza del sistema;
+- pianificazione, esecuzione e controllo delle operazioni di salvataggio dei dati;
+- riorganizzazione del database e tutte le altre operazioni periodiche richieste dal sistema
+applicativo;
+- salvataggio e custodia dei log/documenti dell’attività del sistema, che potranno essere oggetto di
+richiesta specifica di Sogesid;
+- ripristino delle complete funzionalità del sistema, sia in termini di accesso al sistema che in termini
+di integrità logico-fisica dei dati, assicurando la ricostruzione dei dati fino all’ultima transazione
+eseguita (entro i limiti del valore di RPO tollerabile, in caso di evento disastroso);
+- interventi di manutenzione correttiva, attraverso la rimozione di errori del sistema che si dovessero
+manifestare nella durata del contratto, al fine di garantire la piena funzionalità e operatività
+dell’applicazione software;
+- interventi di manutenzione adattiva, al fine di assicurare il costante, efficace e tempestivo
+aggiornamento ed evoluzione delle funzionalità software applicativo rispetto alle variazioni
+normative che comportino interventi di modifica del software, senza alcun costo aggiuntivo per
+Sogesid.
+6 Servizio di help desk
+L’Impresa aggiudicataria dovrà proporre un sistema di Trouble Ticketing con il quale gli utenti
+possano inviare segnalazioni e reclami scritti inerenti al servizio e le funzionalità della soluzione di
+e-Procurement.
+L’Help desk dovrà garantire che l’erogazione del servizio risponda agli standard richiesti da Sogesid
+nel presente Capitolato e comunque dichiarati dall’Impresa aggiudicataria in sede di offerta.27
+In particolare, si dovrà prevedere la possibilità di inoltrare all’Help desk la segnalazione di qualunque
+malfunzionamento/anomalia di natura tecnica o qualunque richiesta di attività nell’ambito
+dell’erogazione del servizio applicativo, raccogliendo segnalazioni via e-mail, web o telefono (tramite
+operatore). L’Impresa aggiudicataria dovrà garantire la tracciabilità del processo di risoluzione della
+segnalazione tramite un sistema di Trouble Ticketing, previsto senza oneri aggiuntivi da parte di
+Sogesid, documentando le attività svolte dall’Help desk e consentendo la verifica in tempo reale (on-line), da parte di Sogesid, dello stato della segnalazione di malfunzionamento tecnico/applicativo, in
+particolare indicando, ad esempio:
+- la data e l’ora della segnalazione;
+- descrizione dettagliata della segnalazione;
+- livello di criticità della segnalazione;
+- l’area di pertinenza della segnalazione;
+- la data e l’ora di chiusura della segnalazione;
+- le azioni intraprese.
+7 Servizio di formazione e account management
+Il Fornitore deve garantire le seguenti attività di formazione e supporto all’utilizzo della Piattaforma:
+- a conclusione della fase di phase in, erogare sessioni formative teorico-pratiche per il personale
+Sogesid e, ove necessario, per gli utenti degli enti terzi beneficiari, delle Strutture Commissariali
+o degli Enti concedenti che utilizzano la Piattaforma, al fine di favorirne un adeguato livello di
+conoscenza e autonomia operativa, coerentemente con un piano di formazione da sottoporre
+all’approvazione di Sogesid;
+- organizzare, su richiesta di Sogesid, sessioni di aggiornamento a seguito di modifiche,
+implementazioni o personalizzazioni della Piattaforma;
+- predisporre e distribuire in formato elettronico il materiale didattico necessario alle attività
+formative;
+- predisporre e aggiornare in formato elettronico manuali operativi e guide utente destinati al
+personale Sogesid e agli Operatori Economici.
+Risultano comprese altresì tutte le attività di riallineamento della documentazione e delle componenti
+a corredo in caso di manutenzione correttiva e adattiva, nonché almeno 2 sessioni di formazione
+dedicata ai Focal Point individuati da Sogesid (il cui numero potrà raggiungere un massimo di 20
+risorse) della durata di 2 giornate lavorative per ogni aggiornamento effettuato.
+Dovrà essere inoltre garantito un servizio di Account Management specifico a supporto dei RUP di
+Sogesid e delle diverse Strutture Commissariali e/o Enti concedenti e delle Commissioni di
+valutazione delle offerte. In questo modo, Sogesid avrà a disposizione un numero dedicato, che riporta
+direttamente ad un Account Manager, per un supporto/affiancamento su temi operativi specifici.
+Gli utenti Sogesid potranno prenotare uno slot, a titolo esemplificativo e non esaustivo, per un
+supporto relativo a:
+- configurazione di procedure di acquisto;
+- gestione delle sedute pubbliche;
+- compilazione delle schede ANAC.
+Il servizio sarà erogato dalla figura dell’Account Manager e organizzato secondo le medesime fasce
+lavorative dell’Help Desk ovvero dal lunedì al venerdì dalle ore 9:00 alle ore 18:00 escluse le festività
+nazionali.28
+8 Servizio di phase out
+Alla fine del suo mandato contrattuale, l’Impresa aggiudicataria dovrà garantire la massima
+disponibilità per l’esecuzione delle attività propedeutiche di handover a Sogesid e/o ad altro
+Operatore Economico delle conoscenze relative alle peculiarità della Piattaforma, dei dati e delle
+informazioni presenti sul portale, con particolare riferimento a quelle maturate nel periodo
+contrattuale relativo alla presente procedura.
+Le attività di trasferimento sono svolte mediante opportune sessioni di lavoro condivise con Sogesid,
+in modo da rispettare i termini relativi al passaggio di consegne.
+Si precisa che l’Impresa aggiudicataria dovrà garantire l’erogazione del servizio di phase out
+relativamente alle gare o attività ancora in corso sino a loro completo espletamento ovvero sino
+all’aggiudicazione e archiviazione a sistema di tutte le gare in corso, salvo diverso accordo con
+Sogesid.
+In particolare, a titolo illustrativo e non esaustivo, si elencano le attività richieste nell’ambito
+dell’erogazione del servizio di phase out:
+- Previsione di un accesso riservato per utente Sogesid, che permette di visualizzare e scaricare tutti
+i documenti gestiti e relativa esportazione in XLS, PDF, CSV, dato aperto, secondo una struttura
+definita da Sogesid;
+- organizzazione di almeno una sessione descrittiva e tecnica con il nuovo Aggiudicatario
+subentrante, con presenza di Sogesid, sul modello di funzionamento della Piattaforma,
+accompagnata da supporti materiali o manuali prodotti dall’Impresa aggiudicataria uscente;
+- nel mese antecedente alla chiusura del servizio, passaggio a Sogesid e/o al nuovo Aggiudicatario
+entrante di tutti i dati e le informazioni presenti e raccolte dalla data di stipula del contratto fino
+alla conclusione dello stesso, nel formato e nella sequenza dati concordati con Sogesid (primo
+scarico dati);
+- comunicazione a Sogesid dell’avvenuto completamento, inteso come aggiudicazione e
+archiviazione, di tutte le gare ancora in corso prima della conclusione del contratto;
+- successivamente all’aggiudicazione di tutte le gare in corso al momento del primo scarico di dati,
+passaggio a Sogesid e/o al nuovo Aggiudicatario entrante, di tutti i dati presenti e raccolti nel
+periodo antecedente al subentro nel formato e nella sequenza dati concordati con Sogesid (secondo
+scarico dati);
+- disponibilità a sessioni di test e verifiche per validare contenuto e modalità del passaggio dei dati
+sopradescritti;
+- ogni eventuale altra attività necessaria alla consegna dei dati e le informazioni presenti sul portale.
+8.1 Formato di estrazione dei dati
+L’Impresa aggiudicataria dovrà garantire l’assenza di fenomeni di vendor lock-in e assicurare
+l’esportazione completa di dati, documenti, metadati, log, configurazioni e anagrafiche in formati
+aperti e interoperabili. Tutti i dati caricati o gestiti sul portale dovranno essere consegnati nei formati
+standard più diffusi (CSV, Excel, PDF, P7M, XML, ZIP).
+I dati estratti verranno salvati in documenti e file organizzati per la navigazione in cartelle /
+sottocartelle strutturate (ad es. per cartella di gara e per gara). Tutti i moduli ed i report saranno estratti
+in formato pdf. Tutti gli allegati caricati dagli utenti saranno estratti nel formato originale.
+I dati relativi alle gare, ai fornitori ed altro memorizzati in tabelle saranno estratti in formato Excel,
+CSV, XML, SQL e saranno copiati su un supporto rimuovibile e consegnati a Sogesid o messi a
+disposizione attraverso un altro canale sicuro con modalità condivise tra le parti.29
+Si precisa che tali attività dovranno essere avviate su richiesta della Stazione Appaltante e svolte
+secondo le tempistiche definite di concerto con quest’ultima.
+Le attività di trasferimento delle conoscenze previste dal servizio di phase out da svolgere al termine
+del contratto sono da considerarsi ricomprese all’interno degli oneri previsti per la fornitura della
+Piattaforma e, pertanto, non è previsto alcun onere aggiuntivo per la Stazione Appaltante. Eventuali
+deroghe sono possibili solo su discrezionalità di Sogesid.
+È compito e responsabilità dell’Impresa aggiudicataria uscente rendere disponibile personale
+qualificato per l’affiancamento nelle attività sopra descritte, indicando il responsabile delle attività.
+Durante tale periodo la responsabilità della conduzione e della gestione del contratto rimarrà a carico
+dell’Impresa aggiudicataria uscente e qualunque anomalia comportamentale nei confronti del
+personale della società subentrante sarà oggetto d’immediata segnalazione. Qualora, viceversa, il
+personale della società subentrante creasse ostacolo alla regolare esecuzione delle attività, il fatto
+dovrà essere immediatamente segnalato ai responsabili di Sogesid che avranno facoltà di intervenire
+disciplinando l’affiancamento.
+9 Competenze delle figure professionali
+L’Impresa aggiudicataria dovrà garantire la disponibilità continuativa per tutta la durata dell’appalto
+delle figure professionali aventi le competenze e professionalità minime indicate di seguito. Le
+professionalità minime richieste risultano strettamente necessarie in ragione della complessità della
+Piattaforma, dell’integrazione con l’Ecosistema Nazionale di Approvvigionamento Digitale, della
+gestione del ciclo di vita digitale dei contratti e del supporto richiesto ai RUP e alle Stazioni
+Appaltanti servite dalla Società.
+n.1 Project Manager
+- Laureato con anzianità lavorativa di almeno 10 anni, da computarsi successivamente alla data di
+conseguimento del diploma di laurea;
+- di provata esperienza nella specifica funzione su progetti complessi;
+- conoscenza della pubblica amministrazione italiana con particolare riferimento al quadro
+normativo pubblicistico;
+- di provata esperienza di almeno 5 anni nell’ambito di progetti sui temi della razionalizzazione
+degli acquisti e su temi relativi all’e-Procurement in contesti pubblici, con specifico riferimento
+allo start-up di centrali di acquisto e all’introduzione di strumenti telematici di negoziazione;
+- un’approfondita conoscenza ed uso di tecniche di Program Management e di assicurazione e
+controllo qualità su progetti;
+- assume il ruolo di Responsabile del Contratto dell’Impresa aggiudicataria nei confronti di Sogesid
+e assicura il coordinamento, l’efficienza e la tempestività delle attività previste dal presente
+Capitolato;
+- assicura il commitment delle risorse dedicate e il raggiungimento degli obiettivi prefissati;
+- gestisce le attività di Project Management, in collaborazione con il Responsabile dell’esecuzione
+del contratto di Sogesid.
+n.1 Account Manager
+L’Impresa aggiudicataria dovrà garantire un servizio di Account Management dedicato mediante
+almeno una figura professionale con esperienza documentata di almeno tre anni nel supporto
+specialistico a stazioni appaltanti operanti nell’ambito del Codice dei contratti pubblici.
+Tale risorsa avrà il compito di supportare i RUP di Sogesid e delle diverse Strutture Commissariali30
+e/o Enti concedenti e delle Commissioni di valutazione delle offerte. In questo modo Sogesid avrà a
+disposizione un numero dedicato, che riporta direttamente ad un Account Manager, per un
+supporto/affiancamento su temi operativi specifici.
+n.2 Specialista attività di supporto e-procurement
+- Laureato con anzianità lavorativa di almeno 5 anni, da computarsi successivamente alla data di
+conseguimento del diploma di laurea, di cui almeno 3 anni di provata esperienza nella specifica
+funzione su progetti complessi sui temi della razionalizzazione degli acquisti e su temi relativi
+all’e-Procurement in contesti pubblici;
+- possiede un’adeguata conoscenza delle metodologie e delle best practices inerenti agli
+strumenti di help desk, assistenza e formazione di tutti gli utenti (utenti interni ed esterni);
+- conoscenza del settore pubblico, compresa la normativa vigente, con particolare riferimento
+all’attività di e-Procurement;
+- garantisce la perfetta esecuzione dei servizi di supporto previsto agli articoli precedenti;
+- coordina e monitora lo stato di avanzamento delle attività interfacciandosi son gli altri esponenti
+delle strutture operative dedicate;
+- è in grado di promuovere il lavoro di team e di rapportarsi con i referenti interni.
+n.1 Specialista gestione IT della Piattaforma
+- Laureato con anzianità lavorativa di almeno 5 anni, da computarsi successivamente alla data di
+conseguimento del diploma di laurea, di cui almeno 3 anni di provata esperienza nella specifica
+funzione su progetti complessi;
+- possiede adeguata conoscenza di metodologie di Information Technology, con particolare
+riguardo alle soluzioni di e-Procurement ed ha una conoscenza approfondita di architetture
+tecnologiche e disegno, sviluppo di piattaforme di e-Procurement;
+- possiede una buona conoscenza dei processi di acquisto nella Pubblica Amministrazione e
+un’ottima conoscenza delle tecniche di gestione/conduzione delle soluzioni SaaS (Software as
+a Service);
+- dovrà pertanto garantire la perfetta esecuzione delle attività di gestione, conduzione e
+manutenzione della Piattaforma.
+Tali figure professionali suindicate costituiscono la struttura dedicata, seppure in via non esclusiva,
+necessaria per la partecipazione alla gara. La struttura dedicata così come esplicitamente indicata in
+sede di offerta costituirà obbligo contrattuale per l’Impresa aggiudicataria.
+Inoltre, il concorrente dovrà produrre, in fase di offerta tecnica, i curricula di almeno n. 4 operatori
+telefonici (diplomati o laureati) con esperienza almeno biennale nella gestione delle attività di
+supporto descritte agli articoli precedenti, in contesti sottoposti alla normativa vigente sugli appalti
+pubblici, che saranno impiegati per l’esecuzione dei servizi, anche non in via esclusiva.
+Nei suddetti curricula, il concorrente dovrà evidenziare la partecipazione a progetti integrati di e-procurement o di implementazione di soluzioni di e-procurement in modalità SaaS, per conto di
+soggetti tenuti al rispetto della normativa nazionale e comunitaria per gli appalti.
+La Stazione Appaltante si riserva la facoltà di esprimere il mancato gradimento di qualsiasi risorsa
+messa a disposizione dall’Impresa aggiudicataria e, tramite una comunicazione scritta e motivata,
+potrà richiedere in qualsiasi momento la sostituzione di una o più risorse, con altre aventi requisiti
+professionali equivalenti o superiori, previa comunicazione alla Stazione Appaltante al verificarsi
+delle seguenti casistiche (a titolo indicativo e non esaustivo):
+- periodi di assenza ingiustificati;31
+- mancato raggiungimento dei requisiti minimi di conoscenza/competenza richiesti per lo
+svolgimento delle attività oggetto della presente procedura;
+- livello di produttività non adeguato alle attività richieste;
+- mancato rispetto delle norme etico-professionali o disciplinari;
+- qualsiasi altra motivazione di carattere generale possa determinare un non gradimento della
+risorsa.
+10 Livelli di servizio
+I Livelli di Servizio (SLA, Service Level Agreement) presentati nel presente paragrafo regolano
+l’erogazione dei servizi oggetto della presente procedura e sono da intendersi come i livelli minimi
+che l’Impresa aggiudicataria deve impegnarsi a garantire nell’esecuzione delle prestazioni richieste,
+pena l’applicazione delle penali indicate nel successivo paragrafo 11.
+10.1 SLA per la disponibilità della Piattaforma di e-Procurement erogata in
+modalità SaaS
+L’Impresa aggiudicataria dovrà garantire il funzionamento della Piattaforma 24 ore al giorno, 7 giorni
+alla settimana, 365 giorni all’anno, salvo i periodi di interruzione del servizio per attività di
+manutenzione.
+L’Impresa aggiudicataria dovrà garantire una disponibilità mensile del servizio pari ad almeno il
+99,5% delle ore totali su base. La percentuale di disponibilità della Piattaforma verrà calcolata
+secondo la seguente formula di calcolo:
+Mi𝑛𝑢𝑡𝑖 𝑚𝑒𝑛𝑠𝑖𝑙𝑖 𝑡𝑜𝑡𝑎𝑙𝑖 − 𝑀𝑖𝑛𝑢𝑡𝑖 𝑑𝑖 𝑖𝑛𝑑𝑖𝑠𝑝𝑜𝑛𝑖𝑏𝑖𝑙𝑖𝑡à 𝑝𝑒𝑟 𝑚𝑎𝑛𝑢𝑡𝑒𝑛𝑧𝑖𝑜𝑛𝑒 − 𝑀𝑖𝑛𝑢𝑡𝑖 𝑑𝑖 𝑖𝑛𝑑𝑖𝑠𝑝𝑜𝑛𝑖𝑏𝑖𝑙𝑖𝑡à
+𝑀𝑖𝑛𝑢𝑡𝑖 𝑚𝑒𝑛𝑠𝑖𝑙𝑖 𝑡𝑜𝑡𝑎𝑙𝑖 − 𝑀𝑖𝑛𝑢𝑡𝑖 𝑑𝑖 𝑖𝑛𝑑𝑖𝑠𝑝𝑜𝑛𝑖𝑏𝑖𝑙𝑖𝑡à𝑝𝑒𝑟 𝑚𝑎𝑛𝑢𝑡𝑒𝑛𝑧𝑖𝑜ne
+Dove:
+- per minuti mensili totali si intendono i minuti misurati sulla base di 24 ore per 7 giorni alla
+settimana;
+- per minuti di indisponibilità per manutenzione si intendono i minuti di indisponibilità della
+Piattaforma durante i periodi di interruzione della disponibilità della Piattaforma causati da attività
+di manutenzione programmata;
+- per minuti di indisponibilità si intendono i minuti di indisponibilità della Piattaforma dovuti a
+cause diverse da attività di manutenzione programmata.
+Si precisa che nel calcolo della disponibilità del servizio non saranno considerate interruzioni dovute
+a eventi di forza maggiore, inteso come un evento al di fuori del controllo dell’Impresa aggiudicataria.
+ID SLA Prestazione Indicatore Livello di servizio
+SLA
+DISP-01
+Disponibilità della piattaforma Formula di calcolo della percentuale di
+disponibilità della Piattaforma
+≥ 99,5%
+10.2 SLA per il servizio di phase in
+ID SLA Prestazione Indicatore Livello di servizio
+SLA
+PI-01
+Completamento del Servizio di
+phase in (configurazione,
+migrazione dati, collaudo e
+rilascio in produzione)
+Tempo che intercorre tra la sottoscrizione del
+Verbale di avvio del servizio e la
+sottoscrizione del Verbale di conclusione del
+Servizio di phase in
+Entro 60 giorni
+solari
+SLA
+PI-02
+Consegna della
+documentazione di phase in
+(specifica dei requisiti,
+Tempo che intercorre tra la sottoscrizione del
+Verbale di avvio del servizio e la consegna
+della documentazione di phase in
+Entro la data di
+sottoscrizione del
+Verbale di32
+ID SLA Prestazione Indicatore Livello di servizio
+architettura tecnica, manuali in
+italiano e inglese)
+conclusione del
+Servizio di phase in
+10.3 SLA per il servizio di assistenza tecnica e manutenzione
+Per quanto riguarda i Livelli di Servizio richiesti per l’erogazione del servizio di assistenza tecnica e
+manutenzione, si definiscono le seguenti tipologie di malfunzionamento:
+• malfunzionamento bloccante: malfunzionamento grave che comporta o può comportare
+l’interruzione di uno o più servizi erogati dagli apparati e che impatta su tutte le operazioni utente
+e sull’utilizzo del sistema.
+• malfunzionamento non bloccante: malfunzionamento che causa un degrado tollerabile di
+prestazione su una funzionalità, per periodi limitati o errori di minor entità che non pregiudicano
+l’operatività di base e le funzionalità chiave del sistema.
+ID SLA Prestazione Indicatore Livello di servizio
+SLA AM-01Presa in carico dei
+malfunzionamenti bloccanti
+Tempo che intercorre tra l’apertura di una
+richiesta di assistenza per malfunzionamenti
+bloccanti e la presa in carico della richiesta stessa
+Entro 2 ore
+lavorative
+SLA AM-02Risoluzione dei
+malfunzionamenti bloccanti
+Tempo che intercorre tra la presa in carico della
+richiesta di assistenza per malfunzionamenti
+bloccanti e la risoluzione della stessa
+Entro 12 ore solari
+SLA AM-03Presa in carico dei
+malfunzionamenti non
+bloccanti
+Tempo che intercorre tra l’apertura di una
+richiesta di assistenza per malfunzionamenti non
+bloccanti e la presa in carico della richiesta stessa
+Entro 6 ore
+lavorative
+SLA AM-04Risoluzione dei
+malfunzionamenti non
+bloccanti
+Tempo che intercorre tra la presa in carico della
+richiesta di assistenza per malfunzionamenti
+bloccanti e la risoluzione della stessa
+Entro 24 ore solari
+10.4 SLA per il Servizio di formazione e account management
+ID SLA Prestazione Indicatore Livello di servizio
+SLA FA-01Formazione dei Focal Point a
+seguito di un aggiornamento
+della Piattaforma
+Tempo che intercorre tra l’aggiornamento della
+Piattaforma e l’erogazione delle 2 giornate di
+formazione previste per ciascun aggiornamento
+Entro 10 giorni
+lavorativi dal
+rilascio
+dell’aggiornamento
+10.5 SLA relativi alle figure professionali
+ID SLA Prestazione Indicatore Livello di servizio
+SLA FP-01Sostituzione delle figure
+professionali del gruppo di
+lavoro
+Tempo che intercorre tra la richiesta di
+sostituzione di una figura professionale da parte
+della Stazione Appaltante o la cessazione
+dell’impiego di quest’ultima per cause non
+imputabili alla Stazione Appaltante e
+l’inserimento di una nuova risorsa con requisiti
+equivalenti o superiori rispetto alla precedente
+10 giorni lavorativi
+SLA FP-02Sostituzione dell’Account
+Manager
+Tempo che intercorre tra la richiesta di
+sostituzione dell’Account Manager da parte
+della Stazione Appaltante o la cessazione
+dell’impiego di quest’ultima per cause non
+imputabili alla Stazione Appaltante e
+l’inserimento di un nuovo Account Manager
+5 giorni lavorativi33
+ID SLA Prestazione Indicatore Livello di servizio
+SLA FA-03Supporto dell’Account
+Manager
+Tempo che intercorre tra la prenotazione dello
+slot per il supporto e l’effettiva erogazione del
+supporto stesso
+5 giorni lavorativi
+10.6 SLA per il servizio di phase out
+ID SLA Prestazione Indicatore Livello di servizio
+SLA PO-01Avvio erogazione servizio di
+phase out
+Tempo che intercorre tra la richiesta
+dell’attivazione del servizio di phase out da
+parte della Stazione Appaltante e l’effettivo
+avvio delle attività previste dal servizio
+Almeno 30 giorni
+lavorativi
+antecedenti data di
+scadenza del
+contratto
+SLA PO-02Esecuzione del primo scarico
+dati
+Tempistiche per la trasmissione a Sogesid e/o al
+nuovo Aggiudicatario entrante del primo
+scarico completo dei dati e delle informazioni
+presenti e raccolte dal Fornitore uscente a
+partire dalla data di stipula del contratto
+Almeno 30 giorni
+lavorativi
+antecedenti data di
+scadenza del
+contratto
+11 Penali
+In caso di inadempienza delle prescrizioni contrattuali definite dai Livelli di Servizio descritti nel
+paragrafo precedente, verranno applicate all’Impresa aggiudicataria le seguenti penali, secondo
+quanto riportato nei paragrafi successivi.
+11.1 Penali per gli SLA per la disponibilità della Piattaforma di e-Procurement
+erogata in modalità SaaS
+ID SLA DI
+RIFERIMENTO Applicazione Penale
+SLA DISP-01 Se la percentuale di disponibilità della Piattaforma, calcolata
+tramite la formula di calcolo della percentuale di cui al paragrafo
+10.1 del presente Capitolato, è inferiore a quanto previsto (%
+disponibilità ≥ 99,5%),
+verrà applicata una
+penale pari a 300€ per
+ogni 0,1% di differenza
+tra il 99,5% e il valore
+mensile
+11.2 Penali per gli SLA per il servizio di phase in
+ID SLA DI
+RIFERIMENTO Applicazione Penale
+SLA PI-01 Se il tempo che intercorre tra la sottoscrizione del Verbale di avvio
+del servizio e la sottoscrizione del Verbale di conclusione del
+Servizio di phase in è superiore rispetto a quanto previsto dal
+presente Capitolato Speciale (entro 60 giorni solari),
+verrà applicata una
+penale pari a 300 € per
+ogni giorno solare di
+ritardo
+SLA PI-02 Se il tempo che intercorre tra la sottoscrizione del Verbale di avvio
+del servizio e la consegna della documentazione completa relativa
+al servizio è superiore rispetto a quanto previsto dal presente
+Capitolato Speciale (entro la data di sottoscrizione del verbale
+di conclusione del servizio di phase in),
+verrà applicata una
+penale pari a 300 € per
+ogni giorno lavorativo
+di ritardo
+11.3 Penali per gli SLA per il servizio di assistenza tecnica e manutenzione
+ID SLA DI
+RIFERIMENTO Applicazione Penale
+SLA AM-01 Se il tempo che intercorre tra l’apertura di una richiesta di
+assistenza per malfunzionamenti bloccanti e la presa in carico della
+richiesta stessa è superiore rispetto a quanto previsto dal presente
+verrà applicata una
+penale pari a 50 € per
+ogni ora lavorativa di34
+ID SLA DI
+RIFERIMENTO Applicazione Penale
+Capitolato Speciale (entro 2 ore lavorative), ritardo
+SLA AM-02 Se il tempo che intercorre tra la presa in carico della richiesta di
+assistenza per malfunzionamenti bloccanti e la risoluzione della
+stessa è superiore a quanto previsto dal presente Capitolato
+Speciale (entro 12 ore solari),
+verrà applicata una
+penale pari a 22 € per
+ogni ora solare di
+ritardo
+SLA AM-03 Se il tempo che intercorre tra l’apertura di una richiesta di
+assistenza per malfunzionamenti non bloccanti e la presa in carico
+della richiesta stessa è superiore rispetto a quanto previsto dal
+presente Capitolato Speciale (entro 6 ore lavorative)
+verrà applicata una
+penale pari a 45 € per
+ogni ora lavorativa di
+ritardo
+SLA AM-04 Se il tempo che intercorre tra la presa in carico della richiesta di
+assistenza per malfunzionamenti non bloccanti e la risoluzione
+della stessa è superiore a quanto previsto dal presente Capitolato
+Speciale (entro 24 ore solari),
+verrà applicata una
+penale pari a 18 € per
+ogni ora solare di
+ritardo
+11.4 Penali per gli SLA per il Servizio di formazione e account management
+ID SLA DI
+RIFERIMENTO Applicazione Penale
+SLA FA-01 Se il tempo che intercorre tra l’aggiornamento della Piattaforma e
+l’erogazione delle 2 giornate di formazione previste per ciascun
+aggiornamento è superiore a quanto previsto dal presente
+Capitolato Speciale (entro 10 giorni lavorativi dal rilascio
+dell’aggiornamento),
+verrà applicata una
+penale pari a 250 € per
+ogni giorno lavorativo
+di ritardo
+11.5 Penali per gli SLA relativi alle figure professionali
+ID SLA DI
+RIFERIMENTO Applicazione Penale
+SLA FP-01 Se il tempo che intercorre tra la richiesta di sostituzione di una
+figura professionale da parte della Stazione Appaltante o la
+cessazione dell’impiego di quest’ultima per cause non imputabili
+alla Stazione Appaltante e l’inserimento di una nuova risorsa con
+requisiti equivalenti o superiori rispetto alla precedente è superiore
+a quanto previsto dal presente Capitolato Speciale (10 giorni
+lavorativi),
+verrà applicata una
+penale pari a 200 € per
+ogni giorno lavorativo
+di ritardo
+SLA FP-02 Se il tempo che intercorre tra la richiesta di sostituzione
+dell’Account Manager da parte della Stazione Appaltante o la
+cessazione dell’impiego di quest’ultima per cause non imputabili
+alla Stazione Appaltante e l’inserimento di un nuovo Account
+Manager è superiore a quanto previsto dal presente Capitolato
+Speciale (5 giorni lavorativi),
+verrà applicata una
+penale pari a 250 € per
+ogni giorno lavorativo
+di ritardo
+SLA FA-03 Se il tempo che intercorre tra la prenotazione dello slot per il
+supporto e l’effettiva erogazione del supporto è superiore a quanto
+previsto dal presente Capitolato Speciale (5 giorni lavorativi),
+verrà applicata una
+penale pari a 200 € per
+ogni giorno lavorativo
+di ritardo
+11.6 Penali per gli SLA per il servizio di phase out
+ID SLA DI
+RIFERIMENTO Applicazione Penale
+SLA PO-01 Se il tempo che intercorre tra la richiesta dell’attivazione del verrà applicata una35
+ID SLA DI
+RIFERIMENTO Applicazione Penale
+servizio di phase out da parte della Stazione Appaltante e l’effettivo
+avvio delle attività previste dal servizio è superiore a quanto
+previsto dal presente Capitolato Speciale (almeno 30 giorni
+lavorativi antecedenti la chiusura del contratto),
+penale pari a 250 € per
+ogni giorno lavorativo
+di ritardo
+SLA PO-02 Se le tempistiche per la trasmissione a Sogesid e/o al nuovo
+Aggiudicatario entrante del primo scarico completo dei dati e delle
+informazioni presenti e raccolte dal Fornitore uscente a partire dalla
+data di stipula del contratto sono superiori a quanto previsto dal
+presente Capitolato Speciale (almeno 30 giorni lavorativi
+antecedenti la chiusura del contratto),
+verrà applicata una
+penale pari a 250 € per
+ogni giorno lavorativo
+di ritardo
+12 Trattamento dei dati
+Ai sensi e per gli effetti della normativa vigente in materia di trattamento di dati personali, la Stazione
+Appaltante, quale titolare del trattamento dei dati forniti nell’ambito della presente procedura,
+informa che tali dati verranno utilizzati esclusivamente ai fini della presente gara, trattati con sistemi
+elettronici e manuali, e, comunque, in modo da garantirne la sicurezza e la riservatezza.
+13 Fatturazione e pagamenti
+La fatturazione della Piattaforma di e-Procurement avverrà nelle seguenti modalità:
+- Il 20% dell’importo totale del servizio sarà fatturato in un’unica rata successivamente alla
+sottoscrizione del Verbale di conclusione del Servizio di phase in;
+- Il restante 80% dell’importo del servizio verrà fatturato in rate trimestrali posticipate a decorrere
+dalla sottoscrizione del Verbale di conclusione del Servizio di phase in.

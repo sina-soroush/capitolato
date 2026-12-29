@@ -1,0 +1,1731 @@
+COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 1 a 34
+COMUNE DI ALBANELLA
+PER
+ENTE PARCO NAZIONALE DEL VESUVIO
+Via Palazzo del Principe – 80044
+Ottaviano (NA)
+DISCIPLINARE DI GARA
+Procedura aperta telematica ai sensi dell’art. 71 del D. Lgs. 36/2023 per l’affidamento di contratti pubblici di servizi e
+forniture nei settori ordinari di importo superiore alle soglie europee con il criterio dell’offerta economicamente più
+vantaggiosa sulla base del miglior rapporto qualità/prezzo.
+OGGETTO: PROCEDURA APERTA PER L’AFFIDAMENTO DELLA PROGETTAZIONE, REALIZZAZIONE FORNITURA,
+MANUTENZIONE E GESTIONE DI UNA PIATTAFORMA INFORMATICA ADIBITA ALLA BIGLIETTAZIONE DEI SERVIZI TURISTICI
+DEL PARCO NAZIONALE DEL VESUVIO
+CUP: E51F22011310005 - CIG: BE0764C4D8COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 2 a 34
+PREMESSE ....................................................................................................................................................................................... 3
+0. DENOMINAZIONE, INDIRIZZI E PUNTI DI CONTATTO................................................................................................ 3
+1. PIATTAFORMA..................................................................................................................................................................... 3
+2. DOCUMENTAZIONE DI GARA, CHIARIMENTI E COMUNICAZIONI.......................................................................... 5
+3. OGGETTO DELL’APPALTO, IMPORTO E SUDDIVISIONE IN LOTTI............................................................................ 6
+4. SOGGETTI AMMESSI IN FORMA SINGOLA E ASSOCIATA E CONDIZIONI DI PARTECIPAZIONE ....................... 8
+5. REQUISITI DI ORDINE GENERALE E ALTRE CAUSE DI ESCLUSIONE ......................................................................... 9
+6. REQUISITI DI ORDINE SPECIALE E MEZZI DI PROVA .................................................................................................10
+7. AVVALIMENTO ..................................................................................................................................................................12
+8. SUBAPPALTO......................................................................................................................................................................13
+9. REQUISITI DI PARTECIPAZIONE E/O CONDIZIONI DI ESECUZIONE.......................................................................13
+10. GARANZIA PROVVISORIA ...............................................................................................................................................13
+11. PAGAMENTO DEL CONTRIBUTO A FAVORE DELL’ANAC.........................................................................................14
+12. MODALITÀ DI PRESENTAZIONE DELL’OFFERTA E SOTTOSCRIZIONE DEI DOCUMENTI DI GARA .................14
+13. SOCCORSO ISTRUTTORIO ...............................................................................................................................................16
+14. DOMANDA DI PARTECIPAZIONE E DOCUMENTAZIONE AMMINISTRATIVA.....................................................17
+15. OFFERTA TECNICA.............................................................................................................................................................22
+16. OFFERTA ECONOMICA.....................................................................................................................................................23
+17. CRITERIO DI AGGIUDICAZIONE......................................................................................................................................23
+18. COMMISSIONE GIUDICATRICE ......................................................................................................................................29
+19. SVOLGIMENTO DELLE OPERAZIONI DI GARA ............................................................................................................30
+20. VERIFICA DOCUMENTAZIONE AMMINISTRATIVA...................................................................................................30
+21. VALUTAZIONE DELLE OFFERTE TECNICHE ED ECONOMICHE. ...............................................................................30
+22. VERIFICA DI ANOMALIA DELLE OFFERTE.....................................................................................................................31
+23. AGGIUDICAZIONE DELL’APPALTO E STIPULA DEL CONTRATTO ...........................................................................31
+24. OBBLIGHI RELATIVI ALLA TRACCIABILITÀ DEI FLUSSI FINANZIARI.......................................................................33
+25. CODICE DI COMPORTAMENTO......................................................................................................................................33
+26. ACCESSO AGLI ATTI...........................................................................................................................................................33
+27. DEFINIZIONE DELLE CONTROVERSIE............................................................................................................................34
+28. TRATTAMENTO DEI DATI PERSONALI..........................................................................................................................34COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 3 a 34
+PREMESSE
+Con determina dirigenziale n. 539 del 26/11/2026, questa Amministrazione ha deciso di affidare la progettazione, fornitura,
+manutenzione e gestione della piattaforma informatica adibita alla bigliettazione dei servizi turistici del Parco Nazionale del
+Vesuvio.
+Il Capitolato Speciale d’Appalto è stato approvato con determina dirigenziale n.519 del 11/11/2026.
+Con determina dell’ufficio gare e appalti R.G. n. 1007 del 30.11.2026 – Registro di Settore n. 348, il Comune di Albanella in qualità
+di Stazione Appaltante Qualificata ha indetto la procedura in oggetto.
+La presente procedura è interamente svolta tramite la PAD accessibile all’indirizzo https://piattaforma.asmecomm.it/.
+L’affidamento avviene mediante procedura aperta con applicazione del criterio dell’offerta economicamente più vantaggiosa
+individuata sulla base del miglior rapporto qualità prezzo.
+La durata del procedimento prevista è pari a 9 mesi dalla pubblicazione del bando salvo il verificarsi delle ipotesi di proroga
+previste all’articolo 1, commi 4 e 5, dell’allegato I.3 del Codice.
+Il luogo della fornitura del software è la biglietteria dell’Ente Parco Nazionale del Vesuvio il codice NUTS ITF33.
+CIG BE0764C4D8 - CUP E51F22011310005
+0. DENOMINAZIONE, INDIRIZZI E PUNTI DI CONTATTO
+1. PIATTAFORMA
+1.1 LA PIATTAFORMA DI APPROVVIGIONAMENTO DIGITALE (PAD)
+L’utilizzo della PAD comporta l’accettazione tacita ed incondizionata di tutti i termini, le condizioni di utilizzo e le avvertenze
+contenute nei documenti di gara, in particolare, del Regolamento UE n. 910/2014 (di seguito Regolamento eIDAS - electronic
+IDentification Authentication and Signature), del decreto legislativo n. 82/2005 recante Codice dell’amministrazione digitale
+(CAD) e delle Linee guida dell’AGID, nonché di quanto portato a conoscenza degli utenti tramite le comunicazioni sulla PAD.
+L’utilizzo della PAD avviene nel rispetto dei principi di autoresponsabilità e di diligenza professionale, secondo quanto previsto
+dall’articolo 1176, comma 2, del Codice civile.
+La stazione appaltante non assume alcuna responsabilità per perdita di documenti e dati, danneggiamento di file e documenti,
+ritardi nell’inserimento di dati, documenti e/o nella presentazione della domanda, malfunzionamento, danni, pregiudizi derivanti
+all’operatore economico, da:
+- difetti di funzionamento delle apparecchiature e dei sistemi di collegamento e programmi impiegati dal singolo operatore
+economico per il collegamento alla PAD;
+- utilizzo della PAD da parte dell’operatore economico in maniera non conforme al Disciplinare e a quanto previsto nel
+documento denominato Allegato NT - “NORME TECNICHE DI FUNZIONAMENTO DEL SISTEMA DI E-PROCUREMENT”
+presente all’indirizzo https://piattaforma.asmecomm.it/norme_tecniche.php
+COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+STAZIONE APPALTANTE QUALIFICATA: COMUNE DI ALBANELLA
+Tel. +39.0828-781126
+Indirizzo PEC: comunealbanella.saq@asmepec.it
+Indirizzo Internet: https://comune.albanella.sa.it/
+R.U.P. ai sensi dell’art. 15 comma 9 e art. 62 comma 13 del D.Lgs 36/2023: ing. [nome]
+STAZIONE APALTANTE DELEGANTE: ENTE PARCO NAZIONALE DEL VESUVIO
+Sito Internet: https://www.parconazionaledelvesuvio.it/
+R.U.P. – Responsabile Unico del Progetto ai sensi dell’art. 15 comma 1 del D.Lgs 36/2023: [nome]
+Indirizzo PEC: epnv@pec.it
+Indirizzo mail: [email]
+Ulteriori informazioni sono disponibili presso i punti di contatto sopra indicati.
+La documentazione di gara è disponibile presso i punti di contatto sopra indicati
+N.B.: Si precisa che l’indirizzo piattaforma@asmepec.it non è abilitato alla ricezione delle pec, pertanto per qualsiasi
+comunicazione fare riferimento all’indirizzo sopraindicatoCOMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 4 a 34
+Asmel Consortile S.c.a r.l dispone ed è gestore della piattaforma (PAD) ASMECOMM (rinvenibile al seguente link di collegamento:
+https://piattaforma.asmecomm.it/) presente nel Registro piattaforme certificate di ANAC.
+In caso di mancato funzionamento della PAD o di malfunzionamento della stessa, non dovuti alle predette circostanze, che
+impediscono la corretta presentazione delle offerte, al fine di assicurare la massima partecipazione, la stazione appaltante valuta
+la necessità di disporre la sospensione del termine per la presentazione delle offerte per il periodo di tempo strettamente
+necessario a ripristinare il normale funzionamento e la proroga dello stesso per una durata proporzionale alla durata del mancato
+o non corretto funzionamento, tenuto conto della gravità dello stesso e del momento in cui si verifica. La proroga o la riapertura
+del termine di scadenza di presentazione delle offerte limitata ad un periodo massimo di 48 ore dalla data di scadenza indicata
+nel bando è resa nota sulla PAD e sul sito internet della stazione appaltante https://www.parconazionaledelvesuvio.it/
+unitamente all’indicazione della durata e dei motivi del malfunzionamento. In tali casi, non è richiesta la pubblicazione di una
+rettifica al bando di gara ai sensi dell’articolo 27 del codice, né la riedizione della procedura.
+Nel caso in cui la proroga dei termini per la presentazione delle offerte abbia una durata superiore, la stazione appaltante rettifica
+il bando di gara con indicazione della nuova scadenza.
+Nei soli casi in cui la sospensione o la proroga dei termini non siano considerati idonei a garantire la par condicio dei partecipanti
+e/o la segretezza delle offerte, la stazione appaltante procede alla riedizione della procedura.
+La stazione appaltante si riserva di agire in tal modo anche quando, esclusa la negligenza dell’operatore economico, non sia
+possibile accertare la causa del mancato funzionamento o del malfunzionamento.
+Le attività e le operazioni effettuate nell'ambito della PAD sono registrate e attribuite all’operatore economico e si intendono
+compiute nell’ora e nel giorno risultanti dalle registrazioni di sistema.
+Il sistema operativo della PAD è sincronizzato sulla scala di tempo nazionale di cui al decreto del Ministro dell'industria, del
+commercio e dell'artigianato 30 novembre 1993, n. 591, tramite protocollo NTP o standard superiore.
+L’utilizzo e il funzionamento della PAD avvengono in conformità a quanto riportato nel documento Allegato NT - “NORME
+TECNICHE DI FUNZIONAMENTO DEL SISTEMA DI E-PROCUREMENT” che costituisce parte integrante del presente disciplinare.
+L’acquisto, l’installazione e la configurazione dell’hardware, del software, dei certificati digitali di firma, della casella di PEC o
+comunque di un indirizzo di servizio elettronico di recapito certificato qualificato, nonché dei collegamenti per l’accesso alla rete
+Internet, restano a esclusivo carico dell’operatore economico.
+La PAD è accessibile in qualsiasi orario dalla data di pubblicazione del bando alla data di scadenza del termine di presentazione
+delle offerte.
+o AVVERTENZE:
+Gli Operatori Economici concorrenti che partecipano alla presente procedura telematica, esonerano espressamente l’Azienda, il
+Gestore del Sistema e i loro dipendenti e collaboratori da ogni responsabilità relativa a qualsiasi malfunzionamento o difetto
+relativo ai servizi di connettività necessari a raggiungere il sistema attraverso la rete pubblica di telecomunicazioni.
+Gli Operatori Economici concorrenti si impegnano, anche nei confronti dei propri dipendenti, ad adottare tutte le misure tecniche
+ed organizzative necessarie ad assicurare la riservatezza e la protezione degli strumenti informatici (Email e password) assegnati.
+L’email e la password necessarie per l’accesso al sistema e alla partecipazione alla gara sono personali. Gli Operatori concorrenti
+sono tenuti a conservarli con la massima diligenza e a mantenerli segreti, a non divulgarli o comunque a cederli a terzi e a
+utilizzarli sotto la propria esclusiva responsabilità nel rispetto dei principi di correttezza e buona fede, in modo da non recare
+pregiudizio al sistema e in generale ai terzi.
+Gli Operatori Economici concorrenti si impegnano a tenere indenne l’Azienda e il Gestore del Sistema, risarcendo qualunque
+pregiudizio, danno, costo e onere di qualsiasi natura, ivi comprese eventuali spese legali che dovessero essere sopportate dagli
+stessi a causa di violazioni delle presenti regole e di un utilizzo scorretto o improprio del sistema.
+Il Gestore del Sistema e l’Azienda non possono essere in alcun caso ritenuti responsabili per qualunque genere di danno diretto
+o indiretto subito dai concorrenti o da terzi a causa o comunque in connessione con l’accesso, l’utilizzo o il mancato
+funzionamento del sistema, dei suoi servizi e delle apposite procedure di firma digitale.
+Tutti i soggetti abilitati sono tenuti a rispettare le norme legislative, regolamentari e contrattuali in tema di conservazione e
+utilizzo dello strumento di firma digitale e ogni istruzione impartita in materia dal Certificatore che ha rilasciato le dotazioni
+software; esonerano altresì espressamente l’Azienda e il Gestore del sistema da qualsiasi responsabilità per conseguenze
+pregiudizievoli di qualsiasi natura o per danni diretti o indiretti arrecati ad essi o a terzi dall’utilizzo degli strumenti in parola.
+Il mancato e non corretto utilizzo degli appositi strumenti informatici di volta in volta richiesti nel corso della procedura
+costituisce una violazione delle presenti regole, che può comportare la sospensione o la revoca dell’abilitazione, oltre al
+risarcimento dei danni eventualmente provocati.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 5 a 34
+1.2 DOTAZIONI TECNICHE
+Ai fini della partecipazione alla presente procedura, ogni operatore economico deve dotarsi, a propria cura, spesa e
+responsabilità della strumentazione tecnica ed informatica conforme a quella indicata nel presente disciplinare e nel documento
+Allegato NT - “NORME TECNICHE DI FUNZIONAMENTO DEL SISTEMA DI E-PROCUREMENT” presente all’indirizzo
+https://piattaforma.asmecomm.it/norme_tecniche.php, che disciplina il funzionamento e l’utilizzo della Piattaforma.
+In ogni caso è indispensabile:
+a) disporre almeno di un personal computer conforme agli standard aggiornati di mercato, con connessione internet e dotato
+di un comune browser idoneo ad operare in modo corretto sulla PAD;
+b) disporre di una identità digitale SPID (Sistema Pubblico di Identità Digitale) o di altri mezzi di identificazione elettronica (CIE
+e CNS) di cui all’articolo 64 del Codice dell'Amministrazione Digitale (decreto legislativo 7 marzo 2005, n. 82 e successive
+modificazioni), nonché di mezzi di identificazione elettronica per il riconoscimento reciproco transfrontaliero ai sensi del
+Regolamento eIDAS; in caso di operatore economico extra-UE, disporre di un’identità digitale compatibile con il framework
+di autenticazione stabilito dalla PAD di riferimento e caratterizzata da un Level of Assurance (LoA) pari o superiore a 3, in
+conformità allo standard ISO/IEC 29115 (e relative evoluzioni).
+c) avere un domicilio digitale presente negli indici di cui agli articoli 6-bis e 6-ter del decreto legislativo 7 marzo 2005, n. 82 o,
+per l’operatore economico transfrontaliero, un indirizzo di servizio elettronico di recapito certificato qualificato ai sensi del
+Regolamento eIDAS;
+d) avere da parte del legale rappresentante dell’operatore economico (o da persona munita di idonei poteri di firma) un
+certificato di firma digitale, in corso di validità, rilasciato da:
+- un organismo incluso nell’elenco pubblico dei certificatori tenuto dall’Agenzia per l’Italia Digitale (previsto dall’articolo 29
+del decreto legislativo n. 82/05);
+- un certificatore operante in base a una licenza o autorizzazione rilasciata da uno Stato membro dell’Unione europea e in
+possesso dei requisiti previsti dal Regolamento n. 910/14;
+- un certificatore stabilito in uno Stato non facente parte dell’Unione europea quando ricorre una delle seguenti condizioni:
+i. il certificatore possiede i requisiti previsti dal Regolamento n. 910/14 ed è qualificato in uno stato membro;
+ii. il certificato qualificato è garantito da un certificatore stabilito nell’Unione Europea, in possesso dei requisiti di cui al
+regolamento n. 9100/14;
+iii. il certificato qualificato, o il certificatore, è riconosciuto in forza di un accordo bilaterale o multilaterale tra l’Unione
+Europea e paesi terzi o organizzazioni internazionali.
+1.3 IDENTIFICAZIONE
+Per poter presentare offerta è necessario accedere alla PAD ASMECOMM https://piattaforma.asmecomm.it/.
+L’accesso è gratuito ed è consentito a seguito dell’identificazione dell’operatore economico.
+L’identificazione avviene o mediante identità digitale SPID, o mediante carta d’identità elettronica (CIE) oppure carta nazionale
+dei servizi (CNS), secondo quanto previsto dal Codice dell'Amministrazione Digitale (decreto legislativo 7 marzo 2005, n. 82 e
+successive modificazioni), o attraverso gli altri mezzi di identificazione elettronica per il riconoscimento reciproco
+transfrontaliero ai sensi del Regolamento eIDAS. In caso di operatore economico extra-UE, l’identificazione avviene attraverso
+una identità digitale compatibile con il framework di autenticazione stabilito dalla PAD di riferimento e caratterizzata da un Level
+of Assurance (LoA) pari o superiore a 3, in conformità allo standard ISO/IEC 29115 (e relative evoluzioni).
+Una volta completata la procedura di identificazione, ad ogni operatore economico identificato viene attribuito un profilo da
+utilizzare nella procedura di gara.
+Eventuali richieste di assistenza di tipo informatico riguardanti l’identificazione e l’accesso alla PAD devono essere effettuate
+attraverso il Modulo Assistenza accessibile direttamente dalla PAD oppure contattando il numero 02-40031280 Attivo dal Lunedì
+al Venerdì dalle 09:00 alle 17:30.
+2. DOCUMENTAZIONE DI GARA, CHIARIMENTI E COMUNICAZIONI
+2.1 DOCUMENTI DI GARA
+La documentazione di gara comprende:
+▪ Bando di gara;
+▪ Disciplinare di gara;COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 6 a 34
+▪ Capitolato Tecnico;
+▪ Capitolato Prestazionale;
+▪ Schema di contratto;
+▪ Allegato A - Domanda di partecipazione;
+▪ istruzioni operative per accedere alla PAD e regole tecniche per l’utilizzo della stessa Allegato NT - “NORME
+TECNICHE DI FUNZIONAMENTO DEL SISTEMA DI E-PROCUREMENT” presente all’indirizzo
+https://piattaforma.asmecomm.it/norme_tecniche.php
+La documentazione di gara è accessibile gratuitamente, sul sito istituzionale della stazione appaltante beneficiaria, nella sezione
+“Amministrazione trasparente”, al seguente link: https://www.parconazionaledelvesuvio.it/, sul sito istituzione della Centrale
+Unica di Committenza Qualificata al seguente link https://albanella.halleyweb.it/zf/index.php/trasparenza/index/index e sulla
+PAD ASMECOMM, nella sezione “Procedure di gara” al seguente link: https://piattaforma.asmecomm.it/index.php
+2.2 CHIARIMENTI
+É possibile ottenere chiarimenti sulla presente procedura mediante la proposizione di quesiti scritti da inoltrare entro la data
+indicata nel TIMING DI GARA e prima della scadenza del termine fissato per la presentazione delle offerte attraverso la sezione
+della PAD riservata alle richieste di chiarimenti alla procedura “SEZIONE CHIARIMENTI”, previa registrazione alla PAD stessa al
+link https://piattaforma.asmecomm.it/.
+Le richieste di chiarimenti e le relative risposte sono formulate esclusivamente in lingua italiana.
+Le risposte alle richieste di chiarimenti presentate in tempo utile sono fornite in formato elettronico almeno 6 giorni prima della
+scadenza del termine fissato per la presentazione delle offerte, mediante pubblicazione delle richieste in forma anonima e delle
+relative risposte sulla PAD https://piattaforma.asmecomm.it/ - “SEZIONE CHIARIMENTI”. Si invitano i concorrenti a visionare
+costantemente tale sezione della PAD.
+NON SARANNO FORNITE RISPOSTE ALLE RICHIESTE PRESENTATE CON MODALITÀ DIVERSE DA QUELLE SOPRA INDICATE.
+2.3 COMUNICAZIONI
+Tutte le comunicazioni e gli scambi di informazioni tra stazione appaltante e operatori economici sono eseguiti in conformità con
+quanto disposto dal decreto legislativo n. 82/05, tramite la PAD e, per quanto non previsto dalle stessa piattaforma, mediante
+utilizzo del domicilio digitale estratto da uno degli indici di cui agli articoli 6-bis, 6-ter, 6-quater, del decreto legislativo n. 82/05
+o, per gli operatori economici transfrontalieri, attraverso un indirizzo di servizio elettronico di recapito certificato qualificato ai
+sensi del Regolamento eIDAS.
+In caso di malfunzionamento della PAD, la stazione appaltante provvederà all’invio di qualsiasi comunicazione al domicilio
+digitale presente negli indici di cui ai richiamati articoli 6-bis,6-ter, 6-quater del decreto legislativo n. 82/05.
+➢ In caso di raggruppamenti temporanei, GEIE, aggregazioni di rete o consorzi ordinari, anche se non ancora costituiti
+formalmente, gli operatori economici raggruppati, aggregati o consorziati eleggono domicilio digitale presso il
+mandatario/capofila al fine della ricezione delle comunicazioni relative alla presente procedura.
+➢ In caso di consorzi di cui all’art. 65 lett. b), c), d) del Codice, la comunicazione recapitata nei modi sopra indicati al consorzio
+si intende validamente resa a tutte le consorziate.
+➢ In caso di avvalimento, la comunicazione recapitata all’offerente nei modi sopra indicati si intende validamente resa a tutti
+gli operatori economici ausiliari.
+NB: Si precisa che l’indirizzo piattaforma@asmepec.it non è abilitato alla ricezione delle PEC, pertanto non saranno prese in
+considerazione eventuali comunicazioni trasmesse a questo indirizzo.
+NB: I concorrenti che intendono partecipare alla presente procedura, per ricevere eventuali comunicazioni e/o avvisi tramite
+PEC, quando la stessa risulta essere IN CORSO (prima del termine ricezione offerte), potrà salvare la procedura in bozza cliccando
+sul tasto “PARTECIPA” e poi sul tasto “SALVA IN BOZZA PER RICEVERE EVENTUALI COMUNICAZIONI”.
+È onere esclusivo dell’operatore economico prenderne visione.
+IMPORTANTE: La Stazione Appaltante utilizzerà la PAD per tutte le comunicazioni da effettuare ai partecipanti alla procedura di
+gara, anche a seguito della scadenza del termine di presentazione delle offerte.
+La Piattaforma invia automaticamente agli operatori economici una segnalazione di avviso.
+3. OGGETTO DELL’APPALTO, IMPORTO E SUDDIVISIONE IN LOTTI
+L’appalto ha per oggetto la progettazione, fornitura, manutenzione e gestione della piattaforma informatica adibita allaCOMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 7 a 34
+bigliettazione dei servizi turistici del Parco Nazionale del Vesuvio. Si rimanda al Capitolato Prestazionale ed al Capitolato Tecnico
+per la descrizione dettagliata del servizio.
+Ai sensi dell'art. 58 del D. Lgs. 36/2023, tenuto conto delle caratteristiche dell'affidamento, si ritiene di non procedere alla
+suddivisione dell'appalto in lotti funzionali o prestazionali e di affidare unitariamente le attività di progettazione, fornitura,
+manutenzione e gestione della piattaforma informatica destinata alla bigliettazione dei servizi turistici del Parco Nazionale del
+Vesuvio. La scelta del lotto unico è motivata dalla stretta interdipendenza tecnica, funzionale e organizzativa delle prestazioni
+oggetto dell'affidamento, che costituiscono componenti di un servizio unitario e integrato. La progettazione e configurazione
+della piattaforma determinano infatti l'architettura tecnologica, i flussi applicativi, le modalità di gestione delle transazioni e
+delle prenotazioni, le integrazioni con eventuali sistemi esterni, nonché le successive modalità di manutenzione, assistenza ed
+esercizio della soluzione. La separazione di tali attività tra operatori economici diversi comporterebbe la necessità di coordinare
+una pluralità di soggetti responsabili di componenti tra loro strettamente connesse, con conseguente rischio di disallineamenti
+tecnici, difficoltà nell'individuazione delle responsabilità in caso di malfunzionamenti, incremento dei tempi di intervento e
+possibili discontinuità nell'erogazione del servizio.
+Tale esigenza assume particolare rilievo in considerazione della funzione svolta dalla piattaforma, destinata a supportare la
+bigliettazione e l'accesso ai servizi turistici del Parco Nazionale del Vesuvio, per i quali devono essere assicurate continuità
+operativa, affidabilità, sicurezza, tempestività degli interventi manutentivi e corretta gestione dei flussi informativi e delle
+transazioni.
+L'affidamento unitario consente, inoltre, di individuare un unico soggetto responsabile dell'intero ciclo di vita della piattaforma,
+dalla progettazione e messa in esercizio alla manutenzione e gestione operativa, assicurando una chiara imputazione delle
+responsabilità, livelli di servizio omogenei e un presidio unitario delle problematiche tecniche e gestionali. La suddivisione in lotti
+– ad esempio distinguendo la progettazione e fornitura della piattaforma dalla relativa manutenzione e gestione –
+determinerebbe invece significative interdipendenze contrattuali e tecniche tra gli affidatari, con il rischio di sovrapposizioni o
+lacune nelle rispettive responsabilità e con la necessità per la Stazione appaltante di svolgere una rilevante attività di
+coordinamento e integrazione tra operatori.
+La scelta del lotto unico risulta pertanto funzionale alle specifiche caratteristiche dell'affidamento e alla necessità di garantire
+l'unitarietà tecnologica e gestionale del servizio, senza essere finalizzata a restringere la concorrenza. La partecipazione alla
+procedura resta aperta agli operatori economici in possesso dei requisiti proporzionati all'oggetto e al valore dell'affidamento,
+anche nelle forme aggregate previste dal D.Lgs. 36/2023.
+Per tali ragioni, la Stazione appaltante ritiene che la suddivisione in lotti non risulti funzionalmente adeguata alle caratteristiche
+dell'appalto e che l'affidamento mediante un unico lotto consenta di assicurare in maniera più efficace l'integrazione delle
+prestazioni, la continuità del servizio, l'unicità della responsabilità contrattuale e il conseguimento del risultato dell'affidamento.
+Tabella 1
+n. Descrizione beni e dei servizi CPV ATECO P (principale)
+S (secondaria) Importo
+1 Servizi di fornitura di software 72268000-1
+62
+P € 400.000,00
+2
+Servizi di manutenzione, riparazione e
+gestione di software 72267000-4 S € 160.000,00
+A) Importo a base di gara € 560.000,00
+B) Costi per la sicurezza da interferenze non soggetti a ribasso € 0,00
+ A) + B) Importo complessivo € 560.000,00
+L’importo dei costi della sicurezza da interferenze è pari a € 0,00 poiché in considerazione della natura intellettuale delle
+prestazioni oggetto dell'affidamento non si ravvisano rischi da interferenza connessi all'esecuzione del contratto.
+Le attività oggetto dell'affidamento sono infatti caratterizzate dal prevalente apporto professionale e specialistico del personale
+impiegato e non comportano lo svolgimento di attività operative o esecutive tali da determinare rischi interferenziali nei luoghi
+di lavoro della Stazione Appaltante.
+Pertanto, ai sensi dell'art. 26, comma 3-bis, del D.Lgs. 9 aprile 2008, n. 81, trattandosi di servizi di natura intellettuale, non sussisteCOMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 8 a 34
+l'obbligo di elaborazione del Documento Unico di Valutazione dei Rischi da Interferenze (DUVRI).
+L’importo complessivo è al netto di Iva.
+L’appalto è finanziato con i fondi del Parco Nazionale del Vesuvio
+3.1 DURATA
+La durata dell’appalto (escluse le eventuali opzioni) è di 4 (quattro) anni, decorrenti dall’avvio operativo del servizio.
+In casi eccezionali, il contratto in corso di esecuzione può essere prorogato per il tempo strettamente necessario alla
+conclusione della procedura di individuazione del nuovo contraente se si verificano le condizioni indicate all’articolo 120,
+comma 11, del Codice. In tal caso il contraente è tenuto all’esecuzione delle prestazioni oggetto del contratto agli stessi
+prezzi, patti e condizioni previsti nel contratto.
+La progettazione della piattaforma è effettuata entro 6 (sei) mesi, decorrenti dalla data di decorrenza del contratto o
+eventuale verbale di consegna anticipata del servizio.
+La realizzazione operativa della piattaforma comprensiva di esame di conformità è effettuata 9(nove) mesi, dalla data di
+approvazione della progettazione da parte dell’Ente Parco.
+3.2 REVISIONE PREZZI
+Qualora nel corso di esecuzione del contratto, al verificarsi di particolari condizioni di natura oggettiva, si determina una
+variazione, in aumento o in diminuzione, del costo del servizio superiore al cinque per cento dell’importo complessivo, i prezzi
+sono aggiornati automaticamente, nella misura dell’ottanta per cento del valore eccedente la variazione del 5 per cento
+applicata alle prestazioni da eseguire. Ai fini della determinazione della variazione dei costi e dei prezzi si utilizzano i seguenti
+indici elaborati d ISTAT: per le forniture l’indice nazionale per l’intera collettività NIC; per i servizi l’indice delle retribuzioni
+contrattuali orarie IRC.
+Al verificarsi delle particolari condizioni di natura oggettiva indicate al primo capoverso, si applica la revisione dei prezzi anche
+ai contratti di subappalto e ai subcontratti comunicati alla stazione appaltante.
+3.3 MODIFICA DEL CONTRATTO IN FASE DI ESECUZIONE
+Opzione di proroga del contratto: la stazione appaltante si riserva di prorogare il contratto per la gestione e manutenzione
+per una durata massima pari a 4 (quattro) anni ai prezzi, patti e condizioni stabiliti nel contratto. L’esercizio di tale facoltà è
+comunicato all’appaltatore almeno 15 (quindici) prima della scadenza del contratto.
+Variazione fino a concorrenza del quinto dell’importo del contratto: qualora in corso di esecuzione si renda necessario un
+aumento o una diminuzione delle prestazioni fino alla concorrenza del quinto dell'importo del contratto, la stazione
+appaltante può imporre all'appaltatore l'esecuzione alle condizioni originariamente previste. In tal caso l'appaltatore non può
+fare valere il diritto alla risoluzione del contratto.
+Tabella 2
+Importo complessivo (A+B) € 560.000,00
+Importo per l’opzione di proroga contrattuale € 160.000,00
+Importo massimo del quinto d’obbligo, in caso di variazioni in aumento € 144.000,00
+Valore globale stimato € 864.000,00
+4. SOGGETTI AMMESSI IN FORMA SINGOLA E ASSOCIATA E CONDIZIONI DI PARTECIPAZIONE
+Gli operatori economici possono partecipare alla presente gara in forma singola o associata.
+N.B. Relativamente all'operatore costituito in R.T.I., al/i lotto/i dovrà poi essere associato, ad opera della ditta mandataria,
+l'eventuale RTI/Consorzio con cui l'operatore economico intende partecipare, utilizzando la funzione “Aggiungi partecipante
+al raggruppamento” e salvare.
+I concorrenti che intendono presentare un'offerta in R.T.I. o con l'impegno di costituire un R.T.I., ovvero in Consorzi, entro il
+termine previsto dal TIMING DI GARA, devono definire a sistema tale modalità di partecipazione.
+Ai soggetti costituiti in forma associata si applicano le disposizioni di cui agli articoli 67 e 68 del Codice.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 9 a 34
+I consorzi di cui agli articoli 65, comma 2, lett. d) del Codice che intendono eseguire le prestazioni tramite le proprie
+consorziate sono tenuti ad indicare in sede di offerta per quali consorziati il consorzio concorre.
+I consorzi di cui agli articoli 65, comma 2, lett. b) e c) del Codice sono tenuti ad indicare in sede di offerta per quali consorziati
+il consorzio concorre.
+Quando la consorziata designata è, a sua volta, un consorzio di cui all'articolo 65, comma 2, lettere b) e c), è tenuto anch'esso
+a indicare, in sede di offerta, le consorziate per le quali concorre.
+È fatto divieto di partecipare a più di un consorzio stabile.
+Il concorrente che partecipa alla gara in una delle forme di seguito indicate è escluso nel caso in cui la stazione appaltante
+accerti la sussistenza di rilevanti indizi tali da far ritenere che le offerte degli operatori economici siano imputabili ad un unico
+centro decisionale a cagione di accordi intercorsi con altri operatori economici partecipanti alla stessa gara:
+❖ partecipazione in più di un raggruppamento temporaneo o consorzio ordinario di concorrenti o aggregazione di operatori
+economici aderenti al contratto di rete (nel prosieguo, aggregazione di retisti);
+❖ partecipazione sia in raggruppamento o consorzio ordinario di concorrenti sia in forma individuale;
+❖ partecipazione sia in aggregazione di retisti sia in forma individuale. Tale esclusione non si applica alle retiste non
+partecipanti all’aggregazione, le quali possono presentare offerta, per la medesima gara in forma singola o associata;
+❖ partecipazione di un consorzio di cui all’articolo 65, comma 2, lett. b), c) e d) del Codice che ha designato una consorziata
+esecutrice la quale, a sua volta, partecipa in una qualsiasi altra forma.
+Nel caso venga accertato quanto sopra, si provvede ad informare gli operatori economici coinvolti i quali possono, entro 5
+(cinque) giorni, dimostrare che la circostanza non ha influito sulla gara, né è idonea a incidere sulla capacità di rispettare gli
+obblighi contrattuali.
+Le aggregazioni di retisti di cui all’articolo 65, comma 2, lettera g) del Codice, rispettano la disciplina prevista per i
+raggruppamenti temporanei in quanto compatibile. In particolare:
+a) nel caso in cui la rete sia dotata di organo comune con potere di rappresentanza e soggettività giuridica (cd. Rete –
+soggetto), l’aggregazione di retisti partecipa a mezzo dell’organo comune, che assume il ruolo del mandatario, qualora in
+possesso dei relativi requisiti. L’organo comune può indicare anche solo alcuni tra i retisti per la partecipazione alla gara ma
+deve obbligatoriamente far parte di questi;
+b) nel caso in cui la rete sia dotata di organo comune con potere di rappresentanza ma priva di soggettività giuridica (cd.
+Rete – contratto), l’aggregazione di retisti partecipa a mezzo dell’organo comune, che assume il ruolo del mandatario, qualora
+in possesso dei requisiti previsti per la mandataria e qualora il contratto di rete rechi mandato allo stesso a presentare
+domanda di partecipazione o offerta per determinate tipologie di procedure di gara. L’organo comune può indicare anche
+solo alcuni tra i retisti per la partecipazione alla gara ma deve obbligatoriamente far parte di questi;
+c) nel caso in cui la rete sia dotata di organo comune privo di potere di rappresentanza ovvero sia sprovvista di organo
+comune, oppure se l’organo comune è privo dei requisiti di qualificazione, l’aggregazione di retisti partecipa nella forma del
+raggruppamento costituito o costituendo, con applicazione integrale delle relative regole.
+Per tutte le tipologie di rete, la partecipazione congiunta alle gare deve risultare individuata nel contratto di rete come uno
+degli scopi strategici inclusi nel programma comune, mentre la durata dello stesso dovrà essere commisurata ai tempi di
+realizzazione dell’appalto.
+Ad un raggruppamento temporaneo può partecipare anche un consorzio di cui all’articolo 65, comma 2, lettera b), c), d).
+L’impresa in concordato preventivo può concorrere anche riunita in raggruppamento temporaneo di imprese e sempre che
+le altre imprese aderenti al raggruppamento temporaneo di imprese non siano assoggettate ad una procedura concorsuale.
+5. REQUISITI DI ORDINE GENERALE E ALTRE CAUSE DI ESCLUSIONE
+I concorrenti devono essere in possesso, a pena di esclusione, dei requisiti di ordine generale previsti dal Codice nonché degli
+ulteriori requisiti indicati nel presente paragrafo.
+La stazione appaltante verifica il possesso dei requisiti di ordine generale accedendo al fascicolo virtuale dell’operatore
+economico (di seguito: FVOE), fatto salvo quanto previsto nel paragrafo 25.
+Nella domanda di partecipazione, gli operatori economici acconsentono al trattamento dei dati tramite il FVOE, nel rispetto
+di quanto previsto dal codice in materia di protezione dei dati personali, di cui al decreto legislativo 30 giugno 2003, n.196.
+Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica. La sussistenza delle circostanze di cui
+all’articolo 95 del Codice è accertata previo contraddittorio con l’operatore economico.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 10 a 34
+In caso di partecipazione dei soggetti di cui all’articolo 65, comma 2, lettera e), f) g) e h) del Codice, i requisiti di cui al presente
+paragrafo sono posseduti da ciascun componente del raggruppamento/consorzio/GEIE anche da costituire, nonché dal GEIE
+medesimo, e da ciascun componente dell’aggregazione di rete che partecipa alla gara nonché dall’organo comune nel caso
+in cui questi abbia soggettività giuridica.
+In caso di partecipazione di consorzi di cui all’articolo 65, comma 2, lettere b) e c) e d) del Codice, i requisiti di cui al presente
+paragrafo sono posseduti dal consorzio, dalle consorziate indicate quali esecutrici e dalle consorziate che prestano i requisiti.
+Self cleaning
+Un operatore economico che si trovi in una delle situazioni di cui agli articoli 94 e 95 del Codice, ad eccezione delle irregolarità
+contributive e fiscali definitivamente e non definitivamente accertate, può fornire prova di aver adottato misure (c.d. self
+cleaning) sufficienti a dimostrare la sua affidabilità.
+Se la causa di esclusione si è verificata prima della presentazione dell’offerta, l’operatore economico indica nel DGUE la causa
+ostativa e, alternativamente:
+- descrive le misure adottate ai sensi dell’articolo 96, comma 6 del Codice;
+- motiva l’impossibilità ad adottare dette misure e si impegna a provvedere successivamente. L’adozione delle misure
+è comunicata alla stazione appaltante.
+Se la causa di esclusione si è verificata successivamente alla presentazione dell’offerta, l’operatore economico adotta le
+misure di cui al comma 6 dell’articolo 96 del Codice dandone comunicazione alla stazione appaltante.
+Sono considerate misure sufficienti il risarcimento o l’impegno a risarcire qualunque danno causato dal reato o dall’illecito,
+la dimostrazione di aver chiarito i fatti e le circostanze in modo globale collaborando attivamente con le autorità investigative
+e di aver adottato provvedimenti concreti, di carattere tecnico, organizzativo o relativi al personale idonei a prevenire ulteriori
+reati o illeciti.
+Se le misure adottate sono ritenute sufficienti e tempestive, l’operatore economico non è escluso. Se dette misure sono
+ritenute insufficienti e intempestive, la stazione appaltante ne comunica le ragioni all’operatore economico.
+Non può avvalersi del self-cleaning l’operatore economico escluso con sentenza definitiva dalla partecipazione alle procedure
+di affidamento, nel corso del periodo di esclusione derivante da tale sentenza.
+Nel caso in cui un raggruppamento/consorzio abbia estromesso o sostituito un partecipante/esecutrice/consorziata, avente
+i requisiti di cui i consorzi si avvalgono, interessato da una clausola di esclusione di cui agli articoli 94 e 95 del Codice, si
+valutano le misure adottate ai sensi dell’articolo 97 del Codice al fine di decidere sull’esclusione.
+Altre cause di esclusione
+• Sono esclusi gli operatori economici che abbiano affidato incarichi in violazione dell’articolo 53, comma 16-ter, del decreto
+legislativo del 2001 n. 165 a soggetti che hanno esercitato, in qualità di dipendenti, poteri autoritativi o negoziali presso
+l’amministrazione affidante negli ultimi tre anni.
+6. REQUISITI DI ORDINE SPECIALE E MEZZI DI PROVA
+I concorrenti devono possedere, a pena di esclusione, i requisiti previsti nei commi seguenti.
+La stazione appaltante verifica il possesso dei requisiti di ordine speciale accedendo al fascicolo virtuale dell’operatore
+economico (FVOE), fatto salvo quanto previsto nel paragrafo 23.
+L’operatore economico è tenuto ad inserire nel FVOE i dati e le informazioni richiesti per la comprova del requisito, qualora
+questi non siano già presenti nel fascicolo o non siano già in possesso della stazione appaltante e non possano essere acquisiti
+d’ufficio da quest’ultima.
+6.1 REQUISITI DI IDONEITÀ PROFESSIONALE
+a) Iscrizione nel Registro delle Imprese oppure nell’Albo delle Imprese artigiane per attività pertinenti con quelle oggetto
+della presente procedura di gara.
+Per l’operatore economico di altro Stato membro, non residente in Italia: iscrizione in uno dei registri professionali o
+commerciali degli altri Stati membri di cui all’allegato II.11 del Codice;
+Ai fini della comprova, l’iscrizione nel Registro è acquisita d’ufficio dalla stazione appaltante tramite il FVOE. Gli operatori
+stabiliti in altri Stati membri caricano nel fascicolo virtuale la dichiarazione, resa ai sensi del decreto del Presidente della
+Repubblica del 28 dicembre 2000, n. 445, di iscrizione in uno dei registri professionali o commerciali di cui all'allegato II.11,
+nonché i dati e le informazioni utili alla comprova del requisito, se disponibili.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 11 a 34
+6.2 REQUISITI DI CAPACITÀ ECONOMICA E FINANZIARIA
+a) Fatturato globale maturato nei migliori tre anni degli ultimi cinque precedenti a quello in cui è stata pubblicata la gara
+almeno pari € 900.000,00 IVA esclusa.
+La comprova del requisito è fornita mediante uno dei seguenti documenti:
+- per le società di capitali mediante bilanci, o estratti di essi, approvati alla data di scadenza del termine per la presentazione
+delle offerte corredati della nota integrativa;
+- per gli operatori economici costituiti in forma d’impresa individuale ovvero di società di persone mediante copia del
+Modello Unico o la Dichiarazione IVA;
+- dichiarazione resa, ai sensi e per gli effetti dell’articolo 47 del decreto del Presidente della Repubblica n. 445/2000, dal
+soggetto o organo preposto al controllo contabile della società ove presente (sia esso il Collegio sindacale, il revisore
+contabile o la società di revisione), attestante la misura (importo) del fatturato dichiarato in sede di partecipazione.
+Per le imprese che abbiano iniziato l’attività da meno di tra anni, il requisito di fatturato è rapportato al periodo di attività
+effettivamente svolto.
+6.3 REQUISITI DI CAPACITÀ TECNICA E PROFESSIONALE
+a) Esecuzione negli ultimi dieci anni dalla data di pubblicazione della gara di almeno n. 1 progettazione, realizzazione e
+gestione per un periodo non inferiore a due anni, di una piattaforma informatica in ambito turistico o culturale, sistemi
+di bigliettazione, pianificazione e gestione di itinerari, gestione di tour o servizi analoghi, realizzata per conto della
+pubblica amministrazione o per operatori privati. La piattaforma dovrà prevedere funzionalità di gestione e fruizione dei
+servizi rivolte al pubblico B2C oppure a operatori B2B.
+La comprova del requisito è fornita mediante uno o più dei seguenti documenti:
+- certificati rilasciati dall’amministrazione/ente contraente, con l’indicazione dell’oggetto, dell’importo e del periodo di
+esecuzione;
+- contratti stipulati con le amministrazioni pubbliche, completi di copia delle fatture quietanzate ovvero dei documenti
+bancari attestanti il pagamento delle stesse;
+- attestazioni rilasciate dal committente privato, con l’indicazione dell’oggetto, dell’importo e del periodo di esecuzione;
+- contratti stipulati con privati, completi di copia delle fatture quietanzate ovvero dei documenti bancari attestanti il
+pagamento delle stesse.
+6.4 INDICAZIONI SUI REQUISITI SPECIALI NEI RAGGRUPPAMENTI TEMPORANEI, CONSORZI ORDINARI, AGGREGAZIONI DI
+IMPRESE DI RETE, GEIE
+I soggetti di cui all’articolo 65, comma 2, lettera e), f) g) e h) del Codice devono possedere i requisiti di ordine speciale nei
+termini di seguito indicati.
+Alle aggregazioni di retisti, ai consorzi ordinari ed ai GEIE si applica la disciplina prevista per i raggruppamenti temporanei.
+Requisiti di idoneità professionale
+a) Il requisito relativo all’iscrizione nel Registro delle Imprese oppure nell’Albo delle Imprese artigiane di cui al paragrafo
+6.1. lett. a) deve essere posseduto:
+- da ciascun componente del raggruppamento/consorzio/GEIE anche da costituire, nonché dal GEIE medesimo;
+- da ciascun componente dell’aggregazione di rete nonché dall’organo comune nel caso in cui questi abbia soggettività
+giuridica.
+Requisiti di capacità economico finanziaria
+a) Il requisito relativo al fatturato globale di cui al paragrafo 0. lett. a) deve essere soddisfatto dal raggruppamento
+temporaneo nel complesso.
+Requisiti di capacità tecnico-professionale
+a) Il requisito della fornitura e del servizio analogo di cui al precedente paragrafo 0. lett. a) richiesto in relazione alla
+prestazione di progettazione, realizzazione e gestione per un periodo non inferiore a due anni di una piattaforma
+informatica in ambito turistico o culturale, deve essere posseduto dal raggruppamento nel complesso.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 12 a 34
+Nel caso in cui un raggruppamento abbia estromesso o sostituito un partecipante allo stesso poiché privo di un requisito di
+ordine speciale di cui all’articolo 100 del Codice, si valutano le misure adottate ai sensi dell’articolo 97 del Codice al fine di
+decidere sull’esclusione del raggruppamento.
+6.5 INDICAZIONI SUI REQUISITI SPECIALI NEI CONSORZI DI COOPERATIVE, CONSORZI DI IMPRESE ARTIGIANE, CONSORZI
+STABILI
+Requisiti di idoneità professionale
+a) Il requisito relativo all’iscrizione nel Registro delle Imprese oppure nell’Albo delle Imprese artigiane di cui al paragrafo 6.1.
+lett. a) deve essere posseduto dal consorzio e dalle consorziate indicate come esecutrici.
+Requisiti di capacità economico finanziaria e tecnico-professionale
+I consorzi di cui all’articolo 65, comma 2, lettera b) e c) e d) del Codice, possono partecipare alla procedura di gara, fermo
+restando il disposto degli articoli 94 e 95 e del comma 1 e 3 dell’art. 67 del Codice, utilizzando requisiti propri, ovvero facendo
+valere i mezzi d’opera, le attrezzature e l’organico medio nella disponibilità delle consorziate che li costituiscono, secondo
+quanto previsto dall’allegato II.12 del Codice.
+Nel caso in cui un consorzio abbia estromesso o sostituito una consorziata poiché priva di un requisito di ordine speciale di
+cui all’articolo 100 del Codice, si valutano le misure adottate ai sensi dell’articolo 97 del Codice al fine di decidere
+sull’esclusione.
+7. AVVALIMENTO
+Il concorrente può avvalersi di dotazioni tecniche, risorse umane e strumentali messe a disposizione da uno o più operatori
+economici ausiliari per dimostrare il possesso dei requisiti di ordine speciale di cui al paragrafo 6 e/o per migliorare la propria
+offerta.
+Nel contratto di avvalimento le parti specificano le risorse strumentali e umane che l’impresa ausiliaria mette a disposizione
+del concorrente e indicano se l’avvalimento è finalizzato ad acquisire un requisito di partecipazione o a migliorare l’offerta
+del concorrente, o se serve ad entrambe le finalità.
+Nel caso di avvalimento finalizzato a migliorare l’offerta, l’impresa ausiliata e l’impresa ausiliaria non possono partecipare
+alla stessa gara, pena l’esclusione di entrambi i soggetti, salvo che l’impresa ausiliaria non dimostri, facendo ricorso ad idoneo
+supporto documentale, che non sussistono collegamenti con l‘impresa ausiliata tali da ricondurre entrambe le imprese ad
+uno stesso centro decisionale.
+Il concorrente e l’impresa ausiliaria sono responsabili in solido nei confronti della stazione appaltante in relazione alle
+prestazioni oggetto del contratto.
+Non è consentito l’avvalimento per soddisfare i requisiti di ordine generale e dell’iscrizione alla Camera di commercio.
+L’impresa ausiliaria deve:
+a) possedere i requisiti previsti dall’articolo 5 e dichiararli presentando un proprio DGUE, da compilare nelle parti pertinenti;
+b) possedere i requisiti i di cui all’articolo 6 oggetto di avvalimento e dichiararli nel proprio DGUE, da compilare nelle parti
+pertinenti;
+c) impegnarsi, verso il concorrente che si avvale e verso la stazione appaltante, a mettere a disposizione, per tutta la durata
+dell’appalto, le risorse (riferite a requisiti di partecipazione e/o premiali) oggetto di avvalimento.
+Le dichiarazioni dell’ausiliaria sono allegate alla domanda di partecipazione.
+Il concorrente allega alla domanda di partecipazione il contratto di avvalimento, anche premiale o misto.
+Il contratto di avvalimento, anche premiale e misto, deve essere nativo digitale e firmato digitalmente dalle parti.
+Qualora per l’impresa ausiliaria sussistano motivi di esclusione o laddove essa non soddisfi i requisiti di ordine speciale, il
+concorrente sostituisce l’impresa ausiliaria entro 5 (cinque) giorni decorrenti dal ricevimento della richiesta da parte della
+stazione appaltante. Contestualmente il concorrente produce i documenti richiesti per l’avvalimento.
+Nel caso in cui l’impresa ausiliaria si sia resa responsabile di una falsa dichiarazione sul possesso dei requisiti, la stazione
+appaltante procede a segnalare all’Autorità nazionale anticorruzione il comportamento tenuto dall’impresa ausiliaria per
+consentire le valutazioni di cui all’articolo 96, comma 15, del Codice. L’operatore economico può indicare un’altra impresa
+ausiliaria nel termine di dieci giorni, pena l’esclusione dalla gara. La sostituzione può essere effettuata soltanto nel caso in
+cui non conduca a una modifica sostanziale dell’offerta. Il mancato rispetto del termine assegnato per la sostituzione
+comporta l’esclusione del concorrente.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 13 a 34
+8. SUBAPPALTO
+Il concorrente indica le prestazioni che intende subappaltare o concedere in cottimo. In caso di mancata indicazione il
+subappalto è vietato.
+Non può essere affidata in subappalto l’integrale esecuzione delle prestazioni oggetto del contratto.
+Nella domanda di partecipazione il concorrente si impegna a subappaltare alle piccole e medie imprese una quota non
+inferiore al 20 per cento delle prestazioni che intende subappaltare, oppure una quota inferiore, dandone nel caso adeguata
+motivazione con riferimento all'oggetto, alle caratteristiche delle prestazioni o al mercato di riferimento.
+L’aggiudicatario e il subappaltatore sono responsabili in solido nei confronti della stazione appaltante dell’esecuzione delle
+prestazioni oggetto del contratto di subappalto.
+9. REQUISITI DI PARTECIPAZIONE E/O CONDIZIONI DI ESECUZIONE
+Si rimanda al Capitolato Prestazionale per dettagli di esecuzione del servizio.
+10.GARANZIA PROVVISORIA
+L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari a 2% del valore complessivo dell’appalto e
+precisamente di importo pari ad € 17.280,00 costituita in data certa anteriore al termine di presentazione delle offerte, resa a
+favore della presente stazione appaltante e sottoscritta da un soggetto legittimato a rilasciare la garanzia e ad impegnare il
+concorrente. Si applicano le riduzioni di cui all’articolo 106, comma 8 del Codice.
+La garanzia provvisoria è costituita, a scelta del concorrente sotto forma di cauzione o di fideiussione.
+La cauzione è costituita mediante accredito, con bonifico o con altri strumenti e canali di pagamento elettronici, presso il conto
+IT51I0514240330120571062742 c/o Banca di Credito Popolare di Torre del Greco - Filiale n. 20 San Sebastiano al Vesuvio (NA)
+intestato all’Ente Parco Nazionale del Vesuvio, via Palazzo del Principe c/o Palazzo Mediceo, 80044 – Ottaviano (NA).
+La fideiussione può essere rilasciata:
+- da imprese bancarie o assicurative che rispondono ai requisiti di solvibilità previsti dalle leggi che ne disciplinano le
+rispettive attività;
+- da un intermediario finanziario iscritto nell'albo di cui all'articolo 106 del decreto legislativo 1 settembre 1993, n. 385, che
+svolge in via esclusiva o prevalente attività di rilascio di garanzie, che è sottoposto a revisione contabile da parte di una
+società di revisione iscritta nell'albo previsto dall'articolo 161 del decreto legislativo 24 febbraio 1998, n. 58; e che abbia
+i requisiti minimi di solvibilità richiesti dalla vigente normativa bancaria assicurativa.
+Gli operatori economici, prima di procedere alla sottoscrizione della garanzia, sono tenuti a verificare che il soggetto garante sia
+in possesso dell’autorizzazione al rilascio di garanzie, seguendo le indicazioni fornite nella Comunicazione congiunta della Banca
+D’Italia, dell’Istituto per la vigilanza sulle assicurazioni e dell’Autorità Nazionale Anticorruzione pubblicata il 18 luglio 2025 e
+consultabile al seguente link: https://www.anticorruzione.it/-/news.garanzie.finanziarie.18.07.2025.
+La garanzia fideiussoria deve essere emessa e firmata digitalmente da un soggetto in possesso dei poteri necessari per impegnare
+il garante.
+L’operatore economico può, alternativamente:
+- presentare una garanzia fideiussoria gestita in tutte le fasi mediante ricorso ad una piattaforma, operante con tecnologie
+basate su registri distribuiti o su registri elettronici, conforme alle caratteristiche stabilite dall’AgID;
+- presentare una garanzia fideiussoria verificabile telematicamente presso l’emittente;
+indicando nella domanda le modalità di verifica messe a disposizione dall’emittente medesimo.
+La fideiussione deve:
+a) contenere espressa menzione dell’oggetto del contratto di appalto e del soggetto garantito (stazione appaltante);
+b) essere intestata a tutti gli operatori economici del costituito/costituendo raggruppamento temporaneo o consorzio
+ordinario o GEIE, ovvero a tutte le imprese retiste che partecipano alla gara ovvero, in caso di consorzi di cui all’articolo
+65, comma 2 lettere b), c), d) del Codice, al solo consorzio;
+c) essere conforme allo schema tipo approvato con decreto del Ministro dello sviluppo economico del 16 settembre 2022
+n. 193;
+d) avere validità per 180 giorni dalla data di presentazione dell’offerta;
+e) prevedere espressamente:COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 14 a 34
+1. la rinuncia al beneficio della preventiva escussione del debitore principale di cui all’articolo 1944 del Codice
+civile;
+2. la rinuncia ad eccepire la decorrenza dei termini di cui all’articolo 1957, secondo comma, del Codice civile;
+3. l’operatività della stessa entro quindici giorni a semplice richiesta scritta della stazione appaltante.
+4. essere corredata dall’impegno del garante a rinnovare la garanzia ai sensi dell’articolo 106, comma 5 del Codice,
+su richiesta della stazione appaltante per ulteriori 180 giorni, nel caso in cui al momento della sua scadenza non
+sia ancora intervenuta l’aggiudicazione.
+In caso di richiesta di estensione della durata e validità dell’offerta e della garanzia fideiussoria, il concorrente potrà produrre
+nelle medesime forme di cui sopra una nuova garanzia provvisoria del medesimo o di altro garante, in sostituzione della
+precedente, a condizione che abbia espressa decorrenza dalla data di presentazione dell’offerta.
+a. Ai sensi dell’articolo 106, comma 8, del Codice l’importo della garanzia è ridotto nei termini di seguito indicati. Riduzione
+del 30% in caso di possesso della certificazione di qualità conforme alle norme europee della serie UNI CEI ISO 9000. In
+caso di partecipazione in forma associata, la riduzione si ottiene:
+- per i soggetti di cui all’articolo 65, comma 2, lettere e), f), g), h) del Codice solo se tutti soggetti i che costituiscono il
+raggruppamento, consorzio ordinario o GEIE, o tutte le imprese retiste che partecipano alla gara siano in possesso della
+certificazione;
+- per i consorzi di cui all’articolo 65, comma 2, lettere b, c) e d) del Codice se il consorzio o almeno una delle imprese
+consorziate sia in possesso della certificazione.
+b. Riduzione del 50% in caso di partecipazione di micro, piccole e medie imprese e di raggruppamenti di operatori economici
+o consorzi ordinari costituiti esclusivamente da micro, piccole e medie imprese. Tale riduzione non è cumulabile con quella
+indicata alla lett. a).
+c. Riduzione del 10% cumulabile con quelle di cui alle precedenti lettere a) e b) in caso di presentazione di garanzie
+fideiussorie:
+- gestite mediante ricorso a piattaforme telematiche operanti con tecnologie basate su registri distribuiti;
+- verificabili telematicamente sul sito internet dell'emittente.
+d. Riduzione del 20 % in caso di possesso di una o più delle seguenti certificazioni/marchi: tra quelle indicate all’allegato II.13
+del codice. Tale riduzione è cumulabile con quelle indicate alle lett. a), b) e c). In caso di partecipazione in forma associata
+la riduzione si ottiene:
+- per i soggetti di cui all’articolo 65, comma 2, lettere e), f), g), h) del Codice se uno dei soggetti che costituiscono il
+raggruppamento, consorzio ordinario o GEIE, o una delle imprese retiste che partecipano alla gara sia in possesso della
+certificazione;
+- per i consorzi di cui all’articolo 65, comma 2, lettere b), c), d) del Codice se il consorzio o una delle consorziate sia in
+possesso della certificazione.
+Per fruire delle riduzioni di cui all’articolo 106, comma 8 del Codice, il concorrente dichiara nella domanda di partecipazione il
+possesso delle certificazioni e inserisce copia delle certificazioni possedute qualora non già presenti nel fascicolo virtuale.
+11. PAGAMENTO DEL CONTRIBUTO A FAVORE DELL’ANAC
+I concorrenti effettuano il pagamento del contributo previsto dalla legge in favore dell’Autorità Nazionale Anticorruzione per un
+importo pari a € 90,00 secondo le modalità di cui alla delibera ANAC n. 598 del 30 dicembre 2024 o successiva delibera pubblicata
+al seguente https://www.anticorruzione.it/-/gestione-contributi-gara.
+Il pagamento del contributo è condizione di ammissibilità dell’offerta.
+Il pagamento è verificato prima della valutazione dell’offerta. Qualora il pagamento non risulti dal sistema, la stazione appaltante
+può richiedere, mediante soccorso istruttorio, la regolarizzazione del pagamento. In caso di mancata regolarizzazione nel termine
+assegnato, l’offerta è dichiarata inammissibile.
+12. MODALITÀ DI PRESENTAZIONE DELL’OFFERTA E SOTTOSCRIZIONE DEI DOCUMENTI DI GARA
+L’offerta e la documentazione relativa alla procedura devono essere presentate esclusivamente attraverso la PAD
+https://piattaforma.asmecomm.it/. Non sono considerate valide le offerte presentate attraverso modalità diverse da quelle
+previste nel presente disciplinare. L’offerta e la documentazione richiesta deve essere sottoscritta con firma digitale o altra firma
+elettronica qualificata o firma elettronica avanzata.
+Le dichiarazioni sostitutive si redigono ai sensi degli articoli 19, 46 e 47 del decreto del Presidente della Repubblica n. 445/2000.
+La documentazione presentata in copia viene prodotta ai sensi del decreto legislativo n. 82/05.
+TIMING DI GARA:COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 15 a 34
+TIMING DI GARA DATA ORARIO
+TERMINE ULTIMO PER LA RICHIESTA DI CHIARIMENTI 30/12/2026 12:00
+FINE PERIODO PER IL CARICAMENTO TELEMATICO DELLA
+DOCUMENTAZIONE AMMINISTRATIVA, TECNICA ED ECONOMICA
+FIRMATA DIGITALMENTE.
+11/01/2027 12:00
+APERTURA, IN SEDUTA PUBBLICA, DELLA BUSTA TELEMATICA DELLA
+DOCUMENTAZIONE AMMINISTRATIVA ED AMMISSIONE
+CONCORRENTI.
+La data della I^ seduta pubblica sarà comunicata a
+mezzo piattaforma telematica
+L’offerta deve pervenire entro e non oltre il termine fissato nel TIMING DI GARA a pena di irricevibilità. La PAD non accetta
+offerte presentate dopo la data e l’orario stabiliti come termine ultimo di presentazione dell’offerta.
+Per l’individuazione di data e ora di arrivo dell’offerta fa fede l’orario registrato dalla PAD.
+Le operazioni di inserimento sulla PAD di tutta la documentazione richiesta rimangono ad esclusivo rischio del concorrente. Si
+invitano pertanto i concorrenti ad avviare tali attività con congruo anticipo rispetto alla scadenza prevista onde evitare la non
+completa e quindi mancata trasmissione dell’offerta entro il termine previsto.
+Qualora si verifichi un mancato funzionamento o un malfunzionamento della PAD si applica quanto previsto al paragrafo 0.
+13.1 REGOLE PER LA PRESENTAZIONE DELL’OFFERTA
+Fermo restando le indicazioni tecniche riportate al paragrafo 1 e nel nell’ Allegato NT - “NORME TECNICHE DI FUNZIONAMENTO
+DEL SISTEMA DI E-PROCUREMENT” presente all’indirizzo https://piattaforma.asmecomm.it/norme_tecniche.php di seguito
+sono indicate le modalità di caricamento dell’offerta nella PAD.
+La presentazione dell’offerta, corredata dalla relativa documentazione richiesta, dovrà pervenire in forma TELEMATICA
+attraverso la piattaforma gestita dalla “Asmel Consortile Scarl”, raggiungibile all’indirizzo internet
+https:\\piattaforma.asmecomm.it.
+L’offerta, in forma TELEMATICA, dovrà pervenire esclusivamente attraverso le modalità specificate nel seguito del presente
+disciplinare di gara.
+Possono partecipare alla presente procedura gli Operatori Economici che si siano registrati alla piattaforma, secondo quanto
+previsto dai successivi paragrafi, ed in possesso dei requisiti dettagliati dal presente Disciplinare di Gara.
+I concorrenti non ancora registrati, per poter partecipare alla gara, devono effettuare la registrazione alla PAD al link
+https:\\piattaforma.asmecomm.it, selezionando la voce “Registrazione Operatore Economico” e compilando gli appositi form on
+line che danno ad ognuno la possibilità di inserire i propri dati e di segnalarsi per le categorie merceologiche di competenza.
+NB. Se si è già iscritti ad una qualunque piattaforma TUTTOGARE non è necessario procedere ad una nuova registrazione ma solo
+procedere ad effettuare l’accesso con le credenziali utilizzate per l’altra piattaforma. Se non si ha memoria di tali credenziali
+bisogna procedere al recupero della password.
+La redazione dell'offerta dovrà avvenire seguendo le diverse fasi successive della procedura prevista dal sistema, che consentono
+di predisporre le seguenti Buste Telematiche:
+L’“OFFERTA” è composta da:
+➢ A – Documentazione amministrativa;
+➢ B – Offerta tecnica;
+➢ C – Offerta economica.
+L’operatore economico ha facoltà di inserire nella PAD offerte successive che sostituiscono la precedente, ovvero ritirare l’offerta
+presentata, nel periodo di tempo compreso tra la data e ora di inizio e la data e ora di chiusura della fase di presentazione delle
+offerte. La stazione appaltante considera esclusivamente l’ultima offerta presentata.
+Si precisa inoltre che:
+- l’offerta è vincolante per il concorrente;
+- con la trasmissione dell’offerta, il concorrente accetta tutta la documentazione di gara, allegati e chiarimenti inclusi.
+Al momento della ricezione delle offerte, ciascun concorrente riceve notifica della corretta ricezione della documentazione
+inviata.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 16 a 34
+La PAD consente al concorrente di visualizzare l’avvenuta trasmissione della domanda.
+Il concorrente che intenda partecipare in forma associata (per esempio raggruppamento temporaneo di imprese/Consorzi, sia
+costituiti che costituendi) in sede di presentazione dell’offerta indica la forma di partecipazione e indica gli operatori economici
+riuniti o consorziati. Gli operatori economici possono partecipare alla presente gara in forma singola o associata.
+Relativamente all'operatore costituito in R.T.I., al/i lotto/i dovrà poi essere associato, ad opera della ditta mandataria, l'eventuale
+RTI/Consorzio con cui l'operatore economico intende partecipare, utilizzando la funzione “Aggiungi partecipante al
+raggruppamento” e salvare.
+I concorrenti che intendono presentare un'offerta in R.T.I. o con l'impegno di costituire un R.T.I., ovvero in Consorzi, infatti, entro
+il termine previsto dal TIMING DI GARA, devono definire a sistema tale modalità di partecipazione
+Le dichiarazioni sono redatte preferibilmente sui modelli predisposti e messi a disposizione nella PAD - Sezione ALLEGATI.
+Il DGUE va compilato online sulla Piattaforma.
+Tutta la documentazione da produrre deve essere in lingua italiana.
+L’offerta vincola il concorrente per 180 giorni dalla scadenza del termine indicato per la presentazione dell’offerta.
+Nel caso in cui alla data di scadenza della validità delle offerte le operazioni di gara siano ancora in corso, sarà richiesto agli
+offerenti di confermare la validità dell’offerta sino alla data indicata e di produrre un apposito documento attestante la validità
+della garanzia prestata in sede di gara fino alla medesima data.
+Il mancato riscontro alla richiesta della stazione appaltante entro il termine fissato da quest’ultima o comunque in tempo utile
+alla celere prosecuzione della procedura è considerato come rinuncia del concorrente alla partecipazione alla gara.
+Fino al giorno fissato per l’apertura delle offerte tecniche o economiche, l’operatore economico può effettuare, tramite la PAD,
+la richiesta di rettifica di un errore materiale contenuto rispettivamente nell’offerta tecnica o nell’offerta economica, di cui si sia
+avveduto dopo la scadenza del termine per la loro presentazione. A tal fine, richiede di potersi avvalere di tale facoltà.
+A seguito della richiesta, sono comunicate all’operatore economico le modalità e i tempi con cui procedere all’indicazione degli
+elementi che consentono l’individuazione dell’errore materiale e la sua correzione. La rettifica è operata nel rispetto della
+segretezza dell’offerta e non può comportare la presentazione di una nuova offerta, né la sua modifica sostanziale.
+Se la rettifica è ritenuta non accoglibile perché sostanziale, è valutata la possibilità di dichiarare l’offerta inammissibile.
+13. SOCCORSO ISTRUTTORIO
+Con la procedura di soccorso istruttorio di cui all’articolo 101 del Codice, possono essere sanate le carenze della documentazione
+trasmessa con la domanda di partecipazione ma non quelle della documentazione che compone l’offerta tecnica e l’offerta
+economica.
+Con la medesima procedura può essere sanata ogni omissione, inesattezza o irregolarità della domanda di partecipazione e di
+ogni altro documento richiesto per la partecipazione alla procedura di gara, con esclusione della documentazione che compone
+l’offerta tecnica e l’offerta economica. Non sono sanabili le omissioni, le inesattezze e irregolarità che rendono assolutamente
+incerta l’identità del concorrente.
+A titolo esemplificativo, si chiarisce che sono sanabili:
+- il mancato o parziale pagamento del contributo ANAC anche laddove non effettuato entro la scadenza del termine di
+presentazione delle offerte;
+- l’omessa o incompleta nonché irregolare presentazione delle dichiarazioni sul possesso dei requisiti di partecipazione e ogni
+altra mancanza, incompletezza o irregolarità della domanda;
+- la mancata produzione del contratto di avvalimento anche premiale o misto, della dichiarazione di impegno dell’impresa
+ausiliaria, della garanzia provvisoria, del mandato collettivo speciale o dell’impegno a conferire mandato collettivo, solo se i
+citati documenti sono preesistenti e comprovabili con data certa anteriore al termine di presentazione dell’offerta risultante
+dall’apposizione della marca temporale o da ulteriori riferimenti temporali equivalenti ai sensi della vigente normativa;
+- il non corretto ammontare della garanzia provvisoria;
+- l’erronea indicazione del beneficiario della garanzia provvisoria che non comporti la costituzione di una nuova polizza;
+- l’intestazione della garanzia provvisoria non a tutti i componenti del costituendo RTI;
+- il difetto di sottoscrizione della domanda di partecipazione, delle dichiarazioni richieste e dell’offerta, a condizione che la
+mancanza della sottoscrizione non precluda la riconoscibilità della provenienza dell’offerta e non comporti un’incertezza
+assoluta sulla stessa;
+- la mancata, incompleta o irregolare traduzione in italiano della documentazione di gara, quando richiesta ai sensi del
+paragrafo 13.1.
+Non sono sanabili:
+- il mancato possesso dei prescritti requisiti di partecipazione;COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 17 a 34
+- le false dichiarazioni circa il possesso dei prescritti requisiti di partecipazione;
+- la mancata indicazione nel contratto di avvalimento delle risorse messe a disposizione dell’ausiliario, in quanto causa di nullità
+del contratto di avvalimento;
+- la sottoscrizione della garanzia provvisoria da parte di un soggetto non legittimato a rilasciare la garanzia o non autorizzato
+ad impegnare il garante.
+Inoltre, si rappresenta che:
+- sono sanabili l’omessa dichiarazione sull’assolvimento degli obblighi di cui alla legge 68/1999;
+Ai fini del soccorso istruttorio la stazione appaltante assegna al concorrente un termine non inferiore a cinque e non superiore
+a dieci giorni, affinché siano rese, integrate o regolarizzate le dichiarazioni necessarie, indicando il contenuto e i soggetti che le
+devono rendere, nonché la sezione della PAD dove deve essere inserita la documentazione richiesta.
+In caso di inutile decorso del termine, se la mancata allegazione, integrazione o regolarizzazione riguarda la domanda di
+partecipazione, il DGUE o ogni altro documento richiesto necessariamente ai fini della partecipazione alla gara, la stazione
+appaltante procede all’esclusione del concorrente dalla procedura.
+Restano salvi i casi, che non riguardano un requisito necessario ai fini della partecipazione, come la mancata produzione del
+contratto di avvalimento premiale, che non comporta l’esclusione ma la mancata attribuzione del corrispondente punteggio
+premiale.
+Ove il concorrente produca dichiarazioni o documenti non perfettamente coerenti con la richiesta, la stazione appaltante può
+chiedere ulteriori precisazioni o chiarimenti, limitati alla documentazione presentata in fase di soccorso istruttorio, fissando un
+termine a pena di esclusione.
+La stazione appaltante può sempre chiedere chiarimenti sui contenuti dell’offerta tecnica e dell’offerta economica e su ogni loro
+allegato. L’operatore economico è tenuto a fornire risposta nel termine di 5 (cinque) giorni. I chiarimenti resi dall’operatore
+economico non possono modificare il contenuto dell’offerta.
+14.DOMANDA DI PARTECIPAZIONE E DOCUMENTAZIONE AMMINISTRATIVA
+Dopo aver effettuato con successo l’accesso alla PAD, l’Operatore Economico che intende partecipare deve compilare i campi ed
+effettuare le selezioni che il Sistema propone in sequenza e, ogni qualvolta il Sistema lo richieda o l’Operatore Economico lo
+ritenga opportuno, deve caricare (upload) la pertinente Documentazione Amministrativa nell’ambito della busta telematica
+(virtuale) «Busta A – Busta Amministrativa» seguendo le istruzioni che compariranno a video e nell’Allegato NT - “NORME
+TECNICHE DI FUNZIONAMENTO DEL SISTEMA DI E-PROCUREMENT” presenti all’indirizzo
+https://piattaforma.asmecomm.it/norme_tecniche.php
+L’operatore economico utilizza la PAD ASMECOMM raggiungibile al link https://piattaforma.asmecomm.it/ per allegare a
+seguente documentazione:
+• Allegato A – Domanda di partecipazione;
+• D.G.U.E. da generare online;
+• Eventuale procura;
+• garanzia provvisoria;
+• Ricevuta di pagamento ANAC;
+• documentazione in caso di avvalimento di cui al successivo paragrafo 15.4;
+• documentazione per i soggetti associati di cui al successivo paragrafo 15.5;
+15.1 DOMANDA DI PARTECIPAZIONE ED EVENTUALE PROCURA
+La domanda di partecipazione è redatta secondo il modello di cui all’ Allegato A – Domanda di partecipazione.
+In conformità alla vigente normativa in tema di utilizzo di sistemi di intelligenza artificiale, nella domanda il concorrente è tenuto
+a dichiarare:
+- se nell’elaborazione dell’offerta tecnica si è avvalso dei sistemi di intelligenza artificiale, garantendo che l’uso di tali sistemi è
+avvenuto nel pieno rispetto del Regolamento UE 2024/1689, della legge n. 132 del 2025 e della vigente normativa sul
+trattamento e protezione dei dati (Regolamento UE 2016/679, decreto legislativo 196/2003);
+- se, in caso di aggiudicazione dell’appalto, si avvarrà di sistemi di intelligenza artificiale ai fini dell’esecuzione della prestazione
+impegnandosi ad assicurare il rispetto delle medesime condizioni e garantendo l’osservanza del medesimo Regolamento UE
+2024/1689, della legge n. 132 del 2025 e della normativa sul trattamento e protezione dei dati.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 18 a 34
+In conformità a quanto previsto dall’articolo 13 della legge132/2025, nella domanda il concorrente è tenuto a dichiarare:
+- se nell’elaborazione dell’offerta tecnica si è avvalso dei sistemi di intelligenza artificiale, specificando in caso di dichiarazione
+positiva di quale tipologia ed assicurando comunque la prevalenza del lavoro intellettuale, il controllo e la verifica dei risultati
+ottenuti e garantendo che l’uso di tali sistemi è avvenuto nel pieno rispetto del Regolamento UE 2024/1689, della legge n.
+132 del 2025 e della vigente normativa sul trattamento e protezione dei dati (Regolamento UE 2016/679, decreto legislativo
+196/2003);
+- se, in caso di aggiudicazione dell’appalto, si avvarrà di sistemi di intelligenza artificiale ai fini dell’esecuzione della prestazione
+impegnandosi ad assicurare il rispetto delle medesime condizioni e garantendo l’osservanza del medesimo Regolamento UE
+2024/1689, della legge n. 132 del 2025 e della normativa sul trattamento e protezione dei dati
+La domanda e le relative dichiarazioni sono sottoscritte secondo le modalità di cui al precedente paragrafo 13:
+- dal concorrente che partecipa in forma singola;
+- nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE costituiti, dalla mandataria/capofila;
+- nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE non ancora costituiti, da tutti i soggetti che
+costituiranno il raggruppamento o il consorzio o il gruppo;
+- nel caso di aggregazioni di retisti:
+a. se la rete è dotata di un organo comune con potere di rappresentanza e con soggettività giuridica, ai sensi
+dell’articolo 3, comma 4-quater, del decreto-legge 10 febbraio 2009, n. 5, la domanda di partecipazione deve
+essere sottoscritta dal solo operatore economico che riveste la funzione di organo comune;
+b. se la rete è dotata di un organo comune con potere di rappresentanza ma è priva di soggettività giuridica, ai
+sensi dell’articolo 3, comma 4-quater, del decreto-legge 10 febbraio 2009, n. 5, la domanda di partecipazione
+deve essere sottoscritta dall’impresa che riveste le funzioni di organo comune nonché da ognuno dei retisti che
+partecipa alla gara;
+c. se la rete è dotata di un organo comune privo del potere di rappresentanza o se la rete è sprovvista di organo
+comune, oppure se l’organo comune è privo dei requisiti di qualificazione richiesti per assumere la veste di
+mandataria, la domanda di partecipazione deve essere sottoscritta dal retista che riveste la qualifica di
+mandatario, ovvero, in caso di partecipazione nelle forme del raggruppamento da costituirsi, da ognuno dei
+retisti che partecipa alla gara.
+- nel caso di consorzio di cooperative e imprese artigiane o di consorzio stabile di cui all’articolo 65, comma 2, lettera b), c) e
+d) del Codice, la domanda è sottoscritta digitalmente dal consorzio medesimo.
+La domanda e le relative dichiarazioni sono firmate dal legale rappresentante del concorrente o da un suo procuratore
+munito della relativa procura. In tal caso, il concorrente allega alla domanda copia conforme all’originale della procura.
+Non è necessario allegare la procura se dalla visura camerale del concorrente risulti l’indicazione espressa dei poteri
+rappresentativi conferiti al procuratore.
+➢ IMPOSTA DI BOLLO
+La domanda di partecipazione deve essere presentata nel rispetto di quanto stabilito dal Decreto del Presidente della
+Repubblica n. 642/72 in ordine all’assolvimento dell’imposta di bollo. Il pagamento della suddetta imposta del valore di
+€ 16,00 viene effettuato tramite F24, bollo virtuale previa autorizzazione rilasciata dall’Agenzia delle Entrate o tramite
+il servizio @e.bollo dell'Agenzia delle Entrate o per gli operatori economici esteri tramite il pagamento del tributo con
+bonifico utilizzando il codice Iban IT07Y0100003245348008120501 e specificando nella causale la propria
+denominazione, codice fiscale (se presente) e gli estremi dell'atto a cui si riferisce il pagamento.
+A comprova del pagamento, il concorrente allega la ricevuta di pagamento elettronico ovvero del bonifico bancario.
+In alternativa il concorrente può acquistare la marca da bollo da euro 16,00 ed inserire il suo numero seriale all'interno
+della dichiarazione contenuta nell'istanza telematica e allegare, obbligatoriamente copia del contrassegno in
+formato.pdf. Il concorrente si assume ogni responsabilità in caso di utilizzo plurimo dei contrassegni.
+N.B. Le stazioni appaltanti considerano le esenzioni dal pagamento dell'imposta di bollo di cui al Decreto del Presidente della
+Repubblica n. 642/72, allegato B e al Decreto legislativo n. 117/17, articolo 82.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 19 a 34
+In caso di raggruppamento temporaneo, consorzio ordinario, aggregazione di retisti, GEIE, il concorrente fornisce i dati
+identificativi (ragione sociale, codice fiscale, sede) e il ruolo di ciascun partecipante.
+In caso di consorzio di cooperative, consorzio imprese artigiane o di consorzio stabile di cui all’articolo 65, comma 2,
+lettera b), c), d) del Codice, il consorzio indica il consorziato per il quale concorre alla gara.
+La BUSTA AMMINISTRATIVA, va presentata in file .zip o .rar e, in caso di partecipazione in Raggruppamento
+Temporaneo di Imprese e/o Consorzio, firmata da RTI o Consorzio:
+- costituendo: i file e la cartella compressa contenenti la documentazione amministrativa dovranno essere sottoscritte, con
+apposizione della firma digitale, sia dal legale rappresentante/procuratore della/e mandante/i sia dal legale
+rappresentante/procuratore della mandataria, il quale provvederà anche a caricarla a sistema.
+- costituito: i file e la cartella compressa contenenti la documentazione amministrativa dovranno essere sottoscritte, con
+apposizione della firma digitale, dal solo legale rappresentante/procuratore dell’impresa mandataria, il quale provvederà
+anche a caricarla a sistema.
+Tuttavia, solo nel caso in cui la PAD lo richieda, caricare singolarmente i file nelle apposite sezioni dedicate al
+caricamento dei singoli file relativi alla Busta Amministrativa.
+15.2 DICHIARAZIONI DA RENDERE A CURA DEGLI OPERATORI ECONOMICI AMMESSI AL CONCORDATO PREVENTIVO CON
+CONTINUITÀ AZIENDALE DI CUI ALL’ARTICOLO 372 del DECRETO LEGISLATIVO 12 GENNAIO 2019, n. 14
+Nella domanda di partecipazione, il concorrente dichiara ai sensi degli articoli 46 e 47 del decreto del Presidente della Repubblica
+n. 445/2000 gli estremi del provvedimento di ammissione al concordato e del provvedimento di autorizzazione a partecipare alle
+gare, nonché dichiara che le altre imprese aderenti al raggruppamento non sono assoggettate ad una procedura concorsuale, ai
+sensi dell’articolo 95, commi 4 e 5, del decreto legislativo n. 14/2019.
+Il concorrente presenta una relazione di un professionista in possesso dei requisiti di cui all'articolo 2, comma 1, lettera o) del
+decreto legislativo succitato che attesta la conformità al piano e la ragionevole capacità di adempimento del contratto.
+15.3 DICHIARAZIONI DA RENDERE NEL DGUE
+L’operatore economico deve compilare il DGUE elettronico attraverso la piattaforma PAD.
+Al termine della compilazione il sistema darà la possibilità di generare il file .pdf e .xlm del DGUE compilato.
+Il concorrente dovrà inserire nella Busta Telematica della “DGUE” il DGUE in formato elettronico XML ed in PDF, compilato e
+firmato digitalmente dall'operatore economico.
+NB: Resta a carico dell’operatore economico verificare il contenuto del documento prima del suo caricamento sulla piattaforma.
+L’Operatore Economico deve in sintesi:
+1. scaricare i file nei formati richiesti dalla Stazione Appaltante;
+2. firmare con le modalità richieste dalla Stazione Appaltante;
+3. ricaricarlo a sistema in corrispondenza della Busta Amministrativa.
+In caso di partecipazione nella forma di Raggruppamento d’Impresa/Consorzio, anche i raggruppandi/consorziati possono
+utilizzare il compilatore della PAD Asmecomm.
+Nelle procedure aperte al mercato, le mandanti e le consorziate possono accedere direttamente al compilatore dopo aver
+effettuato il login.
+Si rinvia alle Norme Tecniche Allegate per ulteriori informazioni.
+Le dichiarazioni in ordine all’insussistenza delle cause automatiche di esclusione di cui all’articolo 94, commi 1 e 2, del Codice
+sono rese dall’operatore economico nel DGUE, redatto digitalmente a sistema, in relazione a tutti i soggetti indicati al comma 3.
+Le dichiarazioni in ordine all’insussistenza delle cause non automatiche di esclusione di cui all’articolo 98, comma 3, lettere g) ed
+h) del Codice sono rese dall’operatore economico in relazione ai soggetti di cui al punto precedente.
+Le dichiarazioni in ordine all’insussistenza delle altre cause di esclusione sono rese in relazione all’operatore economico.
+Con riferimento alle cause di esclusione di cui all’articolo 95 del Codice, il concorrente dichiara:
+- le gravi infrazioni di cui all’articolo 95, comma 1, lettera a) del Codice commesse nei tre anni antecedenti la data di
+pubblicazione del bando di gara;
+- gli atti e i provvedimenti indicati all’articolo 98 comma 6 del codice emessi nei tre anni antecedenti la data di pubblicazione
+del bando di gara;
+- tutti gli altri comportamenti di cui all’articolo 98 del Codice, commessi nei tre anni antecedenti la data di pubblicazione del
+bando di gara.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 20 a 34
+La dichiarazione di cui sopra deve essere resa anche nel caso di impugnazione in giudizio dei relativi provvedimenti, fatta
+eccezione per la fattispecie di cui all’ articolo 98, comma 3, lett. e), per la quale va resa soltanto in caso di accertamento definitivo
+della violazione.
+L’operatore economico dichiara la sussistenza delle cause di esclusione che si sono verificate prima della presentazione
+dell’offerta e indica le misure di self-cleaning adottate, oppure dimostra l’impossibilità di adottare tali misure prima della
+presentazione dell’offerta.
+L’operatore economico adotta le misure di self-cleaning che è stato impossibilitato ad adottare prima della presentazione
+dell’offerta e quelle relative a cause di esclusione che si sono verificate dopo tale momento.
+Se l’operatore economico omette di comunicare alla stazione appaltante la sussistenza dei fatti e dei provvedimenti che possono
+costituire una causa di esclusione ai sensi degli articoli 94 e 95 del Codice e detti fatti o provvedimenti non risultino nel FVOE, il
+triennio inizia a decorrere dalla data in cui la stazione appaltante ha acquisito gli stessi, anziché dalla commissione del fatto o
+dall’adozione del provvedimento.
+NB. Le cause di esclusione di cui agli articoli 95, comma 1, lettere b), c) e d) e 98, comma 3, lettera b) del Codice rilevano per
+la sola gara cui la condotta si riferisce. Pertanto, tali circostanze non devono essere dichiarate in occasione della
+partecipazione a gare successive e i relativi provvedimenti non sono inseriti nel FVOE.
+15.4 DOCUMENTAZIONE IN CASO DI AVVALIMENTO
+L’impresa ausiliaria rende le dichiarazioni sul possesso dei requisiti di ordine generale mediante compilazione dell’apposita
+sezione del DGUE.
+Il concorrente, per ciascuna impresa ausiliaria, allega:
+1. il consenso al trattamento dei dati tramite il fascicolo virtuale, nel rispetto di quanto previsto dal codice in
+materia di protezione dei dati personali, di cui al decreto legislativo 30 giugno 2003, n. 196, ai fini della verifica
+del possesso dei requisiti dichiarati;
+2. la dichiarazione di avvalimento;
+3. il contratto di avvalimento, anche misto;
+4. il contratto di avvalimento premiale.
+15.5 DOCUMENTAZIONE ULTERIORE PER I SOGGETTI ASSOCIATI
+Per i raggruppamenti temporanei già costituiti
+- copia del mandato collettivo irrevocabile con rappresentanza conferito alla mandataria per atto pubblico o scrittura privata
+autenticata;
+- dichiarazione delle parti del servizio/fornitura, ovvero della percentuale in caso di servizio/forniture indivisibili, che saranno
+eseguite dai singoli operatori economici riuniti.
+Per i consorzi ordinari o GEIE già costituiti
+- copia dell’atto costitutivo e dello statuto del consorzio o GEIE, con indicazione del soggetto designato quale capofila;
+- dichiarazione sottoscritta delle parti del servizio/fornitura, ovvero la percentuale in caso di servizi/forniture indivisibili, che
+saranno eseguite dai singoli operatori economici consorziati.
+Per i raggruppamenti temporanei o consorzi ordinari o GEIE non ancora costituiti
+- dichiarazione resa da ciascun concorrente, attestante:
+a) a quale operatore economico, in caso di aggiudicazione, sarà conferito mandato speciale con rappresentanza o funzioni
+di capogruppo;
+b) l’impegno, in caso di aggiudicazione, ad uniformarsi alla disciplina vigente con riguardo ai raggruppamenti temporanei
+o consorzi o GEIE ai sensi dell’articolo 68 del Codice conferendo mandato collettivo speciale con rappresentanza
+all’impresa qualificata come mandataria che stipulerà il contratto in nome e per conto delle mandanti/consorziate;
+c) le parti del servizio/fornitura, ovvero la percentuale in caso di servizio/forniture indivisibili, che saranno eseguite dai
+singoli operatori economici riuniti o consorziati.
+Per le aggregazioni di retisti: se la rete è dotata di un organo comune con potere di rappresentanza e soggettività giuridica
+- copia del contratto di rete, con indicazione dell’organo comune che agisce in rappresentanza della rete;
+- dichiarazione che indichi per quali imprese la rete concorre;
+- dichiarazione sottoscritta con firma digitale delle parti del servizio o della fornitura, ovvero la percentuale in caso di
+servizio/forniture indivisibili, eseguite dai singoli operatori economici aggregati in rete.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 21 a 34
+Per le aggregazioni di retisti: se la rete è dotata di un organo comune con potere di rappresentanza ma è priva di soggettività
+giuridica
+- copia del contratto di rete;
+- copia del mandato collettivo irrevocabile con rappresentanza conferito all’organo comune;
+- dichiarazione delle parti del servizio o della fornitura, ovvero la percentuale in caso di servizio/forniture indivisibili, eseguite
+dai singoli operatori economici aggregati in rete.
+Per le aggregazioni di imprese aderenti al contratto di rete: se la rete è dotata di un organo comune privo del potere di
+rappresentanza o se la rete è sprovvista di organo comune, ovvero, se l’organo comune è privo dei requisiti di qualificazione
+richiesti, partecipa nelle forme del raggruppamento temporaneo di imprese costituito o costituendo
+in caso di raggruppamento temporaneo di imprese costituito:
+- copia del contratto di rete;
+- copia del mandato collettivo irrevocabile con rappresentanza conferito alla mandataria;
+- dichiarazione delle parti del servizio o della fornitura, ovvero la percentuale in caso di servizio/forniture indivisibili, eseguite
+dai singoli operatori economici aggregati in rete.
+in caso di raggruppamento temporaneo di imprese costituendo:
+- copia del contratto di rete;
+- dichiarazioni, rese da ciascun concorrente aderente all’aggregazione di rete, attestanti:
+a) a quale concorrente, in caso di aggiudicazione, sarà conferito mandato speciale con rappresentanza o funzioni di
+capogruppo;
+b) l’impegno, in caso di aggiudicazione, ad uniformarsi alla disciplina vigente in materia di raggruppamenti temporanei;
+c) le parti del servizio o della fornitura, ovvero la percentuale in caso di servizio/forniture indivisibili, eseguite dai singoli
+operatori economici aggregati in rete.
+Per i consorzi di cui all’art. 65, comma 2, lett. b), c) e d) del Codice
+- DGUE compilato e sottoscritto da ciascuna consorziata esecutrice e da ciascuna consorziata che presta i requisiti;
+- dichiarazione resa da ciascuna consorziata esecutrice e da ciascuna consorziata che presta i requisiti, attestante:
+a) [Eventuale, in caso di servizi o forniture rientranti in una delle attività a maggior rischio di infiltrazione mafiosa di cui al
+comma 53, dell’art. 1, della legge 6 novembre 2012, n. 190]:
+a.1 di essere iscritto nell’elenco dei fornitori, prestatori di servizi non soggetti a tentativo di infiltrazione mafiosa (c.d.
+White List), indicando la Prefettura presso cui l’elenco è istituito;
+(o, in alternativa)
+a.2 di aver presentato la domanda di iscrizione o di rinnovo nell’elenco dei fornitori, prestatori di servizi non soggetti a
+tentativo di infiltrazione mafiosa, indicando la Prefettura presso cui l’elenco è istituito;
+b) [Eventuale in caso di adozione di misure di self-cleaning]:
+b.1 di avere inserito nel FVOE la relazione che illustra le misure di self cleaning adottate in relazione alle cause di
+esclusione verificate prima della presentazione della presente domanda e di aver indicato nel DGUE, il riferimento al
+documento caricato nel FVOE;
+(o, in alternativa)
+b.2 di essere stato impossibilitato ad adottare misure di self cleaning per i seguenti motivi ……………………………. [indicare
+le motivazioni] e si impegna ad adottare misure idonee e a comunicare le stesse tempestivamente e comunque prima
+dell’aggiudicazione;
+c) [Eventuale, in caso di sottoposizione a concordato preventivo con continuità aziendale]:
+▪ che il provvedimento di ammissione al concordato è stato emesso il ……………. da …………………
+▪ che il provvedimento di autorizzazione a partecipare alle gare è stato emesso il ……………. da…….;
+d) [Eventuale, in caso di sottoposizione a sequestro o confisca ai sensi dell'articolo 240-bis del codice penale o degli articoli
+20 e 24 del decreto legislativo 6 settembre 2011, n. 159, e affidamento a custode o amministratore giudiziario o
+finanziario. La dichiarazione è resa per gli effetti dell’articolo 96, comma 13, del codice]:
+▪ che è stato emesso il provvedimento …. (indicare il tipo di provvedimento: sottoposizione a sequestro o
+confisca ai sensi dell'articolo 240-bis del codice penale o degli articoli 20 e 24 del decreto legislativo 6COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 22 a 34
+settembre 2011, n. 159, e affidamento a custode o amministratore giudiziario o finanziario) in data … da
+parte di ….;
+e) [solo per i consorzi stabili] di non partecipare a più di un consorzio stabile;
+f) di non partecipare alla medesima gara contemporaneamente in forme diverse (singola/associata, in più forme associate,
+in forma singola e quale consorziato esecutore di un consorzio) e come impresa ausiliaria di altro concorrente che sia
+ricorso all’avvalimento per migliorare la propria offerta;
+(o, in alternativa)
+f) di partecipare in più di una forma, ………………… [indicare quali] e inserisce nel FVOE idonea documentazione atta a
+dimostrare che la circostanza non ha influito sulla gara, né è idonea a incidere sulla capacità di rispettare gli obblighi
+contrattuali;
+(o, in alternativa)
+f) di avere prestato risorse, in qualità di impresa ausiliaria, al concorrente …. [indicare il nominativo], che se ne è avvalso
+ai fini del miglioramento dell’offerta, e inserisce nel FVOE idonea documentazione atta a dimostrare che non sussistono
+collegamenti tali da ricondurre entrambe le imprese allo stesso centro decisionale;
+g) di prestare il consenso al trattamento dei dati tramite il FVOE, nel rispetto di quanto previsto dal D.lgs. 196 del 30 giugno
+2003, ai fini della verifica da parte della stazione appaltante del possesso dei requisiti dichiarati.
+15. OFFERTA TECNICA
+L’operatore economico inserisce la documentazione relativa all’offerta tecnica nella PAD secondo le seguenti modalità a pena di
+inammissibilità dell’offerta:
+- entro il termine previsto dal TIMING DI GARA le Imprese dovranno depositare sul sistema (upload), collegandosi alla propria
+area riservata, in riferimento alla procedura di gara in oggetto, nell’apposito spazio “Busta B – Offerta Tecnica”, la
+documentazione tecnica prevista, redatta in lingua italiana, seguendo le istruzioni che compariranno a video, l’Allegato NT
+- “NORME TECNICHE DI FUNZIONAMENTO DEL SISTEMA DI E-PROCUREMENT” presenti all’indirizzo
+https://piattaforma.asmecomm.it/norme_tecniche.php
+L’upload di tale documentazione dovrà essere eseguito avvalendosi dell’apposito slot “Offerta Tecnica” predisposto.
+Solo nel caso in cui la Piattaforma lo richieda, caricare singolarmente i file nelle apposite sezioni dedicate al caricamento dei
+singoli file relativi alla Busta TECNICA.
+In caso di partecipazione in Raggruppamento Temporaneo di Imprese e/o Consorzio:
+- costituendo: i file e la cartella compressa contenenti l’offerta tecnica dovranno essere sottoscritte, con apposizione della
+firma digitale, sia dal legale rappresentante/procuratore della/e mandante/i sia dal legale rappresentante/procuratore della
+mandataria, il quale provvederà anche a caricarla a sistema.
+- costituito: i file e la cartella compressa contenenti l’offerta tecnica dovranno essere sottoscritte, con apposizione della firma
+digitale, dal solo legale rappresentante/procuratore dell’impresa mandataria, il quale provvederà anche a caricarla a sistema.
+L’offerta è firmata secondo le modalità previste al precedente paragrafo 13 e deve contenere i seguenti documenti:
+• una relazione tecnica dei servizi e forniture offerti contenente la proposta tecnico-organizzativa offerta con esplicito
+riferimento ai criteri di valutazione indicati nel presente documento alla tabella di cui al punto 18.1.
+Tale documento dovrà di max 25 pag. (fronte retro – 50 facciate) formato A4 opportunamente numerate con font non
+inferiore a 11 punti, strutturata per criteri e sub criteri (ad ogni criterio e sub-criterio corrisponde la descrizione di
+quanto offerto, per consentire alla commissione di gara una più immediata valutazione tecnica). Non saranno
+conteggiate nel numero di pagine eventuali copertine, sommari e/o allegati grafici e schede tecniche esplicative.
+L’offerta tecnica deve rispettare, pena l’esclusione dalla procedura di gara, le caratteristiche minime stabilite
+nei documenti di gara, nel rispetto del principio di equivalenza.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 23 a 34
+16.OFFERTA ECONOMICA
+L’operatore economico inserisce la documentazione economica nella PAD secondo le seguenti modalità:
+- entro il termine previsto dal TIMING DI GARA le Imprese dovranno depositare sul sistema (upload), collegandosi alla propria
+area riservata, in riferimento alla procedura di gara in oggetto, nell’apposito spazio “Busta C – Offerta Economica”, la
+documentazione economica prevista, seguendo le istruzioni che compariranno a video, l’Allegato NT - “NORME TECNICHE
+DI FUNZIONAMENTO DEL SISTEMA DI E-PROCUREMENT” presenti all’indirizzo
+https://piattaforma.asmecomm.it/norme_tecniche.php
+L’upload di tale documentazione dovrà essere eseguito avvalendosi dell’apposita voce giustificativa “Offerta Economica”
+predisposta.
+Solo nel caso in cui la Piattaforma lo richieda, caricare singolarmente i file nelle apposite sezioni dedicate al caricamento
+dei singoli file relativi alla Busta Economica.
+L’offerta economica firmata secondo le modalità di cui al precedente paragrafo 13, deve indicare, a pena di esclusione, i
+seguenti elementi:
+a. Ribasso percentuale sull’importo a base di gara al netto di Iva;
+Verranno prese in considerazione fino a 3 (tre) cifre decimali;
+b. gli oneri aziendali relativi alla salute ed alla sicurezza sui luoghi di lavoro;
+Sono inammissibili le offerte economiche che superano l’importo a base d’asta.
+Dopo aver debitamente compilato e salvato l’offerta economica, il file dovrà essere firmato digitalmente e caricato a sistema.
+In caso di partecipazione in Raggruppamento temporaneo di Imprese, Consorzio, GEIE
+- costituendo: il file e la cartella compressa dell’offerta economica dovrà essere sottoscritto, con apposizione della firma
+digitale, sia dalla/e mandante/i sia dalla mandataria e la stessa provvederà al caricamento del file a sistema;
+- costituito: il file e la cartella compressa dell’offerta economica dovrà essere sottoscritto, con apposizione della firma
+digitale, dalla sola impresa mandataria, la quale provvederà anche a caricarlo a sistema.
+N.B. Rinominare il file eliminando i caratteri speciali e caratteri accentati quali ad esempio: ()?|!,.:/\&$%’àèìòù ~ ecc.
+Si precisa che:
+- le celle poste sotto il campo “Offerta economica” devono contenere esclusivamente valori numerici e non devono
+riportare il simbolo di percentuale (%);
+- il numero massimo di cifre decimali da inserire per la formulazione del ribasso è 3 (tre);
+- non è possibile inserire i valori “0 (zero)” o “100 (cento)” nella cella relativa alla formulazione dell’offerta economica;
+- non è possibile lasciare vuote le celle;
+- prima di formulare la propria offerta, il concorrente è tenuto a considerare attentamente l’importo posto a base d’asta.
+Saranno escluse le offerte condizionate, contenenti riserve, espresse in modo indeterminato così che non sia possibile
+desumere con certezza la volontà dell’offerente, od alternative.
+Quanto previsto in materia di compilazione, presentazione, valore e sottoscrizione dell’offerta è tassativo: ogni inosservanza
+di una o più delle prescrizioni, formali e sostanziali, così come l’apposizione di qualsiasi clausola o condizione comporterà
+l’esclusione dalla gara.
+17. CRITERIO DI AGGIUDICAZIONE
+L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa individuata sulla base del miglior
+rapporto qualità/prezzo.
+La valutazione dell’offerta tecnica e dell’offerta economica è effettuata in base ai seguenti punteggi
+PUNTEGGIO MASSIMO
+Offerta tecnica 80
+Offerta economica 20COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 24 a 34
+TOTALE 100
+18.1 CRITERI DI VALUTAZIONE DELL’OFFERTA TECNICA
+Il punteggio dell’offerta tecnica è attribuito sulla base dei criteri di valutazione elencati nella sottostante tabella con la relativa
+ripartizione dei punteggi.
+Nella colonna identificata con la lettera D vengono indicati i “Punteggi discrezionali”, vale a dire i punteggi il cui coefficiente è
+attribuito in ragione dell’esercizio della discrezionalità spettante alla commissione giudicatrice.
+Nella colonna identificata con la lettera Q vengono indicati i “Punteggi quantitativi”, vale a dire i punteggi il cui coefficiente è
+attribuito mediante applicazione di una formula matematica.
+Nella colonna identificata dalla lettera T vengono indicati i “Punteggi tabellari”, vale a dire i punteggi fissi e predefiniti che
+saranno attribuiti o non attribuiti in ragione dell’offerta o mancata offerta di quanto specificamente richiesto.
+Tabella dei criteri discrezionali (D), quantitativi (Q) e tabellari (T) di valutazione dell’offerta tecnica
+CRITERI DI VALUTAZIONE
+PUNTI
+MAX
+SUB-CRITERI DI VALUTAZIONE
+PUNTI
+D MAX
+PUNTI Q
+MAX
+PUNTI T
+MAX
+1
+TEAM E
+PROGETTAZIONE 17
+1.1
+TEAM DI PROGETTAZIONE
+Sono richiesti i curricula dei componenti il
+team. Sarà valutata la completezza del team
+di progettazione e la professionalità
+acquisita da ognuno dei componenti
+4 - -
+1.2
+ESPERIENZA NELLA PROGETTAZIONE DI
+PIATTAFORME INFORMATICHE ADIBITE
+ALLA BIGLIETTAZIONE DEI SERVIZI
+TURISTICI
+Sarà valutata l’esperienza generale nella
+progettazione di piattaforme per servizi
+turistici e altri servizi con particolare
+riferimento a quella a favore della pubblica
+amministrazione o di soggetti no profit. Si
+terrà conto nello specifico: dell’esperienza
+della società nella progettazione di
+piattaforme di gestione turistica per parchi
+nazionali e di queste saranno tra l’altro
+valutate il numero e la quantità media di
+biglietti annui; dell’esperienza nella
+progettazione di piattaforme per
+bigliettazione in musei e altri luoghi di
+cultura o altre tipologie di aree protette.
+Saranno particolarmente valutate referenze
+fornite dai committenti.
+6 - -
+1.3
+TEMPI DI PROGETTAZIONE
+Il concorrente dovrà indicare distintamente i
+tempi di consegna del progetto per
+l’approvazione da parte del committente e il
+tempo necessario per l’avvio del servizio
+dopo che il committente avrà approvato la
+soluzione progettuale.
+- 4 -COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 25 a 34
+Il punteggio è riferito alla somma dei due
+tempi espresse in giorni naturali e
+consecutivi.
+1.4
+CERTIFICAZIONI
+Possesso certificazione ISO/IEC 27001
+In caso di R.T.I. la certificazione, ai fini
+dell’ottenimento del punteggio, dovrà
+essere posseduta da tutti i componenti del
+raggruppamento.
+- - 1
+1.5
+SOLUZIONE GRAFICA
+Sarà apprezzata una soluzione grafica che
+faciliti l’operatività gestionale, risulti efficace
+anche su schermi di ampiezza ridotta e di
+dimensioni e forme diverse e non occupi
+eccessive risorse di memoria per la
+visualizzazione degli elementi grafici
+2 - -
+2
+MANUTENZIONE
+E ASSISTENZA
+TECNICA
+14
+2.1
+Completezza del team adibito all’assistenza
+tecnica
+Sono richieste seguenti indicazioni:
+1) quantificazione del team.
+2) indicazione del referente e della sua
+disponibilità di reperimento.
+3) modalità d’intervento per la soluzione
+delle problematiche manutentive e
+gestionali, comprese situazioni di emergenza
+e di malfunzionamento temporaneo
+4 - -
+2.2
+Formazione del personale e dei dipendenti
+di appaltatori adibiti alla gestione dei
+servizi e degli info point
+Il concorrente dovrà indicare le modalità di
+formazione distinguendo e quantificando
+quelle in loco e quelle tramite webinar. Si fa
+riferimento a quanto richiesto all’art.8 del
+capitolato prestazionale.
+Sarà apprezzata la formazione
+personalizzata.
+Saranno apprezzate adeguate procedure di
+affiancamento e di formazione continua
+durante tutto l’arco temporale specie per
+nuovi dipendenti e nuovi utilizzatori della
+piattaforma.
+4 - -
+2.3
+Manutenzione correttiva e adeguativa
+Valutata in termini di qualità, completezza
+flessibilità
+3 - -
+2.4 Modalità di interrelazione con il direttore
+dell’esecuzione del contratto 3 - -COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 26 a 34
+Valutato in termini di continuità,
+adeguatezza, celerità completezza
+3
+PROGETTAZIONE
+E GESTIONE 47
+3.1
+Descrizione delle innovazioni e delle
+migliorie delle specifiche della prestazione
+Il concorrente facendo riferimento agli
+articoli del capitolato dovrà descrivere gli
+aspetti innovativi e migliorativi proposti
+rispetto agli standard previsti nel capitolato.
+In caso contrario dovrà indicare gli articoli e
+dichiarare che realizzerà le prestazioni
+“come da capitolato”
+Saranno valutate soluzioni capaci di
+integrare e completare quelle descritte nei
+documenti di gara
+Saranno valutate proposte in grado di
+migliorare gli standard richiesti
+Saranno apprezzate soluzioni innovative ed
+evolutive nel ciclo di vita dell’appalto
+6 - -
+3.2
+Channel manager
+È richiesta la modalità attuativa del channel
+manager in relazione alle sue caratteristiche
+di automatizzazione e sincronizzazione sulle
+piattaforme
+2 - -
+3.3
+Descrizione delle tipologie di bigliettazione
+Il concorrente dovrà descrivere le modalità
+di visualizzazione dei biglietti e la gestione
+varie tipologie di bigliettazione richieste dai
+documenti di gara, le modalità di gestione
+dei pagamenti e le modalità idonee a
+garantire un gestione della bigliettazione
+improntata alla piena distinzione tra biglietti
+venduti Business to Business e biglietti
+venduti al mercato Customer, con procedure
+e verifiche che consentano di avere pieno
+riscontro dei biglietti venduti a clienti finali
+non siano invece indebitamente acquisiti da
+Tour operator e/o analoghi operatori
+economici.
+Sarà apprezzata la descrizione delle varie
+tipologie bigliettazione e vendita gestite su
+piattaforma che risulti maggiormente
+conforme alle esigenze di flessibilità,
+sicurezza, controllabilità.
+Sarà valutata la completezza e chiarezza
+gestionale delle opzioni di verifica delle
+eventuali condizioni di alert. Si fa riferimento
+all’art.4.2 del capitolato tecnico
+8 - -
+3.4 Gestione e controllo degli acquisti 8 - -COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 27 a 34
+Il concorrente dovrà descrivere gli
+accorgimenti antibagarinaggio nonché
+idonei a non consentire pratiche
+commerciali scorrette ai sensi dell’articolo
+20, 23, comma 1, bb -bis, 24 e 25 del Codice
+del consumo.
+Saranno valutate le modalità di controllo
+rivenditori idonee a garantire un sistema che
+impedisca a determinati rivenditori di
+acquistare un numero di biglietti troppo
+elevato per rivenderli autonomamente sul
+mercato con propri prezzi.
+Saranno valutate le modalità atte ad
+impedire e a bloccare, mediante procedure
+automatizzate, qualsiasi accesso automatico
+fosse tentato sulla propria piattaforma
+(utilizzo di robot), aggirando il canale messo
+a disposizione con la sottoscrizione del
+contratto
+3.5
+Innovazioni tecnologiche e gestionali
+Il concorrente dovrà descrivere le iniziative e
+gli accorgimenti che consentano di adattare
+i servizi al modificarsi delle esigenze per le
+quali è stato stipulato e ad adeguarlo
+progressivamente alle innovazioni
+tecnologiche
+4 - -
+3.6
+Interoperabilità e interconnessione
+software gestione contabilità
+Il concorrente dovrà descrivere le soluzioni
+che consentano massima interoperabilità e
+integrazione dei flussi e dei processi. Dovrà
+essere descritta la soluzione tecnologica atta
+a sincronizzare in tempo reale i flussi di cassa
+con il sistema di gestione amministrativa
+attualmente in uso dal parco. Saranno
+apprezzate proposte di modalità semplici,
+sicure, complete di interconnessione con il
+software di gestione della contabilità per
+l’emanazione degli atti amministrativi,
+finanziari, fiscali conseguenti. Si fa
+riferimento a quanto richiesto all’art.9 del
+capitolato prestazionale e all’art.4.2 del
+capitolato tecnico
+4 - -
+3.7
+Integrazione con i tornelli automatici di
+accesso
+Il concorrente dovrà descrivere le modalità
+che consentano una efficace gestione dei
+tornelli comprese le modalità per ovviare a
+problemi di connessione temporanei
+attraverso un download periodico dei titoli
+4 - -COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 28 a 34
+abilitati in locale per poter sbloccare il
+tornello in modalità offline
+3.8
+Reportistica
+Il concorrente dovrà dettagliare gli specifici
+indicatori di qualità dei servizi forniti e delle
+modalità di misurazione dei livelli di servizio
+La relazione deve indicare:
+1.l’oggetto della misura (cosa misurare);
+2.le modalità della misura (come misurare);
+3.l’utilizzo della misura (perché misurare);
+Saranno valutate le soluzioni idonee a dotare
+l’ente parco delle informazioni necessarie
+per la governance e la gestione di flussi
+turistici e per consentire agevole verifica dei
+risultati.
+5 - -
+3.9
+Minimizzazione rischio di lock in
+Saranno valutate soluzioni adeguate agli
+standard richiesti all’art. 10 del capitolato
+tecnico
+3 - -
+3.10
+Valutazione complessiva della proposta
+La commissione dovrà valutare la proposta
+nel suo complesso in relazione alla sua
+completezza, chiarezza espositiva,
+innovatività qualità complessiva.
+3 - -
+4
+CERTAFICAZIONI
+E CLAUSOLA
+SOCIALE
+2
+4.1
+Criteri premiali art. 57 del D. Lgs. 36/2023
+Abbia, nell'ultimo triennio, rispettato gli
+obblighi di cui alla legge n. 68 del 1999.
+In caso di R.T.I., ai fini dell’ottenimento del
+punteggio, la clausola dovrà essere
+rispettata da tutti i componenti del
+raggruppamento.
+L’operatore economico potrà autodichiarare
+il possesso del requisito, verificato poi con
+comprovata documentazione in sede di
+verifiche dei requisiti.
+- - 1
+4.2
+Criteri premiali 108 co.7 del D. Lgs. 36/2023
+Il concorrente dovrà allegare la
+certificazione del sistema di gestione per la
+parità di genere UNI/PdR 125:2022 in corso
+di validità.
+In caso di R.T.I. la certificazione, ai fini
+dell’ottenimento del punteggio, dovrà
+essere posseduta da tutti i componenti del
+raggruppamento.
+- - 1
+Il concorrente è escluso dalla gara nel caso in cui consegua un punteggio inferiore alla soglia minima di sbarramento pari a 40
+punti rispetto agli 80 punti previsti per il punteggio tecnico complessivo.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 29 a 34
+18.2 METODO DI ATTRIBUZIONE DEL COEFFICIENTE PER IL CALCOLO DEL PUNTEGGIO DELL’OFFERTA TECNICA
+A ciascuno degli elementi qualitativi cui è assegnato un punteggio discrezionale nella colonna “D” della tabella, è attribuito un
+coefficiente sulla base del metodo di attribuzione discrezionale di un coefficiente variabile da zero ad uno da parte di ciascun
+commissario-Ogni commissario attribuisce a ciascuno degli elementi qualitativi cui è assegnato un punteggio un coefficiente, variabile tra 0
+e 1, in base ai diversi livelli di valutazione, come di seguito indicato:
+- ottimo = da 0,76 a 1;
+- distinto = da 0,51 a 0,75;
+- buono = da 0,26 a 0,50;
+- sufficiente = da 0,01 a 0,25
+- insufficiente = 0.
+A ciascuno degli elementi quantitativi cui è assegnato un punteggio nella colonna “Q” della tabella, è attribuito un coefficiente,
+variabile tra zero e uno, sulla base del metodo dell’interpolazione lineare.
+Quanto agli elementi cui è assegnato un punteggio tabellare identificato dalla colonna “T” della tabella, il relativo punteggio è
+assegnato, automaticamente e in valore assoluto, sulla base della presenza o assenza nell’offerta, dell’elemento richiesto.
+18.3 METODO DI ATTRIBUZIONE DEL COEFFICIENTE PER IL CALCOLO DEL PUNTEGGIO DELL’OFFERTA ECONOMICA
+Quanto all’offerta economica, è attribuito all’elemento economico un coefficiente, variabile da zero ad uno, calcolato tramite
+la Formula con interpolazione lineare
+𝐶𝑖 =
+𝐴𝑖
+𝐴𝑚𝑎𝑥
+dove
+𝐶𝑖 = coefficiente attribuito al concorrente i-esimo
+𝐴𝑖 = ribasso percentuale del concorrente i-esimo
+𝐴𝑚𝑎𝑥 = ribasso percentuale più conveniente
+18.4 METODO DI CALCOLO DEI PUNTEGGI
+La commissione, terminata l’attribuzione dei coefficienti agli elementi qualitativi e quantitativi, procede, in relazione a ciascuna
+offerta, all’attribuzione dei punteggi per ogni singolo criterio secondo il seguente metodo: aggregativo compensatore.
+Il punteggio per il concorrente i-esimo è dato dalla seguente formula:
+𝑃𝑖 = ∑𝐶𝑥𝑖 ∙ 𝑃𝑥
+𝑛
+𝑥=1
+dove
+𝑃𝑖= punteggio del concorrente i-esimo
+𝐶𝑥𝑖 = coefficiente criterio di valutazione X per il concorrente i-esimo
+𝑃𝑥 =punteggio criterio X
+X = 1, 2, …, n [indicare il valore di n, ovvero il numero di criteri di valutazione]
+Il punteggio tecnico attribuito in relazione a ciascun elemento di valutazione dell’offerta tecnica terrà conto delle prime due
+cifre decimali dopo la virgola, mediante troncamento senza arrotondamento.
+18. COMMISSIONE GIUDICATRICE
+La commissione giudicatrice è nominata dopo la scadenza del termine per la presentazione delle offerte ed è composta da un
+numero dispari pari a n. 3 membri, esperti nello specifico settore cui si riferisce l’oggetto del contratto. In capo ai commissariCOMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 30 a 34
+non devono sussistere cause ostative alla nomina ai sensi dell’articolo 93 comma 5 del Codice. A tal fine viene richiesta, prima
+del conferimento dell’incarico, apposita dichiarazione.
+La composizione della commissione giudicatrice e i curricula dei componenti sono pubblicati sul sito istituzionale nella sezione
+“Amministrazione trasparente”.
+La commissione giudicatrice è responsabile della valutazione delle offerte tecniche ed economiche dei concorrenti, può riunirsi
+con modalità telematiche che salvaguardino la riservatezza delle comunicazioni ed opera attraverso la piattaforma di
+approvvigionamento digitale.
+Il RUP si avvale dell’ausilio della commissione giudicatrice ai fini della verifica dell’anomalia delle offerte.
+19. SVOLGIMENTO DELLE OPERAZIONI DI GARA
+La prima seduta telematica ha luogo il giorno indicato nel TIMING DI GARA.
+Le sedute pubbliche si svolgeranno telematicamente mediante l’utilizzo del servizio di Web Conference “ZOOM”. L’Operatore
+Economico, a partire dall’ora fissata per la seduta, entrando nel “Pannello Partecipante” cliccando sul tasto AVVIA
+TELECONFERENZA per partecipare alla seduta telematica. È onere degli O.E. dotarsi degli strumenti, quali applicazione zoom,
+webcam e microfono, per poter partecipare alla seduta.
+Seduta pubblica in streaming: la piattaforma è integrata con il sistema Zoom Meetings al fine di consentire la gestione di sedute
+pubbliche virtuali in videoconferenza.
+La PAD consente lo svolgimento delle sedute di gara preordinate all’esame:
+• della documentazione amministrativa;
+• delle offerte tecniche;
+• delle offerte economiche.
+La PAD garantisce il rispetto delle disposizioni del codice in materia di riservatezza delle operazioni e delle informazioni relative
+alla procedura di gara, nonché il rispetto dei principi di trasparenza.
+20. VERIFICA DOCUMENTAZIONE AMMINISTRATIVA
+La commissione giudicatrice delegata accede alla documentazione amministrativa di ciascun concorrente, mentre l’offerta
+tecnica e l’offerta economica restano, chiuse, segrete e bloccate dal sistema, e procede a:
+a. controllare la completezza della documentazione amministrativa presentata;
+b. verificare la conformità della documentazione amministrativa a quanto richiesto nel presente disciplinare;
+c. attivare la procedura di soccorso istruttorio di cui al precedente paragrafo 14, se necessario.
+Gli eventuali provvedimenti di esclusione dalla procedura di gara sono comunicati entro cinque giorni dalla loro adozione. È fatta
+salva la possibilità di chiedere agli offerenti, in qualsiasi momento nel corso della procedura, di presentare tutti i documenti
+complementari o parte di essi, qualora questo sia necessario per assicurare il corretto svolgimento della procedura.
+21. VALUTAZIONE DELLE OFFERTE TECNICHE ED ECONOMICHE.
+La data e l’ora in cui si procede all’apertura delle offerte tecniche sono comunicate tramite la PAD ai concorrenti ammessi alla
+presente fase di gara.
+La Commissione giudicatrice procede all’apertura delle offerte presentate.
+La commissione giudicatrice procede all’esame e valutazione delle offerte tecniche presentate dai concorrenti e all’assegnazione
+dei relativi punteggi applicando i criteri e le formule indicati nel bando e nel presente disciplinare. Gli esiti della valutazione sono
+registrati dalla PAD.
+La commissione giudicatrice rende visibile ai concorrenti:
+a. i punteggi tecnici attribuiti alle singole offerte tecniche;
+b. le eventuali esclusioni dalla gara dei concorrenti.
+Al termine delle operazioni di cui sopra la PAD consente la prosecuzione della procedura ai soli concorrenti ammessi alla
+valutazione delle offerte economiche.
+La Commissione giudicatrice procede all’apertura delle offerte economiche.
+La commissione giudicatrice procede alla valutazione delle offerte economiche, secondo i criteri e le modalità descritte nel
+disciplinare e, successivamente, all’individuazione dell’unico parametro numerico finale per la formulazione della graduatoria.COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 31 a 34
+Nel caso in cui le offerte di due o più concorrenti ottengano lo stesso punteggio complessivo, ma punteggi differenti per il prezzo
+e per tutti gli altri elementi di valutazione, è collocato primo in graduatoria il concorrente che ha ottenuto il miglior punteggio
+sul offerta tecnica.
+Nel caso in cui le offerte di due o più concorrenti ottengano lo stesso punteggio complessivo e gli stessi punteggi parziali per il
+prezzo e per l’offerta tecnica, i predetti concorrenti, su richiesta della stazione appaltante, presentano un’offerta migliorativa sul
+prezzo entro 5 (cinque) giorni. La richiesta è effettuata secondo le modalità previste al paragrafo 2.3.
+È collocato primo in graduatoria il concorrente che ha presentato la migliore offerta. Ove permanga l’ex aequo la commissione
+procede mediante sorteggio ad individuare il concorrente che verrà collocato primo nella graduatoria.
+La data e l’ora in cui si procede al sorteggio sono comunicate tramite la PAD secondo le modalità previste al paragrafo 2.3.
+Nel caso in cui le offerte con identico punteggio complessivo e identici punteggi parziali siano più di due la richiesta di offerta
+migliorativa, da effettuarsi nei termini sopra precisati, va presentata a tutti i concorrenti con offerte equivalenti. Ove permanga
+l’ex aequo, la commissione procede mediante sorteggio ad individuare il concorrente che verrà collocato primo nella graduatoria
+e chi sarà collocato al secondo posto ed eventualmente (in base al numero delle offerte risultanti in ex aequo) nei posti successivi.
+La data e l’ora in cui si procede al sorteggio sono comunicate tramite la PAD secondo le modalità previste nel paragrafo 2.3.
+La Commissione giudicatrice rende visibile ai concorrenti i prezzi offerti.
+All’esito delle operazioni di cui sopra, la Commissione giudicatrice redige la graduatoria.
+L’offerta è esclusa in caso di:
+- mancata separazione dell’offerta economica dall’offerta tecnica, ovvero inserimento di elementi concernenti il prezzo nella
+documentazione amministrativa o nell’offerta tecnica;
+- presentazione di offerte parziali, plurime, condizionate, alternative oppure irregolari in quanto non rispettano i documenti di
+gara, ivi comprese le specifiche tecniche, o anormalmente basse;
+- presentazione di offerte inammissibili in quanto la commissione giudicatrice ha ritenuto sussistenti gli estremi per
+l’informativa alla Procura della Repubblica per reati di corruzione o fenomeni collusivi o ha verificato essere in aumento
+rispetto all’importo a base di gara nei casi in cui il bando che non abbia previsto espressamente tale possibilità.
+- mancato superamento della soglia di sbarramento per l’offerta tecnica.
+22. VERIFICA DI ANOMALIA DELLE OFFERTE
+Sono considerate anormalmente basse le offerte che:
+• presentano un ribasso rilevante rispetto all’importo posto a base di gara;
+• presentano una non evidente coerenza tra il prezzo complessivamente offerto e la qualità, complessità e consistenza
+delle soluzioni tecniche proposte;
+• presentino ogni ulteriore elemento dell'offerta tecnica ed economica dal quale possa ragionevolmente desumersi una
+possibile insufficienza del corrispettivo offerto rispetto alle prestazioni contrattuali richieste.
+La stazione appaltante si riserva la facoltà di sottoporre a verifica un’offerta che, in base anche ad altri elementi, appaia
+anormalmente bassa.
+Nel caso in cui la prima migliore offerta appaia anormalmente bassa, il RUP, avvalendosi della commissione giudicatrice, ne valuta
+la congruità, serietà, sostenibilità e realizzabilità.
+Qualora tale offerta risulti anomala, si procede con le stesse modalità nei confronti delle successive offerte ritenute
+anormalmente basse, fino ad individuare la migliore offerta ritenuta non anomala.
+Il concorrente allega, in sede di presentazione dell’offerta economica, le giustificazioni relative alle voci di prezzo e di costo. La
+mancata presentazione anticipata delle giustificazioni non è causa di esclusione.
+Il RUP [o il Responsabile di fase] richiede al concorrente la presentazione delle spiegazioni, se del caso, indicando le componenti
+specifiche dell’offerta ritenute anomale.
+A tal fine, assegna un termine non superiore a quindici giorni dal ricevimento della richiesta.
+Il RUP esaminate le spiegazioni fornite dall’offerente, ove le ritenga non sufficienti ad escludere l’anomalia, può chiedere, anche
+mediante audizione orale, ulteriori chiarimenti, assegnando un termine perentorio per il riscontro.
+Il RUP esclude le offerte che, in base all’esame degli elementi forniti con le spiegazioni risultino, nel complesso, inaffidabili.
+23. AGGIUDICAZIONE DELL’APPALTO E STIPULA DEL CONTRATTO
+La proposta di aggiudicazione è formulata in favore del concorrente che ha presentato la migliore offerta.
+Qualora nessuna offerta risulti conveniente o idonea in relazione all’oggetto del contratto, la stazione appaltante può decidere,COMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 32 a 34
+entro 30 giorni dalla conclusione delle valutazioni delle offerte, di non procedere all’aggiudicazione.
+La stazione appaltante si riserva di procedere all’aggiudicazione anche in caso di presentazione di una sola offerta.
+Non si procede all’aggiudicazione dell’appalto all’offerente che ha presentato l’offerta economicamente più vantaggiosa qualora
+venga accertato che tale offerta non soddisfa gli obblighi in materia ambientale, sociale e del lavoro stabiliti dalla normativa
+europea e nazionale, dai contratti collettivi o dalle disposizioni internazionali elencate nell’allegato X della direttiva 2014/24/UE.
+L’aggiudicazione è disposta all’esito positivo della verifica del possesso dei requisiti prescritti dal presente disciplinare, fatta salva
+l’eccezione relativa all’acquisizione della documentazione antimafia, ed è immediatamente efficace.
+Sono sottoposti alla verifica dell’assenza dei motivi di esclusione e del rispetto dei criteri di selezione, oltre al concorrente
+risultato primo, il secondo in graduatoria. Gli eventuali provvedimenti di esclusione dalla procedura di gara sono comunicati
+entro cinque giorni dalla loro adozione.
+È fatta salva la possibilità di chiedere agli offerenti, in qualsiasi momento nel corso della procedura, di presentare tutti i
+documenti complementari o parte di essi, qualora questo sia necessario per assicurare il corretto svolgimento della procedura.
+La verifica è effettuata tramite il FVOE. In caso di malfunzionamento, anche parziale, del fascicolo virtuale dell’operatore
+economico o delle piattaforme, banche dati o sistemi di interoperabilità ad esso connessi, la stazione appaltante si riserva di
+aggiudicare dopo che sono trascorsi trenta giorni dalla proposta di aggiudicazione. In tal caso richiede un’autocertificazione
+all’offerente, resa ai sensi del d.P.R. 28 dicembre 2000, n. 445, che attesti il possesso dei requisiti e l’assenza delle cause di
+esclusione che, a causa del predetto malfunzionamento, non è stato possibile verificare.
+Per le certificazioni che, allo stato, non sono ancora verificabili tramite il fascicolo virtuale dell’operatore economico, la stazione
+appaltante procede direttamente alla verifica presso gli Enti certificatori e, decorsi inutilmente 30 giorni dalla richiesta, si riserva
+di aggiudicare previa acquisizione di un’autocertificazione dall’operatore economico, resa ai sensi del d.P.R. 28 dicembre 2000,
+n. 445, che attesti il possesso dei requisiti e l’assenza delle cause di esclusione che non è stato possibile verificare.
+In caso di esito negativo delle verifiche, si procede all’esclusione e all’eventuale segnalazione all’ANAC in presenza delle
+condizioni di cui all’articolo 96, comma 15.
+Ove ne ricorrono le condizioni, si procede altresì all’incameramento del la garanzia provvisoria.
+Successivamente si procede a ricalcolare i punteggi e a riformulare la graduatoria procedendo altresì, alle verifiche nei termini
+sopra indicati. Nell’ipotesi di ulteriore esito negativo delle verifiche si procede nei termini sopra detti.
+Il contratto è stipulato non prima di 32 giorni dall’invio dell’ultima delle comunicazioni del provvedimento di aggiudicazione e
+comunque entro 60 giorni dall’aggiudicazione, salvo quanto previsto dall’articolo 18 comma 2 del Codice.
+A seguito di richiesta motivata proveniente dall’aggiudicatario la data di stipula del contratto può essere differita purché ritenuta
+compatibile con la sollecita esecuzione del contratto stesso.
+La garanzia provvisoria dell’aggiudicatario è svincolata automaticamente al momento della stipula del contratto; la garanzia
+provvisoria degli altri concorrenti è svincolata con il provvedimento di aggiudicazione e perde, in ogni caso, efficacia entro 30
+giorni dall’aggiudicazione.
+All’atto della stipulazione del contratto, l’aggiudicatario deve presentare la garanzia definitiva da calcolare sull’importo
+contrattuale, secondo le misure e le modalità previste dall’articolo 117 del Codice.
+Se la stipula del contratto non avviene nel termine per fatto della stazione appaltante, l’aggiudicatario può farne constatare il
+silenzio inadempimento o, in alternativa, può sciogliersi da ogni vincolo mediante atto notificato. All’aggiudicatario non spetta
+alcun indennizzo, salvo il rimborso delle spese contrattuali.
+Se la stipula del contratto non avviene nel termine fissato per fatto dell’aggiudicatario può costituire motivo di revoca
+dell’aggiudicazione.
+La mancata o tardiva stipula del contratto al di fuori delle ipotesi predette, costituisce violazione del dovere di buona fede, anche
+in pendenza di contenzioso.
+L’aggiudicatario deposita, prima o contestualmente alla sottoscrizione del contratto di appalto, i contratti continuativi di
+cooperazione, servizio e/o fornitura di cui all’articolo 119, comma 3, lett. d) del Codice.
+L’affidatario comunica, per ogni sub-contratto che non costituisce subappalto, l’importo e l’oggetto del medesimo, nonché il
+nome del sub-contraente, prima dell’inizio della prestazione.
+Il contratto è stipulato mediante atto pubblico notarile informatico ai dall’articolo 18 del Codice.
+Sono a carico dell’aggiudicatario tutte le spese contrattuali, gli oneri fiscali quali imposte e tasse - ivi comprese quelle di registro
+ove dovute - relative alla stipulazione del contratto.
+In caso di interpello a seguito di risoluzione, recesso o dichiarazione giudiziale di inefficacia del contratto in corso di esecuzione,
+il nuovo affidamento avviene alle medesime condizioni già proposte dall’ originario aggiudicatario in sede di offerta [oppure, inCOMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 33 a 34
+alternativa,] alle condizioni proposte dell’operatore economico interpellato.
+24.OBBLIGHI RELATIVI ALLA TRACCIABILITÀ DEI FLUSSI FINANZIARI
+Il contratto d’appalto, quelli di subappalto e i subcontratti sono soggetti agli obblighi in tema di tracciabilità dei flussi finanziari di
+cui alla legge 13 agosto 2010, n. 136
+L’affidatario deve comunicare alla stazione appaltante:
+- gli estremi identificativi dei conti correnti bancari o postali dedicati, con l'indicazione dell'opera/servizio/fornitura alla quale
+sono dedicati;
+- le generalità e il codice fiscale delle persone delegate ad operare sugli stessi;
+- ogni modifica relativa ai dati trasmessi.
+La comunicazione deve essere effettuata entro sette giorni dall'accensione del conto corrente ovvero, nel caso di conti correnti
+già esistenti, dalla loro prima utilizzazione in operazioni finanziarie relative ad una commessa pubblica. In caso di persone
+giuridiche, la comunicazione de quo deve essere sottoscritta da un legale rappresentante ovvero da un soggetto munito di apposita
+procura. L'omessa, tardiva o incompleta comunicazione degli elementi informativi comporta, a carico del soggetto inadempiente,
+l'applicazione di una sanzione amministrativa pecuniaria da 500 a 3.000 euro.
+Il mancato adempimento agli obblighi previsti per la tracciabilità dei flussi finanziari relativi all’appalto comporta la risoluzione di
+diritto del contratto.
+In occasione di ogni pagamento all’appaltatore o di interventi di controllo ulteriori si procede alla verifica dell’assolvimento degli
+obblighi relativi alla tracciabilità dei flussi finanziari.
+Il contratto è sottoposto alla condizione risolutiva in tutti i casi in cui le transazioni siano state eseguite senza avvalersi di banche
+o di Società Poste Italiane S.p.a. o anche senza strumenti diversi dal bonifico bancario o postale che siano idonei a garantire la
+piena tracciabilità delle operazioni per il corrispettivo dovuto in dipendenza del contratto.
+25. CODICE DI COMPORTAMENTO
+Nello svolgimento delle attività oggetto del contratto di appalto, l’aggiudicatario deve uniformarsi ai principi e, per quanto
+compatibili, ai doveri di condotta richiamati nel Decreto del Presidente della Repubblica 16 aprile 2013 n. 62 e nel codice di
+comportamento di questa stazione appaltante e nel Piano Triennale di Prevenzione della Corruzione e della Trasparenza, nonché
+nella sottosezione Rischi corruttivi e trasparenza del PIAO.
+In seguito alla comunicazione di aggiudicazione e prima della stipula del contratto, l’aggiudicatario ha l’onere di prendere visione
+dei predetti documenti pubblicati sul sito della stazione appaltante
+https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/amministrazione_trasparente/_campania/
+_parco_nazionale_del_vesuvio/010_dis_gen/020_att_gen/
+26. ACCESSO AGLI ATTI
+L’accesso agli atti della procedura è assicurato in modalità digitale mediante acquisizione diretta dei dati e delle informazioni
+inseriti nelle PAD a decorrere dalla comunicazione digitale dell’aggiudicazione.
+A tutti i partecipanti non esclusi in via definitiva sono messi a disposizione, mediante la PAD, l’offerta dell’operatore economico
+risultato aggiudicatario, i verbali di gara e gli atti, i dati e le informazioni che sono stati valutati ai fini dell’aggiudicazione. La
+disponibilità dei documenti è garantita è garantita attraverso la creazione di un apposito contenitore accessibile a tutti i
+partecipanti secondo specifiche modalità e comunicate agli interessati a mezzo PAD.
+Ai partecipanti collocatisi nei primi cinque posti della graduatoria sono rese disponibili, reciprocamente, le offerte presentate dagli
+stessi mediante la creazione di un apposito contenitore accessibile soltanto ai primi cinque classificati secondo specifiche modalità.
+La disponibilità della documentazione è comunicata agli interessati con la comunicazione di aggiudicazione.
+I partecipanti collocatisi oltre il quinto posto della graduatoria possono accedere alle offerte dei concorrenti diversi dal primo
+presentando apposita istanza ai sensi degli articoli 3 bis e 22 della legge n. 241/90. L’accesso è consentito mediante un apposito
+contenitore.
+Nel caso in cui sia richiesto l’oscuramento di parti delle offerte e dei giustificativi, le decisioni in ordine all’accoglimento o al rigetto
+della richiesta sono rese note dal Responsabile unico di progetto al momento della comunicazione digitale dell’aggiudicazione. Le
+decisioni di cui sopra possono essere impugnate innanzi al Tribunale amministrativo di competenza nel termine di dieci giorni dalla
+comunicazione. Prima del decorso di tale termine le offerte e i giustificativi dei primi cinque classificati sono messi reciprocamente
+a disposizione, con le modalità suindicate, nella versione oscurata.
+Fatti salvi i casi di esclusione di cui all’articolo 35, comma 4, del codice, gli atti della procedura sono resi accessibili ai soggetti cheCOMUNE DI ALBANELLA – ENTE PARCO NAZIONALE DEL VESUVIO
+Piazza Cavalieri di Vittorio Veneto 6
+Codice fiscale / P. IVA: 82002390654 – / P. IVA: 00775890650
+protocollo@pec.comune.albanella.sa.it
+Pag. 34 a 34
+presentino apposita istanza di accesso civico ai sensi dell’articolo 5 del decreto legislativo 14/3/2013, n. 33. L’esercizio del diritto
+di accesso è differito nei casi indicati al comma 2 dell’articolo 35 del codice.
+27.DEFINIZIONE DELLE CONTROVERSIE
+Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale Amministrativo di Napoli.
+28. TRATTAMENTO DEI DATI PERSONALI
+I dati raccolti, ivi inclusi quelli acquisiti tramite il FVOE, sono trattati e conservati ai sensi del Regolamento UE n. 2016/679 relativo
+alla protezione delle persone fisiche con riguardo al trattamento dei dati personali, nonché alla libera circolazione di tali dati, del
+decreto legislativo 30 giugno 2003, n.196 recante il “Codice in materia di protezione dei dati personali”, del decreto della
+Presidenza del Consiglio dei ministri n. 148/21 e dei relativi atti di attuazione. In particolare, si forniscono le seguenti informazioni
+sul trattamento dei dati personali: nell’ambito della procedura in oggetto, il fornitore della Piattaforma di e-procurement assume
+il ruolo di “Responsabile del Trattamento”, mantenendo il l’Ente Parco Nazionale del Vesuvio il ruolo di “Titolare del Trattamento”.
+Lì, 30/11/2026
+Il R.U.P. della S.A. Qualificata
+ F.to* ing. [nome]
+ *(firmato digitalmente)
+Allegati: modelli per la partecipazione:
+(art. 48, comma 2, d.P.R. n. 445 del 2000)
+- Allegato A – Domanda di partecipazione;
+- Allegato NT - “NORME TECNICHE DI FUNZIONAMENTO DEL SISTEMA DI E-PROCUREMENT”

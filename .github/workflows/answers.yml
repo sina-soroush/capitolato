@@ -1,0 +1,42 @@
+name: Answers
+
+# All questions, with a language model on GitHub's own computer. This takes hours, so it is only
+# started by hand. Put the results.json that it makes into api/evals/ to show it on the website.
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: A model from ollama.com that can use tools
+        default: gemma4:e2b
+      embedding_model:
+        description: An embedding model from ollama.com
+        default: granite-embedding:278m
+      every:
+        description: Use only every nth question, to try something quickly
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    name: Measure
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      LLM_MODEL: ${{ inputs.model }}
+      EMBEDDING_MODEL: ${{ inputs.embedding_model }}
+      EVERY: ${{ inputs.every }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: cp .env.example .env
+      - run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet # Room for the model.
+      - run: docker compose up --build --wait db ollama
+      - name: Ask everything
+        run: |
+          docker compose run --rm --user "$(id -u)" -e LLM_MODEL -e EMBEDDING_MODEL api python -m evals.run --save --every "$EVERY" | tee answers.txt
+          sed -n '/^###/,$p' answers.txt >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: results
+          path: api/evals/results.json

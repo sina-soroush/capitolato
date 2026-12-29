@@ -39,6 +39,18 @@ jobs:
       - run: docker compose run --rm --no-deps web npm test
       - run: docker compose run --rm --no-deps web npm run build -- --outDir /tmp/dist
 
+  search:
+    name: Finding the right page
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - run: cp .env.example .env
+      - run: docker compose up --build --wait db ollama
+        env:
+          LLM_MODEL: "" # The search only needs the smaller model.
+      - run: docker compose run --rm api python -m evals.run search --at-least 0.9
+
   start:
     name: One command starts everything
     runs-on: ubuntu-latest

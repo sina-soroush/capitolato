@@ -1,0 +1,1907 @@
+Sogesid Spa
+Società a socio unico
+Via Nomentana, 41
+000161 Roma
+T +39 06 42.08.21
+sogesid@sogesid.it
+www.sogesid.it
+sogesid@pec.sogesid.it
+Cap. Soc. 54.820.920,00 interamente versato
+N. reg. imprese di Roma Rm091 – 1994 – 3718 – REA 793158
+Cod. Fisc. e P.IVA 04681091007
+Procedura aperta per l’affidamento di una piattaforma di e-Procurement, erogata in modalità SaaS
+qualificata ACN e dei relativi servizi connessi.
+CIG: BE226E84FC
+______________________________________________________________________________________________
+DISCIPLINARE DI GARA
+______________________________________________________________________________________________2
+Sommario
+1 Premesse 3
+2 Documentazione di gara, chiarimenti e comunicazioni 3
+2.1 Documenti di gara 3
+2.2 Chiarimenti 3
+2.3 Comunicazioni 4
+3 Oggetto dell’appalto e importo 4
+4 Durata dell’appalto opzioni e rinnovi 5
+4.1 Durata 5
+4.2 Revisione dei prezzi 5
+5 Soggetti ammessi in forma singola e associata e condizioni di partecipazione 6
+6 Requisiti di ordine generale e altre cause di esclusione 6
+7 Requisiti speciali e mezzi di prova 7
+7.1 Requisiti di idoneità professionale 8
+7.2 Requisiti di capacità economica e finanziaria 8
+7.3 Requisiti di capacità tecnica e professionale 8
+7.4 Indicazioni per i raggruppamenti temporanei, consorzi ordinari, aggregazioni di imprese di rete, geie 8
+7.5 Indicazioni sui requisiti speciali nei consorzi di cooperative e di imprese artigiane e i consorzi stabili 9
+8 Avvalimento 9
+9 Subappalto 9
+10 Requisiti di partecipazione e/o condizioni di esecuzione 10
+11 Garanzia provvisoria 11
+12 Pagamento del contributo a favore dell’ANAC 13
+13 Modalità di presentazione delle offerte e sottoscrizione dei documenti di gara 13
+14 Caricamento della documentazione di gara in piattaforma 14
+15 Soccorso istruttorio 15
+16 Contenuto della documentazione amministrativa - “Busta amministrativa” 15
+16.1 Dichiarazione dell’operatore economico – “Allegato A)” 16
+16.2 Documentazione ulteriore per i soggetti associati 18
+16.3 Documentazione in caso di avvalimento 19
+17 Imposta di bollo 19
+18 Contenuto dell’offerta tecnica – “Busta tecnica” 19
+19 Contenuto dell’offerta economica – “Busta economica” 21
+20 Criterio di aggiudicazione 21
+20.1 Criteri di valutazione dell’offerta tecnica 21
+20.2 Metodo di attribuzione del coefficiente e calcolo del punteggio dell’offerta tecnica 27
+20.3 Metodo di calcolo del punteggio dell’offerta economica 28
+20.4 Definizione dell’unico parametro numerico finale per la formulazione della graduatoria, ai sensi
+dell’art.108, comma 8 del Codice 28
+21 Commissione giudicatrice 28
+22 Svolgimento operazioni di gara 28
+22.1 Apertura delle “Buste amministrative” – verifica della documentazione amministrativa 29
+22.2 Apertura delle “Buste tecniche” e delle “Buste economiche” – valutazione della documentazione tecnica ed
+economica 29
+23 Verifica di anomalia delle offerte 30
+24 Aggiudicazione dell’appalto e stipula del contratto 30
+25 Obblighi relativi alla tracciabilità dei flussi finanziari 33
+26 Codice di comportamento 33
+27 Accesso agli atti 33
+28 Definizione delle controversie 33
+29 Trattamento dei dati personali 34
+30 Consenso al trattamento dei dati personali 343
+1 Premesse
+La Sogesid S.p.A. (di seguito anche “Sogesid” o “Stazione Appaltante”) svolge attività di committenza ausiliaria, ai
+sensi e per gli effetti dell’art.62, comma 11, e dell’art.3, comma 1, lett. z) dell’All. I.1 del Decreto legislativo 31 marzo
+2023, n.36 - Codice dei contratti pubblici - come integrato e modificato dal Decreto legislativo 31 dicembre 2024, n.209
+(di seguito anche “Codice”).
+Sogesid rientra nella definizione di “organismo di diritto pubblico” di cui all’art.1 comma 1 lettera e) dell’allegato I.1
+del D.lgs. 31 marzo 2023, n.36 (di seguito anche solo “Codice”) e, pertanto, per l’acquisizione di lavori, beni e/o servizi,
+è tenuta all’osservanza delle disposizioni contenute nel predetto Codice.
+Con decisione di contrarre Prot. n.C-0003471 del 09/12/2026, Sogesid ha deliberato di dare corso
+all’approvvigionamento di una piattaforma di e-Procurement iscritta al Registro Piattaforme Certificate (RPC) di
+ANAC di cui all’art.26, co.3 del Codice, erogata in modalità SaaS qualificata ACN, e dei relativi servizi connessi.
+L’affidamento dell’appalto avverrà mediante procedura aperta - sopra soglia comunitaria - con applicazione del criterio
+dell’offerta economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità prezzo, ai sensi degli
+artt.71 e 108 del Codice dei contratti pubblici (in seguito: “Codice”).
+A norma dell’art.17, comma 3, del Codice la procedura di gara dovrà concludersi entro il termine di nove mesi, salvo il
+verificarsi delle ipotesi di proroga previste all’art.1, commi 4 e 5, dell’allegato 1.3 del Codice.
+L’appalto è finanziato con fondi a bilancio della Stazione Appaltante.
+L’affidamento è previsto nei documenti di programmazione di cui all’articolo 37 del D.lgs. n.36/2023;
+Il presente Disciplinare di gara contiene le norme relative alle modalità di partecipazione alla procedura, le modalità di
+compilazione e presentazione dell’offerta, i documenti da presentare a corredo della stessa, la procedura di
+aggiudicazione, nonché le ulteriori informazioni relative all’appalto per l’aggiudicazione del contratto.
+AMMINISTRAZIONE AGGIUDICATRICE
+Sogesid S.p.A.
+Via Nomentana, 41 - 00161 Roma
+Tel: 06420821
+E-mail: sogesid@sogesid.it
+Pec: sogesid@pec.sogesid.it
+Indirizzo Internet: www.sogesid.it
+Il Responsabile del Progetto, ai sensi dell’art.15 del Codice, è l’Avv. [nome] giusta nomina Prot.C-0001940 del
+09/06/2026.
+Il luogo di svolgimento del servizio è il territorio del Comune di Roma [Codice NUTS ITI43].
+2 Documentazione di gara, chiarimenti e comunicazioni
+2.1 Documenti di gara
+La documentazione di gara comprende:
+a) disciplinare di gara;
+b) dichiarazione dell’operatore economico – All. A);
+c) documento di gara unico europeo – All. B);
+d) schema dichiarazione di avvalimento – All. C);
+e) dichiarazione familiari conviventi – All. D);
+f) dichiarazione CCNL applicato – All. E);
+g) patto di integrità con la Sogesid S.p.A. – All. F);
+h) modello di offerta temporale – All. G);
+i) modello di offerta economica – All. H);
+j) schema di contratto – All. I);
+k) capitolato speciale – All. L);
+l) regolamento vigente Albo Operatori Economici – All. M);
+m) regole tecniche per l’utilizzo della stessa sono accessibili link https://sogesid.tuttogare.it/download-norme.php
+2.2 Chiarimenti
+É possibile chiedere chiarimenti sulla presente procedura (con esclusione dei quesiti di natura informatica connessi alle
+modalità di utilizzo del Portale, per i quali si rinvia al numero dedicato 06-94507029 attivo dal lunedì al venerdì dalle
+ore 09:00 alle ore 18:00 oppure all’invio di richiesta scritta all’indirizzo assistenza@tuttogare.it) mediante la sezione
+della Piattaforma riservata alle richieste di chiarimenti “Richiedi chiarimento”, previa registrazione alla Piattaforma
+stessa.
+Le richieste devono essere inoltrate almeno 8 (otto) giorni prima della scadenza del termine fissato per la presentazione4
+delle offerte e devono essere formulate esclusivamente in lingua italiana.
+Ai sensi dell’art.88 comma 3 del Codice, le risposte a tutte le richieste presentate in tempo utile verranno fornite almeno
+6 (sei) giorni prima della scadenza del termine fissato per la presentazione delle offerte, mediante pubblicazione delle
+richieste in forma anonima e delle relative risposte sulla Piattaforma alla voce “Chiarimenti” e sul sito istituzionale
+https://sogesid.tuttogare.it/gare/index.php. La Piattaforma invia automaticamente agli operatori economici una
+segnalazione di avviso, pertanto, si invitano i concorrenti a visionare costantemente tale sezione della Piattaforma.
+Non viene fornita risposta alle richieste presentate con modalità diverse da quelle sopra indicate e non sono ammessi
+chiarimenti telefonici.
+2.3 Comunicazioni
+Tutte le comunicazioni e gli scambi di informazioni tra stazione appaltante e operatori economici sono eseguiti in
+conformità con quanto disposto dal decreto legislativo n.82/05, tramite le piattaforme di approvvigionamento digitale
+e, per quanto non previsto dalle stesse, nella apposita sezione denominata “Comunicazioni” ovvero mediante utilizzo
+del domicilio digitale estratto da uno degli indici di cui agli articoli 6-bis, 6-ter, 6-quater, del decreto legislativo n.82/05
+o, per gli operatori economici transfrontalieri, attraverso un indirizzo di servizio elettronico di recapito certificato
+qualificato ai sensi del Regolamento eIDAS.
+È onere esclusivo dell’operatore economico prenderne visione. La Piattaforma invia automaticamente agli operatori
+economici una segnalazione di avviso a mezzo pec.
+Le comunicazioni relative: a) all’aggiudicazione; b) all’esclusione; c) alla decisione di non aggiudicare l’appalto; d) alla
+data di avvenuta stipulazione del contratto con l’aggiudicatario avvengono attraverso un indirizzo di servizio elettronico
+di recapito certificato qualificato ai sensi del Regolamento eIDAS, inserito dall’operatore economico in fase di
+registrazione in Piattaforma.
+È, inoltre, onere dell’Operatore Economico verificare costantemente e tenere sotto controllo la pagina pubblica della
+Piattaforma, riservata alla presente procedura di gara.
+Eventuali problemi temporanei nell’utilizzo di tali forme di comunicazione, dovranno essere tempestivamente segnalate
+alla stazione appaltante; diversamente la medesima declina ogni responsabilità per il tardivo o mancato recapito delle
+comunicazioni.
+In caso di malfunzionamento della piattaforma, la stazione appaltante provvederà all’invio di qualsiasi comunicazione
+al domicilio digitale presente negli indici di cui ai richiamati articoli 6-bis,6-ter, 6-quater del decreto legislativo n.82/05.
+In caso di raggruppamenti temporanei, GEIE, aggregazioni di rete o consorzi ordinari, anche se non ancora costituiti
+formalmente, la comunicazione recapitata al mandatario/capofila si intende validamente resa a tutti gli operatori
+economici raggruppati, aggregati o consorziati.
+In caso di consorzi di cui all’art.65, comma 2, lett. b), c) e d) del Codice, la comunicazione recapitata al consorzio si
+intende validamente resa a tutte le consorziate.
+In caso di avvalimento, la comunicazione recapitata all’offerente nei modi sopra indicati si intende validamente resa a
+tutti gli operatori economici ausiliari.
+In caso di subappalto, la comunicazione recapitata all’offerente si intende validamente resa a tutti i subappaltatori
+indicati.
+3 Oggetto dell’appalto e importo
+L’appalto ha per oggetto l’approvvigionamento di una piattaforma di e-Procurement iscritta al Registro Piattaforme
+Certificate (RPC) di ANAC di cui all’art.26, co.3 del Codice, erogata in modalità SaaS qualificata ACN e dei relativi
+servizi connessi, come meglio descritto all’interno del Capitolato Speciale.
+L’appalto è costituito da un unico lotto poiché i servizi oggetto di affidamento sono strettamente interconnessi e la
+relativa gestione in modo unitario è indispensabile per garantire la loro efficienza. Nella seguente tabella è indicata la
+descrizione dei servizi oggetto dell’appalto.
+Tabella 1
+Descrizione CPV Codice
+Ateco
+P (principale)
+S (Secondaria) Importo
+Servizio in modalità SaaS di una
+piattaforma di e-Procurement e
+servizi collegati
+72500000-0 - Servizi informatici
+48490000-9 - Pacchetti software per appalti 63.10.21 P €360.000,00
+A) Importo a base di gara €360.000,00
+B) Costi della sicurezza da interferenze non soggetti a ribasso € 0,00
+A) + B) Importo complessivo €360.000,00
+L’incidenza del costo della manodopera è pari al 45% (quarantacinque per cento) del corrispettivo e, pertanto, pari ad
+€162.000,00 (euro centosessantaduemila/00).5
+L’aggiudicatario sarà tenuto a garantire l’applicazione del contratto collettivo nazionale e territoriale (CCNL)
+“Elaborazione dati” codice H601 ovvero di un altro contratto che garantisca le stesse tutele economiche e normative
+per i propri lavoratori e per quelli in subappalto.
+Gli operatori economici possono indicare nella propria offerta un differente contratto collettivo da essi applicato, purché
+garantisca ai dipendenti le stesse tutele di quello indicato dalla Stazione Appaltante in riferimento all’art.11, comma 3
+del D.lgs. n.36/2023. Ai sensi dell’art.5 dell’Allegato I.01 al Codice per consentire a questa Stazione appaltante di
+verificare la congruità dell‘offerta, ai sensi dell‘articolo 110, gli operatori economici che hanno indicato un diverso
+contratto collettivo devono allegare nella busta - documentazione amministrativa la dichiarazione di equivalenza di cui
+all‘articolo 11, comma 4. Prima di procedere all‘aggiudicazione, la stazione appaltante verifica la dichiarazione di
+equivalenza presentata dall‘operatore economico individuato.
+N.B.: Non sono ammissibili offerte che indichino un importo della manodopera inferiore ai trattamenti salariali minimi
+inderogabili stabiliti dalla legge o da fonti autorizzate dalla legge, come previsto dall’art.110, comma 4, lett. a) del D.lgs.
+n.36/2023, in combinato disposto con quanto previsto dall’art.11 e dall’art.41 commi 13 e 14 del richiamato Codice.
+(cfr. Consiglio di Stato, Sezione V, n.5665 del 9 giugno 2023 e risposta al Quesito del Supporto Giuridico del MIT,
+Codice identificativo n.2154 del 19/07/2023.
+Ai sensi dell’art.26, comma 3-bis, del D.Lgs. n.81/2008, trattandosi di servizio erogato in modalità cloud/SaaS da
+remoto e in assenza di interferenze, non sussiste l’obbligo di redazione del Documento Unico di Valutazione dei Rischi
+da Interferenze (DUVRI) e i relativi costi per la sicurezza sono pari a € 0,00.
+L’importo complessivo posto a base di gara ammonta dunque ad €360.000,00, al netto di IVA e/o di altre imposte e
+contributi di legge.
+4 Durata dell’appalto opzioni e rinnovi
+4.1 Durata
+L’appalto avrà la durata di 36 mesi consecutivi decorrenti dalla data di collaudo della piattaforma. La piattaforma e con
+tutti i moduli obbligatori devono essere rilasciati in esercizio entro 2 mesi dalla data di consegna del servizio (Kick-off).
+La durata del contratto è quindi pari a 38 mesi a partire dalla consegna del servizio.
+Opzione di proroga del contratto: la stazione appaltante si riserva di esercitare l’opzione di proroga contrattuale, ai
+sensi dell’art.120, comma 10 del Codice, per ulteriori 24 mesi ai medesimi prezzi, patti e condizioni, stabiliti nel
+contratto. L’importo stimato di tale opzione è pari a €200.000,00, al netto di IVA. L’esercizio di tale facoltà è
+comunicato all’appaltatore almeno 30 giorni prima della scadenza del contratto.
+Il valore globale stimato dell’appalto è pari ad €560.000,00 (euro cinquecentosessantamila/00), al netto di Iva così
+suddiviso:
+Tabella 2
+Importo complessivo (A+B) € 360.000,00
+Importo per l’opzione di proroga contrattuale € 200.000,00
+Valore globale stimato € 560.000,00
+4.2 Revisione dei prezzi
+Al verificarsi delle particolari condizioni di natura oggettiva indicate al primo capoverso, si applica la revisione dei
+prezzi anche ai contratti di subappalto e ai subcontratti comunicati alla stazione appaltante.
+Qualora nel corso di esecuzione del contratto, al verificarsi di particolari condizioni di natura oggettiva, si determina
+una variazione, in aumento o in diminuzione, del costo del servizio superiore al cinque per cento dell’importo
+complessivo, i prezzi sono aggiornati automaticamente, nella misura dell’ottanta per cento del valore eccedente la
+variazione del 5 per cento applicata alle prestazioni da eseguire.
+Ai fini della determinazione della variazione dei costi e dei prezzi si utilizza l’indice ISTAT dei prezzi alla produzione
+dei servizi (PPS - BtoB) relativo al settore economico ATECO 63, individuato in conformità alla Tabella D2
+dell'Allegato II.2-bis al Codice in relazione ai CPV 72500000-0 e 48490000-9, in applicazione di quanto previsto
+all’articolo 8 dello Schema di Contratto.
+Al verificarsi delle particolari condizioni di natura oggettiva indicate al primo capoverso, si applica la revisione dei
+prezzi anche ai contratti di subappalto e ai subcontratti comunicati alla stazione appaltante.
+Il calcolo della variazione dell'indice di riferimento e la determinazione dell'importo revisionale sono effettuati dalla
+Stazione Appaltante secondo le modalità, i criteri e le tempistiche stabiliti dall'art.12 dell'Allegato II.2-bis al D.lgs.
+n.36/2023, confrontando il valore definitivo dell'indice rilevato alla scadenza del periodo di osservazione con il6
+corrispondente valore relativo al mese del provvedimento di aggiudicazione, ovvero al mese di scadenza del termine
+massimo per l'aggiudicazione nei casi di sospensione o proroga dei termini previsti dall'art.1, co.3, 4 e 5, dell'Allegato
+I.3 al Codice.
+La revisione opera esclusivamente sulle prestazioni ancora da eseguire a decorrere dalla data di maturazione del
+presupposto e non ha effetto retroattivo sulle prestazioni già eseguite e contabilizzate.
+5 Soggetti ammessi in forma singola e associata e condizioni di partecipazione
+Gli operatori economici possono partecipare alla presente gara in forma singola o associata.
+Ai soggetti costituiti in forma associata si applicano le disposizioni di cui agli articoli 67 e 68 del Codice.
+I consorzi di cui all’articolo 65, comma 2, lett. d) del Codice che intendono eseguire le prestazioni tramite le proprie
+consorziate sono tenuti ad indicare in sede di offerta per quali consorziati il consorzio concorre; in mancanza si intenderà
+che il Consorzio concorre in proprio.
+I consorzi di cui all’articolo 65, comma 2, lett. b) e c) del Codice sono tenuti ad indicare in sede di offerta per quali
+consorziati il consorzio concorre.
+Quando la consorziata designata è, a sua volta, un consorzio di cui all’articolo 65, comma 2, lettere b) e c), è tenuto
+anch’esso a indicare, in sede di offerta, le consorziate per le quali concorre.
+È fatto divieto di partecipare a più di un consorzio stabile.
+Il concorrente che partecipa alla gara in una delle forme di seguito indicate è escluso nel caso in cui la stazione appaltante
+accerti la sussistenza di rilevanti indizi tali da far ritenere che le offerte degli operatori economici siano imputabili ad
+un unico centro decisionale a cagione di accordi intercorsi con altri operatori economici partecipanti alla stessa gara:
+- partecipazione in più di un raggruppamento temporaneo o consorzio ordinario di concorrenti o aggregazione di
+operatori economici aderenti al contratto di rete (nel prosieguo, aggregazione di retisti)
+- partecipazione sia in raggruppamento o consorzio ordinario di concorrenti sia in forma individuale;
+- partecipazione sia in aggregazione di retisti sia in forma individuale. Tale esclusione non si applica alle retiste non
+partecipanti all’aggregazione, le quali possono presentare offerta, per la medesima gara, in forma singola o associata;
+- partecipazione di un consorzio di cui all’articolo 65, comma 2, lett. b), c) e d) del Codice che ha designato una
+consorziata esecutrice la quale, a sua volta, partecipa in una qualsiasi altra forma.
+Nel caso venga accertato quanto sopra, si provvede ad informare gli operatori economici coinvolti i quali possono, entro
+5 giorni, dimostrare che la circostanza non ha influito sulla gara, né è idonea a incidere sulla capacità di rispettare gli
+obblighi contrattuali.
+Le aggregazioni di retisti di cui all’articolo 65, comma 2, lettera g) del Codice, rispettano la disciplina prevista per i
+raggruppamenti temporanei in quanto compatibile. In particolare:
+a) nel caso in cui la rete sia dotata di organo comune con potere di rappresentanza e soggettività giuridica (cd. Rete –
+soggetto), l’aggregazione di retisti partecipa a mezzo dell’organo comune, che assume il ruolo del mandatario, qualora
+in possesso dei relativi requisiti. L’organo comune può indicare anche solo alcuni tra i retisti per la partecipazione alla
+gara ma deve obbligatoriamente far parte di questi;
+b) nel caso in cui la rete sia dotata di organo comune con potere di rappresentanza ma priva di soggettività giuridica
+(cd. Rete - contratto), l’aggregazione di retisti partecipa a mezzo dell’organo comune, che assume il ruolo del
+mandatario, qualora in possesso dei requisiti previsti per la mandataria e qualora il contratto di rete rechi mandato allo
+stesso a presentare Dichiarazione dell’operatore economico o offerta per determinate tipologie di procedure di gara.
+L’organo comune può indicare anche solo alcuni tra i retisti per la partecipazione alla gara ma deve obbligatoriamente
+far parte di questi;
+c) nel caso in cui la rete sia dotata di organo comune privo di potere di rappresentanza ovvero sia sprovvista di organo
+comune, oppure se l’organo comune è privo dei requisiti di qualificazione, l’aggregazione di retisti partecipa nella forma
+del raggruppamento costituito o costituendo, con applicazione integrale delle relative regole.
+Per tutte le tipologie di rete, la partecipazione congiunta alle gare deve risultare individuata nel contratto di rete come
+uno degli scopi strategici inclusi nel programma comune, mentre la durata dello stesso dovrà essere commisurata ai
+tempi di realizzazione dell’appalto.
+Ad un raggruppamento temporaneo può partecipare anche un consorzio di cui all’articolo 65, comma 2, lettera b), c),
+d) del Codice.
+L’impresa in concordato preventivo può concorrere anche riunita in raggruppamento temporaneo di imprese e sempre
+che le altre imprese aderenti al raggruppamento temporaneo di imprese non siano assoggettate ad una procedura
+concorsuale.
+6 Requisiti di ordine generale e altre cause di esclusione
+I concorrenti devono essere in possesso, a pena di esclusione, dei requisiti di ordine generale previsti dal Codice nonché
+degli ulteriori requisiti indicati nel presente paragrafo.7
+La stazione appaltante verifica il possesso dei requisiti di ordine generale accedendo al fascicolo virtuale dell’operatore
+economico (di seguito: FVOE), fatto salvo quanto previsto nel paragrafo 24.
+Nella Dichiarazione dell’operatore economico, gli operatori economici acconsentono al trattamento dei dati tramite il
+FVOE, nel rispetto di quanto previsto dal codice in materia di protezione dei dati personali, di cui al decreto legislativo
+30 giugno 2003, n.196.
+Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica. La sussistenza delle circostanze di
+cui all’articolo 95 del Codice è accertata previo contraddittorio con l’operatore economico.
+In caso di partecipazione di consorzi di cui all’articolo 65, comma 2, lettere b) e c) e d) del Codice, i requisiti di cui al
+presente paragrafo sono posseduti dal consorzio, dalle consorziate indicate quali esecutrici e dalle consorziate che
+prestano i requisiti.
+Self cleaning
+Un operatore economico che si trovi in una delle situazioni di cui agli articoli 94 e 95 del Codice, ad eccezione delle
+irregolarità contributive e fiscali definitivamente e non definitivamente accertate, può fornire prova di aver adottato
+misure (c.d. self cleaning) sufficienti a dimostrare la sua affidabilità.
+Se la causa di esclusione si è verificata prima della presentazione dell’offerta, l’operatore economico indica nel DGUE
+(All. B) la causa ostativa e, alternativamente:
+- descrive le misure adottate ai sensi dell’articolo 96, comma 6 del Codice;
+- motiva l’impossibilità a adottare dette misure e si impegna a provvedere successivamente. L’adozione delle misure
+è comunicata alla stazione appaltante.
+Se la causa di esclusione si è verificata successivamente alla presentazione dell’offerta, l’operatore economico adotta le
+misure di cui al comma 6 dell’articolo 96 del Codice dandone comunicazione alla stazione appaltante.
+Sono considerate misure sufficienti il risarcimento o l’impegno a risarcire qualunque danno causato dal reato o
+dall’illecito, la dimostrazione di aver chiarito i fatti e le circostanze in modo globale collaborando attivamente con le
+autorità investigative e di aver adottato provvedimenti concreti, di carattere tecnico, organizzativo o relativi al personale
+idonei a prevenire ulteriori reati o illeciti.
+Se le misure adottate sono ritenute sufficienti e tempestive, l’operatore economico non è escluso. Se dette misure sono
+ritenute insufficienti e intempestive, la stazione appaltante ne comunica le ragioni all’operatore economico.
+Non può avvalersi del self-cleaning l’operatore economico escluso con sentenza definitiva dalla partecipazione alle
+procedure di affidamento, nel corso del periodo di esclusione derivante da tale sentenza.
+Nel caso in cui un raggruppamento/consorzio abbia estromesso o sostituito un partecipante/esecutrice/consorziata,
+avente i requisiti di cui i consorzi si avvalgono, interessato da una clausola di esclusione di cui agli articoli 94 e 95 del
+Codice, si valutano le misure adottate ai sensi dell’articolo 97 del Codice al fine di decidere sull’esclusione.
+Altre cause di esclusione
+- Sono esclusi gli operatori economici che abbiano affidato incarichi in violazione dell’articolo 53, comma 16-ter, del
+decreto legislativo del 2001 n.165 a soggetti che hanno esercitato, in qualità di dipendenti, poteri autoritativi o negoziali
+presso l’amministrazione affidante negli ultimi tre anni.
+- La mancata accettazione delle clausole contenute nel patto di integrità e il mancato rispetto delle stesse costituisce
+causa di esclusione dalla gara, ai sensi dell’articolo 83-bis del decreto legislativo n.159/2011.
+Trattandosi di procedura soggetta all’inserimento della clausola sociale di cui all’art.57, commi 1 e 2-bis del Codice, si
+applicano le disposizioni dell’Allegato II.3:
+- sono esclusi dalla procedura di gara gli operatori economici che occupano oltre cinquanta dipendenti che, al
+momento della presentazione dell’offerta, non hanno provveduto all’invio del rapporto periodico sulla situazione del
+personale maschile e femminile redatto ai sensi dell’art.46 del D.lgs. n.198 del 2006, unitamente all’attestazione di
+conformità a quello già trasmesso alle rappresentanze sindacali aziendali e ai consiglieri regionali di parità ovvero, in
+mancanza di tale precedente trasmissione, unitamente all’attestazione della sua contestuale trasmissione alle
+rappresentanze sindacali aziendali e alla consigliera e al consigliere regionale di parità;
+- sono altresì esclusi dalla procedura di gara gli operatori economici che occupano un numero di dipendenti pari o
+superiore a quindici e non superiore a cinquanta, che nei dodici mesi precedenti al termine di presentazione
+dell’offerta hanno omesso di produrre alla Stazione Appaltante di un precedente contratto la relazione di cui all’art.47,
+comma 3 del decreto-legge n.77 del 2021 o di cui all’art.1, comma 2 dell’Allegato II.3 del Codice.
+7 Requisiti speciali e mezzi di prova
+I concorrenti, a pena di esclusione, devono essere in possesso dei requisiti previsti nei commi seguenti. La stazione
+appaltante verifica il possesso dei requisiti di ordine speciale accedendo al fascicolo virtuale dell’operatore economico
+(FVOE), fatto salvo quanto previsto nel paragrafo 24. L’operatore economico è tenuto ad inserire nel FVOE i dati e le
+informazioni richiesti per la comprova del requisito, qualora questi non siano già presenti nel fascicolo o non siano già
+in possesso della stazione appaltante e non possano essere acquisiti d’ufficio da quest’ultima.8
+7.1 Requisiti di idoneità professionale
+Il concorrente dovrà dichiarare, ai sensi degli artt.46 e 47 del d.P.R. n.445/2000, mediante la compilazione del modello
+Dichiarazione dell’operatore economico (Allegato A):
+➢ Iscrizione nel registro delle imprese tenuto dalla Camera di commercio industria, artigianato e agricoltura per
+attività coerenti con quelle oggetto della presente procedura di gara (CPV - 725 - Servizi informatici CPV 48490000-
+9 - Pacchetti software per appalti).
+Per l’operatore economico di altro Stato membro, non residente in Italia: iscrizione in uno dei registri professionali o
+commerciali degli altri Stati membri di cui all’allegato II.11 del Codice;
+Ai fini della comprova, l’iscrizione nel Registro è acquisita d’ufficio dalla stazione appaltante tramite il FVOE. Gli
+operatori stabiliti in altri Stati membri caricano nel fascicolo virtuale la dichiarazione, resa ai sensi del decreto del
+Presidente della Repubblica del 28 dicembre 2000, n.445, di iscrizione in uno dei registri professionali o commerciali
+di cui all’allegato II.11, nonché i dati e le informazioni utili alla comprova del requisito, se disponibili.
+➢ Iscrizione nel Registro Piattaforme Certificate - RPC gestito da ANAC in qualità di Gestore PAD.
+La comprova di tale requisito è fornita mediante consultazione diretta da parte della Stazione Appaltante del Registro
+Piattaforme Certificate sul portale web ANAC.
+7.2 Requisiti di capacità economica e finanziaria
+Il concorrente dovrà dichiarare, ai sensi degli artt.46 e 47 del d.P.R. n.445/2000, mediante la compilazione del modello
+Dichiarazione dell’operatore economico (Allegato A):
+➢ Fatturato globale maturato nei migliori tre anni degli ultimi cinque precedenti a quello in cui è stata pubblicata la
+gara almeno pari €720.000,00 IVA esclusa.
+La comprova del requisito è fornita mediante uno dei seguenti documenti:
+- per le società di capitali mediante bilanci, o estratti di essi, approvati alla data di scadenza del termine per la
+presentazione delle offerte corredati della nota integrativa;
+- per gli operatori economici costituiti in forma d’impresa individuale ovvero di società di persone mediante copia del
+Modello Unico o la Dichiarazione IVA;
+- dichiarazione resa, ai sensi e per gli effetti dell’articolo 47 del decreto del Presidente della Repubblica n.445/2000,
+dal soggetto o organo preposto al controllo contabile della società ove presente (sia esso il Collegio sindacale, il
+revisore contabile o la società di revisione), attestante la misura (importo) del fatturato dichiarato in sede di
+partecipazione.
+Per le imprese che abbiano iniziato l’attività da meno di tre anni, il requisito di fatturato è rapportato al periodo di attività
+effettivamente svolto.
+7.3 Requisiti di capacità tecnica e professionale
+Esecuzione negli ultimi dieci anni dalla data di pubblicazione della gara di almeno n.2 servizi analoghi (ovvero
+erogazione in modalità SaaS di una piattaforma di e-Procurement che abbia ad oggetto tutti i “Moduli obbligatori”
+previsti dal capitolato tecnico, in favore di soggetti tenuti all’applicazione del Codice dei contratti pubblici, D.Lgs.
+n.36/2023, di cui almeno uno includa l’integrazione con la PCP ANAC) di importo minimo di ciascun contratto pari a
+€200.000,00 IVA esclusa.
+La comprova del requisito è fornita mediante uno o più dei seguenti documenti:
+- certificati rilasciati dall’amministrazione/ente contraente, con l’indicazione dell’oggetto, dell’importo e del periodo
+di esecuzione;
+- contratti stipulati con le amministrazioni pubbliche, completi di copia delle fatture quietanzate ovvero dei documenti
+bancari attestanti il pagamento delle stesse;
+- attestazioni rilasciate dal committente privato, con l’indicazione dell’oggetto, dell’importo e del periodo di
+esecuzione;
+- contratti stipulati con privati, completi di copia delle fatture quietanzate ovvero dei documenti bancari attestanti il
+pagamento delle stesse.
+7.4 Indicazioni per i raggruppamenti temporanei, consorzi ordinari, aggregazioni di imprese di rete, geie
+I soggetti di cui all’articolo 65, comma 2, lettera e), f) g) e h) del Codice devono possedere i requisiti di ordine speciale
+nei termini di seguito indicati.
+Alle aggregazioni di retisti, ai consorzi ordinari ed ai GEIE si applica la disciplina prevista per i raggruppamenti
+temporanei.
+Requisiti di idoneità professionale
+a) Il requisito relativo all’iscrizione nel Registro delle Imprese oppure nell’Albo delle Imprese artigiane deve essere
+posseduto:
+- da ciascun componente del raggruppamento/consorzio/GEIE anche da costituire, nonché dal GEIE medesimo;
+- da ciascun componente dell’aggregazione di rete nonché dall’organo comune nel caso in cui questi abbia soggettività9
+giuridica.
+b) Il requisito dell’iscrizione nel Registro Piattaforme Certificate - RPC gestito da ANAC in qualità di Gestore PAD
+deve essere posseduto dal raggruppamento temporaneo/Consorzio/Aggregazione di rete/GEIE nel complesso.
+Requisiti di capacità economico finanziaria
+a) Il requisito relativo al fatturato globale di cui al paragrafo 7.2. deve essere soddisfatto dal raggruppamento
+temporaneo nel complesso.
+Requisiti di capacità tecnico-professionale
+a) Il requisito dei servizi analoghi di cui al precedente paragrafo 7.3. deve essere posseduto dal raggruppamento nel
+complesso.
+Nel caso in cui un raggruppamento abbia estromesso o sostituito un partecipante allo stesso poiché privo di un requisito
+di ordine speciale di cui all’articolo 100 del Codice, si valutano le misure adottate ai sensi dell’articolo 97 del Codice
+al fine di decidere sull’esclusione del raggruppamento.
+Requisiti di partecipazione e/o condizioni di esecuzione
+Al fine di garantire le pari opportunità generazionali, di genere e di inclusione lavorativa per le persone con disabilità o
+svantaggiate, l’aggiudicatario si impegna, qualora fossero necessarie assunzioni per l’esecuzione dell’appalto, a
+garantire un’equa ripartizione di genere e ove possibile la presenza di persone con disabilità o svantaggiate.
+7.5 Indicazioni sui requisiti speciali nei consorzi di cooperative e di imprese artigiane e i consorzi stabili
+Requisiti di idoneità professionale
+a) Il requisito relativo all’iscrizione nel Registro delle Imprese oppure nell’Albo delle Imprese artigiane di cui al
+paragrafo 7.1. deve essere posseduto dal consorzio e dalle consorziate indicate come esecutrici.
+b) Il requisito di cui al paragrafo 7.1 ovvero l’Iscrizione nel Registro Piattaforme Certificate - RPC gestito da ANAC
+in qualità di Gestore PAD deve essere posseduto dal consorziato esecutore.
+Requisiti di capacità economico finanziaria e tecnico-professionale
+I consorzi di cui all’articolo 65, comma 2, lettera b), c) e d) del Codice, utilizzano i requisiti propri ovvero fanno valere
+i mezzi d’opera, le attrezzature e l’organico medio nella disponibilità delle consorziate che li costituiscono.
+Per i consorzi di cui all’articolo 65, comma 2, lett. d) del Codice, i requisiti di capacità tecnica e finanziaria sono
+computati cumulativamente in capo al consorzio ancorché posseduti dalle singole consorziate.
+Nel caso in cui un consorzio abbia estromesso o sostituito una consorziata poiché priva di un requisito di ordine speciale
+di cui all’articolo 100 del Codice, si valutano le misure adottate ai sensi dell’articolo 97 del Codice al fine di decidere
+sull’esclusione.
+8 Avvalimento
+Non è consentito l’avvalimento per soddisfare il requisito dell’iscrizione nel Registro delle Piattaforme Certificate
+(RPC) gestito da ANAC in qualità di Gestore PAD.
+Il concorrente può avvalersi di dotazioni tecniche, risorse umane e strumentali messe a disposizione da uno o più
+operatori economici ausiliari per dimostrare il possesso dei requisiti di ordine speciale di cui al paragrafo 7 e/o per
+migliorare la propria offerta.
+Nel contratto di avvalimento le parti specificano le risorse strumentali e umane che l’impresa ausiliaria mette a
+disposizione del concorrente e indicano se l’avvalimento è finalizzato ad acquisire un requisito di partecipazione o a
+migliorare l’offerta del concorrente, o se serve ad entrambe le finalità.
+Nel caso di avvalimento finalizzato a migliorare l’offerta, l’impresa ausiliata e l’impresa ausiliaria non possono
+partecipare alla stessa gara, pena l’esclusione di entrambi i soggetti, salvo che l’impresa ausiliaria non dimostri, facendo
+ricorso ad idoneo supporto documentale, che non sussistono collegamenti con l’impresa ausiliata tali da ricondurre
+entrambe le imprese ad uno stesso centro decisionale.
+Il concorrente e l’impresa ausiliaria sono responsabili in solido nei confronti della stazione appaltante in relazione alle
+prestazioni oggetto del contratto.
+Non è consentito l’avvalimento per soddisfare i requisiti di ordine generale e dell’iscrizione alla Camera di commercio.
+Il concorrente può avvalersi di un’impresa ausiliaria per comprovare il possesso del requisito di cui al punto 6.3 solo se
+l’impresa ausiliaria esegue direttamente la prestazione per cui tale requisito è richiesto. In tal caso, l’impresa ausiliaria
+agisce in qualità di subappaltatore.
+Il concorrente allega alla domanda di partecipazione il contratto di avvalimento, anche misto e allega all’offerta tecnica
+il contratto di avvalimento premiale.
+Il contratto di avvalimento, anche premiale e misto, deve essere nativo digitale e firmato digitalmente dalle parti.
+È sanabile, mediante soccorso istruttorio, la mancata produzione delle dichiarazioni dell’ausiliario.
+È sanabile, mediante soccorso istruttorio, la mancata produzione del contratto di avvalimento a condizione che il
+contratto sia stato stipulato prima del termine di presentazione dell’offerta e che tale circostanza sia comprovabile con
+data certa. (Delibera Anac n.128 del 2 aprile 2025 e TAR Calabria – Catanzaro 30.06.2025, n.1149).10
+Non è sanabile la mancata indicazione delle risorse messe a disposizione dall’ausiliario in quanto causa di nullità del
+contratto di avvalimento. (Consiglio di Stato, sez. V, n.119 del 03.01.2024, Tar Sicilia, Catania, sez. IV, n.297 del
+29.01.2025 e Consiglio di Stato, sez. V n.3191 del 14.04.2025).
+È ammesso l’utilizzo dell’avvalimento con riferimento alla certificazione di rispetto delle regole e dei principi
+organizzativi volti a salvaguardare la parità di genere (Consiglio di Stato, sez. IV del 16.01.2023, n.502, Tar Marche, 7
+novembre 2024, n.862 e Tar Piemonte, Sez. I del 19.02.2025).
+Qualora per l’impresa ausiliaria sussistano motivi di esclusione o laddove esso non soddisfi i requisiti di ordine speciale,
+il concorrente sostituisce l’ausiliario entro 5 giorni decorrenti dal ricevimento della richiesta da parte della Stazione
+Appaltante. Contestualmente il concorrente produce i documenti richiesti per l’avvalimento.
+Nel caso in cui l’impresa ausiliaria si sia resa responsabile di una falsa dichiarazione sul possesso dei requisiti, la
+Stazione Appaltante procede a segnalare all’Autorità Nazionale Anticorruzione il comportamento tenuto dall’ausiliario
+per consentire le valutazioni di cui all’art.96, comma 15 del Codice.
+L’operatore economico può indicare un’altra impresa ausiliaria nel termine di dieci giorni, pena l’esclusione dalla gara.
+La sostituzione può essere effettuata soltanto nel caso in cui non conduca a una modifica sostanziale dell’offerta. Il
+mancato rispetto del termine assegnato per la sostituzione comporta l’esclusione del concorrente.
+9 Subappalto
+Il concorrente indica le prestazioni che intende subappaltare o concedere in cottimo. In caso di mancata indicazione il
+subappalto è vietato.
+In materia di subappalto il concorrente dovrà attenersi a quanto previsto dall’art.119 del D.lgs. n.36/2023.
+Il concorrente indica le prestazioni che intende subappaltare o concedere in cottimo. In caso di mancata indicazione il
+subappalto è vietato.
+Non può essere affidata in subappalto l’integrale esecuzione delle prestazioni oggetto del contratto. Parimenti,
+non possono essere subappaltate le attività direttamente derivanti dall’iscrizione al Registro Piattaforme
+Certificate - RPC di ANAC di cui alla titolarità della qualifica cloud ACN QC1.
+Nella domanda di partecipazione il concorrente si impegna a subappaltare alle piccole e medie imprese una quota non
+inferiore al 20 per cento delle prestazioni che intende subappaltare, oppure una quota inferiore, dandone nel caso
+adeguata motivazione con riferimento all’oggetto, alle caratteristiche delle prestazioni o al mercato di riferimento.
+L’Aggiudicatario e il subappaltatore sono responsabili in solido nei confronti della Stazione Appaltante dell’esecuzione
+delle prestazioni oggetto del contratto di subappalto.
+Non può essere affidata in subappalto l’integrale esecuzione delle prestazioni oggetto del contratto.
+Tutti i pagamenti relativi all’appalto, incluse le somme corrisposte ai subappaltatori, devono essere effettuati nel rispetto
+degli obblighi di tracciabilità finanziaria previsti dalla Legge 136/2010.
+L’inosservanza degli obblighi di tracciabilità comporta la risoluzione del contratto ai sensi dell’art.3, comma 8, della
+Legge 136/2010.
+L’aggiudicatario è tenuto ad osservare il trattamento economico e normativo stabilito dai contratti collettivi nazionale
+e territoriale in vigore per il settore e per la zona nella quale si eseguono le prestazioni secondo quanto previsto
+all’articolo 11 del Codice. È, altresì responsabile in solido dell’osservanza delle norme anzidette da parte dei
+subappaltatori nei confronti dei loro dipendenti per le prestazioni rese nell’ambito del subappalto nel rispetto di quanto
+previsto dal comma 12 del Codice. Pertanto, il subappaltatore è tenuto ad applicare i medesimi contratti collettivi
+nazionali di lavoro del contraente principale, qualora le attività oggetto di subappalto coincidano con quelle
+caratterizzanti l’oggetto dell’appalto oppure riguardino le lavorazioni relative alle categorie prevalenti e siano incluse
+nell’oggetto sociale del contraente principale.
+In merito al cd. Subappalto a cascata solo il primo subappaltatore potrà a sua volta subappaltare le attività di cui al capo
+4) del capitolato speciale di appalto presentando un contratto in cui la previsione di ulteriore subappalto dei lavori è
+vietato.
+10 Requisiti di partecipazione e/o condizioni di esecuzione
+Per l’esecuzione del servizio oggetto del presente Appalto, ai sensi dell’articolo 113 del Codice, è richiesto che l’Impresa
+Aggiudicataria dia evidenza del livello di qualifica QC1 relativamente al servizio erogato in SaaS indicando i Codici
+di Qualifica del suddetto servizio. Qualora suddetta qualifica risulti in corso di rinnovo, l’Aggiudicatario dovrà fornire
+una copia dell’autorizzazione rilasciata dall’Agenzia per la cybersicurezza nazionale ad operare in continuità fino alla
+conclusione del procedimento di rinnovo.11
+L’Affidatario è tenuto a garantire l’applicazione del contratto collettivo nazionale e territoriale di cui al precedente
+paragrafo. In alternativa, l’Affidatario è tenuto a garantire l’applicazione di un altro contratto che garantisca le stesse
+tutele economiche e normative per i propri lavoratori e per quelli in subappalto.
+➢ Il concorrente si impegna, a pena di esclusione, in caso di aggiudicazione del contratto, ad assicurare:
+• una quota pari almeno al 30% per cento delle assunzioni necessarie di occupazione giovanile;
+• una quota pari almeno al 30% per cento delle assunzioni necessarie di occupazione femminile per l’esecuzione
+del contratto o per la realizzazione di attività ad esso connesse o strumentali;
+➢ Gli operatori economici che occupano un numero di dipendenti pari o superiore a cinquanta, quindi tenuti alla
+redazione del rapporto sulla situazione del personale, ai sensi dell’articolo 46 del codice delle pari opportunità tra
+uomo e donna di cui al decreto legislativo 11 aprile 2006, n.198, producono, a pena di esclusione, al momento della
+presentazione della domanda di partecipazione o dell’offerta, copia dell’ultimo rapporto redatto, con attestazione
+della sua conformità a quello trasmesso alle rappresentanze sindacali aziendali e alla consigliera e al consigliere
+regionale di parità ai sensi del comma 2 del citato articolo 46, ovvero, in caso di inosservanza dei termini previsti
+dal comma 1 del medesimo articolo 46, con attestazione della sua contestuale trasmissione alle rappresentanze
+sindacali aziendali e alla consigliera e al consigliere regionale di parità;
+➢ Gli operatori economici che occupano un numero di dipendenti pari o superiore a quindici, non tenuti alla
+redazione del rapporto sulla situazione del personale, ai sensi dell’art. 46 del D.lgs. 11 aprile 2006, n.198, sono
+tenuti, entro sei mesi dalla conclusione (stipula) del contratto, a consegnare una relazione di genere sulla situazione
+del personale maschile e femminile in ognuna delle professioni ed in relazione allo stato di assunzioni, della
+formazione, della promozione professionale, dei livelli, dei passaggi di categoria o di qualifica, di altri fenomeni di
+mobilità, dell’intervento della Cassa integrazione guadagni, dei licenziamenti, dei prepensionamenti e
+pensionamenti, della retribuzione effettivamente corrisposta. L’operatore economico è altresì tenuto a trasmettere la
+relazione alle rappresentanze sindacali aziendali e alla consigliera e al consigliere regionale di parità;
+➢ Gli operatori economici che occupano un numero di dipendenti pari o superiore a quindici sono tenuti, entro sei
+mesi dalla conclusione (stipula) del contratto, a consegnare alla Stazione Appaltante la certificazione di cui
+all’articolo 17 della legge 12 marzo 1999, n.68 e una relazione che chiarisca l’avvenuto assolvimento degli obblighi
+previsti a carico delle imprese dalla legge 12 marzo 1999, n.68, e illustri eventuali sanzioni e provvedimenti imposti
+a carico delle imprese nel triennio precedente la data di scadenza della presentazione delle offerte. L’operatore
+economico è altresì tenuto a trasmettere la relazione alle rappresentanze sindacali aziendali;
+Per l’esecuzione dell’appalto, ai sensi dell’art.113 del Codice, è richiesto il rispetto dei Criteri Ambientali Minimi
+(CAM) per l’affidamento di:
+• di cui al D.M. 24 novembre 2025 (pubblicato in GURI n.281 il 3 dicembre 2025), per quanto applicabile.
+11 Garanzia provvisoria
+L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari al 2% del valore complessivo dell’appalto
+e precisamente di importo pari ad €11.200,00 (euro unidicimiladuecento/00), costituita in data certa anteriore al
+termine di presentazione delle offerte, resa a favore della presente stazione appaltante e sottoscritta da un soggetto
+legittimato a rilasciare la garanzia e ad impegnare il concorrente. Si applicano le riduzioni di cui all’articolo 106, comma
+8 del Codice.
+La garanzia provvisoria è costituita, a scelta del Concorrente sotto forma di cauzione o di fideiussione.
+La garanzia provvisoria:
+- può essere rilasciata da imprese bancarie o assicurative che rispondono ai requisiti di solvibilità previsti dalle leggi
+che ne disciplinano le rispettive attività;
+- può essere rilasciata da un intermediario finanziario iscritto nell’albo di cui all’articolo 106 del decreto legislativo
+1° settembre 1993, n.385, che svolge in via esclusiva o prevalente attività di rilascio di garanzie, che è sottoposto a
+revisione contabile da parte di una società di revisione iscritta nell’albo previsto dall’articolo 161 del decreto legislativo
+24 febbraio 1998, n.58; e che abbia i requisiti minimi di solvibilità richiesti dalla vigente normativa bancaria
+assicurativa. contenere espressa menzione dell’oggetto del contratto di appalto e del soggetto garantito (stazione
+appaltante).
+Gli Operatori Economici, prima di procedere alla sottoscrizione della garanzia, sono tenuti a verificare che il soggetto
+garante sia in possesso dell’autorizzazione al rilascio di garanzie, seguendo le indicazioni fornite nella Comunicazione
+congiunta della Banca D’Italia, dell’Istituto per la vigilanza sulle assicurazioni e dell’Autorità Nazionale Anticorruzione
+pubblicata il 18 luglio 2025 e consultabile al seguente link: https://www.anticorruzione.it/-
+/news.garanzie.finanziarie.18.07.2025.
+La garanzia fideiussoria deve essere emessa e firmata digitalmente da un soggetto in possesso dei poteri necessari per
+impegnare il garante.12
+L’Operatore Economico può, alternativamente:
+- presentare una garanzia fideiussoria gestita in tutte le fasi mediante ricorso ad una piattaforma, operante con
+tecnologie basate su registri distribuiti o su registri elettronici, conforme alle caratteristiche stabilite dall’AgID;
+- presentare una garanzia fideiussoria verificabile telematicamente presso l’emittente, indicando nella domanda le
+modalità di verifica messe a disposizione dall’emittente medesimo.
+La garanzia provvisoria:
+- deve essere intestata a tutti gli operatori economici del costituito/costituendo raggruppamento temporaneo o
+consorzio ordinario o GEIE, ovvero a tutte le imprese retiste che partecipano alla gara ovvero, in caso di consorzi di
+cui all’articolo 65, comma 2 lettere b), c), d) del Codice, al solo consorzio;
+- deve essere conforme allo schema tipo approvato con decreto del Ministro dello sviluppo economico del 16
+settembre 2022 n.193;
+- deve avere validità per 180 giorni dalla data di presentazione dell’offerta;
+- deve prevedere espressamente:
+a) la rinuncia al beneficio della preventiva escussione del debitore principale di cui all’articolo 1944 del Codice
+civile;
+b) la rinuncia ad eccepire la decorrenza dei termini di cui all’articolo 1957, secondo comma, del Codice civile;
+c) l’operatività della stessa entro quindici giorni a semplice richiesta scritta della stazione appaltante. essere
+corredata dall’impegno del garante a rinnovare la garanzia ai sensi dell’articolo 106, comma 5 del Codice, su
+richiesta della stazione appaltante per ulteriori 180 giorni, nel caso in cui al momento della sua scadenza non sia
+ancora intervenuta l’aggiudicazione.
+Gli operatori economici, prima di procedere alla sottoscrizione della garanzia, sono tenuti a verificare che il soggetto
+garante sia in possesso dell’autorizzazione al rilascio di garanzie mediante accesso ai seguenti siti internet:
+- http://www.bancaditalia.it/compiti/vigilanza/intermediari/index.html
+- http://www.bancaditalia.it/compiti/vigilanza/avvisi-pub/garanzie-finanziarie/-
+http://www.ivass.it/ivass/imprese_jsp/HomePage.jsp
+La garanzia fideiussoria deve essere emessa e firmata da un soggetto in possesso dei poteri necessari per impegnare il
+garante.
+In caso di richiesta di estensione della durata e validità dell’offerta e della garanzia fideiussoria, il concorrente potrà
+produrre nelle medesime forme di cui sopra una nuova garanzia provvisoria del medesimo o di altro garante, in
+sostituzione della precedente, a condizione che abbia espressa decorrenza dalla data di presentazione dell’offerta.
+Ai sensi dell’art.106, comma 8, del Codice l’importo della garanzia è ridotto nei termini di seguito indicati:
+- Riduzione del 30% in caso di possesso della certificazione di qualità conforme alle norme europee della serie UNI
+CEI ISO 9000. In caso di partecipazione in forma associata, la riduzione si ottiene: per i soggetti di cui all’articolo
+65, comma 2, lettere e), f), g), h) del Codice solo se tutti soggetti che costituiscono il raggruppamento, consorzio
+ordinario o GEIE, o tutte le imprese retiste che partecipano alla gara siano in possesso della certificazione. Per i
+consorzi di cui all’articolo 65, comma 2, lettere b), c), d) del Codice, se il Consorzio ha dichiarato in fase di offerta
+che intende eseguire con risorse proprie, solo se il Consorzio possiede la predetta certificazione; se il Consorzio ha
+indicato in fase di offerta che intende assegnare parte delle prestazioni a una o più consorziate individuate
+nell’offerta, solo se sia il Consorzio sia la consorziata designata posseggono la predetta certificazione, o in
+alternativa, se il solo Consorzio possiede la predetta certificazione e l’ambito di certificazione del suo sistema
+gestionale include la verifica che l’erogazione della prestazione da parte della consorziata rispetti gli standard fissati
+dalla certificazione;
+- Riduzione del 50% in caso di partecipazione di micro, piccole e medie imprese e di raggruppamenti di operatori
+economici o consorzi ordinari costituiti esclusivamente da micro, piccole e medie imprese. Tale riduzione non è
+cumulabile con quella indicata alla lett. a);
+- Riduzione del 10% cumulabile con quelle di cui alle precedenti lettere a) e b) in caso di presentazione di garanzie
+fideiussorie gestite mediante ricorso a piattaforme telematiche;
+- Riduzione del 10% in caso di possesso della certificazione ISO/IEC 27001. Per i consorzi di cui all’articolo 65,
+comma 2, lettere b), c), d) del Codice se il consorzio o una delle consorziate sia in possesso della certificazione.
+Si precisa che non danno diritto alla riduzione dell’ulteriore 10%, le certificazioni/marchi delle quali l’operatore ha già
+usufruito per l’applicazione delle riduzioni previste al primo periodo del comma 8 dell’art.106 del Codice.
+Per fruire delle riduzioni di cui all’articolo 106, comma 8 del Codice, l’operatore economico dichiara nella modello
+Dichiarazione dell’operatore economico (Allegato A) il possesso delle certificazioni ed allega copia conforme
+all’originale delle certificazioni possedute.
+Ai sensi dell’art.106, comma 6 del Codice, la garanzia copre la mancata aggiudicazione dopo la proposta di
+aggiudicazione e la mancata sottoscrizione del contratto imputabili a ogni fatto riconducibile all’affidatario o
+conseguenti all’adozione di informazione antimafia interdittiva emessa ai sensi degli artt.84 e D.lgs. n.159/2011.
+La garanzia è svincolata automaticamente al momento della sottoscrizione contratto.13
+È sanabile, mediante soccorso istruttorio, la mancata presentazione della garanzia provvisoria solo a condizione che sia
+stata già costituita prima della presentazione dell’offerta.
+Non è sanabile - e quindi è causa di esclusione - la sottoscrizione della garanzia provvisoria da parte di un soggetto non
+legittimato a rilasciare la garanzia o non autorizzato ad impegnare il garante.
+12 Pagamento del contributo a favore dell’ANAC
+I concorrenti effettuano il pagamento del contributo previsto dalla legge in favore dell’Autorità Nazionale
+Anticorruzione per un importo pari a €77,00 (euro settantasette) secondo le modalità di cui alla delibera ANAC n.598
+del 30 dicembre 2024, pubblicata nella Gazzetta Ufficiale n.524 del 22 dicembre 2025, pubblicata nella Gazzetta
+Ufficiale n.112 del 16 maggio 2026, “Attuazione dell’art.1, commi 65 e 67, della legge 23 dicembre 2005, n.266, per
+l’anno 2026”o successiva delibera pubblicata al seguente link https://www.anticorruzione.it/-/gestione-contributi-gara.
+Il pagamento del contributo è condizione di ammissibilità dell’offerta.
+Il pagamento è verificato prima della valutazione dell’offerta, anche in caso di inversione procedimentale. Qualora il
+pagamento non risulti dal sistema, la stazione appaltante può richiedere, mediante soccorso istruttorio, la
+regolarizzazione del pagamento.
+In caso di mancata regolarizzazione nel termine assegnato, l’offerta è dichiarata inammissibile.
+N.B. Indicazioni operative sulle modalità di pagamento del contributo sono disponibili sul sito dell’Autorità Nazionale
+Anticorruzione al seguente link: https://www.anticorruzione.it/-/portale-dei-pagamenti-di-anac.
+L’importo del contributo è calcolato sul valore stimato d’appalto comprensivo delle eventuali opzioni contrattuali
+previste nella documentazione di gara.
+13 Modalità di presentazione delle offerte e sottoscrizione dei documenti di gara
+L’offerta e la documentazione relativa alla procedura devono essere presentate esclusivamente attraverso la Piattaforma
+TuttoGare. Non sono considerate valide le offerte presentate attraverso modalità diverse da quelle previste nel presente
+disciplinare. L’offerta e la documentazione deve essere sottoscritta con firma digitale o altra firma elettronica qualificata
+o firma elettronica avanzata.
+Le dichiarazioni sostitutive si redigono ai sensi degli articoli 19, 46 e 47 del decreto del Presidente della Repubblica
+n.445/2000.
+La documentazione presentata in copia viene prodotta ai sensi del decreto legislativo n.82/05.
+L’offerta deve pervenire entro e non oltre le ore 13:00 del giorno 18/01/2027 a pena di irricevibilità. La Piattaforma non
+accetta offerte presentate dopo la data e l’orario stabiliti come termine ultimo di presentazione dell’offerta. Per
+l’individuazione di data e ora di arrivo dell’offerta fa fede l’orario registrato dalla Piattaforma. Le operazioni di
+inserimento sulla Piattaforma di tutta la documentazione richiesta rimangono ad esclusivo rischio dell’Operatore
+Economico concorrente, si invitano pertanto i concorrenti ad avviare tali attività con congruo anticipo rispetto alla
+scadenza prevista onde evitare la non completa e quindi mancata trasmissione dell’offerta entro il termine previsto.
+Qualora si verifichi un mancato funzionamento o un malfunzionamento della Piattaforma si applica quanto previsto nel
+documento denominato NT - “NORME TECNICHE DI UTILIZZO” consultabile all’indirizzo
+https://sogesid.tuttogare.it/norme_tecniche.php
+Ogni operatore economico per la presentazione dell’offerta non ha limiti di dimensione per singolo file. La Piattaforma
+accetta esclusivamente file con i seguenti formati .xml .docx .doc .xlsx .xls .pptx .ppt .pdf .rtf .csv .odt .ods .zip .rar .7z
+.jpeg .jpg .png .gif. p7m.
+L’offerta è costituita da:
+A) DOCUMENTAZIONE AMMINISTRATIVA;
+B) OFFERTA TECNICA;
+C) OFFERTA ECONOMICA.
+Tutte le dichiarazioni sostitutive rese ai sensi degli artt.46 e 47 del d.P.R. n.445/2000 s.m.i., ivi compreso il e-DGUE,
+la Dichiarazione dell’operatore economico, l’offerta tecnica e l’offerta economica devono essere sottoscritte
+digitalmente dal rappresentante legale del concorrente o da un procuratore.
+La documentazione, ove non richiesta espressamente in originale, potrà essere prodotta in copia autentica o in copia
+conforme ai sensi, rispettivamente, degli artt.18 e 19 del d.P.R. n.445/2000 s.m.i. ove non diversamente specificato è
+ammessa la copia semplice.
+In caso di concorrenti non stabiliti in Italia, è necessario dichiarare ai sensi del testo unico delle disposizioni legislative
+e regolamentari in materia di documentazione amministrativa, di cui al d.P.R. del 28 dicembre 2000, n.445, di essere
+iscritto in uno dei registri professionali o commerciali di cui all’allegato II.11. Tutta la documentazione da produrre
+deve essere in lingua italiana o, se redatta in lingua straniera, deve essere corredata da traduzione giurata in lingua
+italiana. In caso di contrasto tra testo in lingua straniera e testo in lingua italiana prevarrà la versione in lingua italiana,
+essendo a rischio del concorrente assicurare la fedeltà della traduzione.
+L’operatore economico ha facoltà di inserire nella Piattaforma offerte successive che sostituiscono la precedente, ovvero14
+ritirare l’offerta presentata, nel periodo di tempo compreso tra la data e ora di inizio e la data e ora di chiusura della fase
+di presentazione delle offerte.
+La stazione appaltante considera esclusivamente l’ultima offerta presentata. Si precisa inoltre che:
+- l’offerta è vincolante per il concorrente;
+- con la trasmissione dell’offerta, il concorrente accetta tutta la documentazione di gara, allegati e chiarimenti inclusi.
+Al momento della ricezione delle offerte, ciascun concorrente riceve notifica del corretto recepimento della
+documentazione inviata nell’apposita sezione “Comunicazioni” presente nel portale e all’indirizzo di Posta Elettronica
+certificata inserita in fase di registrazione.
+La Piattaforma consente al concorrente di visualizzare l’avvenuta trasmissione della domanda.
+L’operatore economico che intenda partecipare in forma associata (per esempio raggruppamento temporaneo di
+imprese/Consorzi, sia costituiti che costituendi) in sede di presentazione dell’offerta indica la forma di partecipazione e
+indica gli operatori economici riuniti o consorziati.
+La documentazione di gara (documentazione amministrativa, offerta tecnica in tutte le sue componenti, offerta
+economica eventuali ulteriori dichiarazioni o documenti) dovranno essere sottoscritti digitalmente come descritto nella
+seguente tabella riepilogativa:
+Forma di partecipazione Firme digitali richieste
+Forma singola firma digitale del legale rappresentante (o persona munita di comprovati poteri di firma)
+R.T.I. costituendo
+Consorzio ordinario di operatori economici costituendo
+(art.65, c. 1, lett. e) del Codice
+firme digitali del legale rappresentante (o persona munita di comprovati poteri di firma) di
+ciascun operatore economico facente parte del raggruppamento / consorzio.
+R.T.I. costituito
+Consorzio ordinario di operatori economici costituito
+(art.65, c. 1, lett. e) del Codice
+firma digitale del legale rappresentante (o persona munita di comprovati poteri di firma) della
+mandataria del raggruppamento o del consorzio.
+Consorzio (art.65, c.1, lett. b) e c) del Codice firma digitale del legale rappresentante (o persona munita di comprovati poteri di firma) del
+consorzio medesimo.
+Aggregazioni di imprese aderenti al contratto di rete Allegare il documento con firma digitale del/i legale/i rappresentante/i (o persona/e munita/e
+si comprovati poteri di firma)
+14 Caricamento della documentazione di gara in piattaforma
+Le modalità di caricamento della documentazione di partecipazione sono variabili in funzione della modalità di
+configurazione di volta adottata dalla Stazione Appaltante.
+L’operatore potrà verificare le modalità di caricamento mediante consultazione del documento denominato NT -
+“NORME TECNICHE DI UTILIZZO” consultabile all’indirizzo https://sogesid.tuttogare.it/norme_tecniche.php
+In caso di mancanza, incompletezza o irregolarità della traduzione dei documenti presentati, si applica l’art.101 del
+Codice.
+Fino al giorno fissato per l’apertura, l’operatore economico può effettuare, tramite la Piattaforma, la richiesta di rettifica
+di un errore materiale contenuto nell’offerta tecnica o nell’offerta economica, di cui si sia avveduto dopo la scadenza
+del termine per la loro presentazione. A tal fine, richiede di potersi avvalere di tale facoltà. A seguito della richiesta,
+sono comunicate all’operatore economico le modalità e i tempi con cui procedere all’indicazione degli elementi che
+consentono l’individuazione dell’errore materiale e la sua correzione. La rettifica è operata nel rispetto della segretezza
+dell’offerta e non può comportare la presentazione di una nuova offerta, né la sua modifica sostanziale.
+Se la rettifica è ritenuta non accoglibile perché sostanziale, è valutata la possibilità di dichiarare l’offerta inammissibile.
+L’offerta vincolerà il concorrente ai sensi dell’art.17, comma 4 del Codice per 180 giorni dalla scadenza del termine
+indicato per la presentazione dell’offerta.
+Nel caso in cui alla data di scadenza della validità delle offerte le operazioni di gara siano ancora in corso, la stazione
+appaltante potrà richiedere agli offerenti, ai sensi dell’art.17, comma 4 del Codice, di confermare la validità dell’offerta
+sino alla data che sarà indicata e di produrre un apposito documento attestante la validità della garanzia prestata in sede
+di gara fino alla medesima data.
+Il mancato riscontro alla richiesta della stazione appaltante sarà considerato come rinuncia del concorrente alla
+partecipazione alla gara.
+Al momento della ricezione delle offerte, ciascun concorrente, accedendo alla sua area riservata, può verificare lo stato
+della trasmissione della propria offerta.
+Il concorrente che intenda partecipare in forma associata (per esempio raggruppamento temporaneo di
+imprese/Consorzi, sia costituiti che costituendi) in sede di presentazione dell’offerta indica la forma di partecipazione e
+indica gli operatori economici riuniti o consorziati.
+Nel caso in cui alla data di scadenza della validità delle offerte le operazioni di gara siano ancora in corso, sarà richiesto
+agli offerenti di confermare la validità dell’offerta sino alla data indicata e di produrre un apposito documento attestante
+la validità della garanzia prestata in sede di gara fino alla medesima data.
+Il mancato riscontro alla richiesta della stazione appaltante entro il termine fissato da quest’ultima o comunque in tempo15
+utile alla celere prosecuzione della procedura è considerato come rinuncia del concorrente alla partecipazione alla gara.
+15 Soccorso istruttorio
+Con la procedura di soccorso istruttorio di cui all’articolo 101 del Codice, possono essere sanate le carenze della
+documentazione trasmessa con la Dichiarazione dell’operatore economico ma non quelle della documentazione che
+compone l’offerta tecnica e l’offerta economica.
+Con la medesima procedura può essere sanata ogni omissione, inesattezza o irregolarità della Dichiarazione
+dell’operatore economico e di ogni altro documento richiesto per la partecipazione alla procedura di gara, con esclusione
+della documentazione che compone l’offerta tecnica e l’offerta economica. Non sono sanabili le omissioni, le inesattezze
+e irregolarità che rendono assolutamente incerta l’identità del concorrente.
+A titolo esemplificativo, si chiarisce che sono sanabili:
+- il mancato o parziale pagamento del contributo ANAC anche laddove non effettuato entro la scadenza del termine
+di presentazione delle offerte;
+- l’omessa o incompleta nonché irregolare presentazione delle dichiarazioni sul possesso dei requisiti di
+partecipazione e ogni altra mancanza, incompletezza o irregolarità della domanda;
+- la mancata produzione del contratto di avvalimento anche premiale o misto, della dichiarazione di impegno
+dell’impresa ausiliaria, della garanzia provvisoria, del mandato collettivo speciale o dell’impegno a conferire
+mandato collettivo, solo se i citati documenti sono preesistenti e comprovabili con data certa anteriore al termine di
+presentazione dell’offerta risultante dall’apposizione della marca temporale o da ulteriori riferimenti temporali
+equivalenti ai sensi della vigente normativa;
+- il non corretto ammontare della garanzia provvisoria;
+- l’erronea indicazione del beneficiario della garanzia provvisoria che non comporti la costituzione di una nuova
+polizza;
+- l’intestazione della garanzia provvisoria non a tutti i componenti del costituendo RTI;
+- il difetto di sottoscrizione della Dichiarazione dell’operatore economico, delle dichiarazioni richieste e dell’offerta,
+a condizione che la mancanza della sottoscrizione non precluda la riconoscibilità della provenienza dell’offerta e
+non comporti un’incertezza assoluta sulla stessa;
+- la mancata, incompleta o irregolare traduzione in italiano della documentazione di gara.
+- Non sono sanabili:
+- il mancato possesso dei prescritti requisiti di partecipazione;
+- le false dichiarazioni circa il possesso dei prescritti requisiti di partecipazione;
+- la mancata indicazione nel contratto di avvalimento delle risorse messe a disposizione dell’ausiliario, in quanto causa
+di nullità del contratto di avvalimento;
+- la sottoscrizione della garanzia provvisoria da parte di un soggetto non legittimato a rilasciare la garanzia o non
+autorizzato ad impegnare il garante.
+Ai fini del soccorso istruttorio la stazione appaltante assegna al concorrente un termine non inferiore a cinque e non
+superiore a dieci giorni, affinché siano rese, integrate o regolarizzate le dichiarazioni necessarie, indicando il contenuto
+e i soggetti che le devono rendere, nonché la sezione della Piattaforma dove deve essere inserita la documentazione
+richiesta.
+In caso di inutile decorso del termine, se la mancata allegazione, integrazione o regolarizzazione riguarda la
+Dichiarazione dell’operatore economico, il DGUE o ogni altro documento richiesto necessariamente ai fini della
+partecipazione alla gara, la stazione appaltante procede all’esclusione del concorrente dalla procedura.
+Restano salvi i casi, che non riguardano un requisito necessario ai fini della partecipazione, come la mancata produzione
+del contratto di avvalimento premiale, che non comporta l’esclusione ma la mancata attribuzione del corrispondente
+punteggio premiale.
+Ove il concorrente produca dichiarazioni o documenti non perfettamente coerenti con la richiesta, la stazione appaltante
+può chiedere ulteriori precisazioni o chiarimenti, limitati alla documentazione presentata in fase di soccorso istruttorio,
+fissando un termine a pena di esclusione.
+La stazione appaltante può sempre chiedere chiarimenti sui contenuti dell’offerta tecnica e dell’offerta economica e su
+ogni loro allegato. L’operatore economico è tenuto a fornire risposta nel termine di 5 (cinque). I chiarimenti resi
+dall’operatore economico non possono modificare il contenuto dell’offerta.
+16 Contenuto della documentazione amministrativa - “Busta amministrativa”
+L’operatore economico utilizza la sezione Allegati della Piattaforma per scaricare, compilare e successivamente allegare
+la documentazione a corredo, anche in relazione alle diverse forme di partecipazione, specificata nei seguenti punti.
+Nella busta digitale denominata “Busta Amministrativa”, l’operatore economico dovrà allegare:
+➢ dichiarazione dell’operatore economico (Allegato A) firmata digitalmente;
+➢ modello e-DGUE (Allegato B) compilato a video e generato dal sistema, firmato digitalmente;16
+➢ eventuale documentazione in caso di avvalimento (Allegato C);
+➢ dichiarazione sostitutiva dei Familiari Conviventi (Allegato D);
+➢ dichiarazione CCNL applicato – (Allegato E);
+➢ Patto di integrità con la Sogesid S.p.A. (Allegato F) firmato digitalmente;
+➢ eventuale procura;
+➢ eventuale documentazione per i soggetti associati;
+➢ ricevuta del versamento del contributo a favore dell’ANAC;
+➢ documento attestante la garanzia provvisoria; eventualmente corredato, per gli operatori economici che presentano
+la cauzione provvisoria in misura ridotta, ai sensi dell’art.106, comma 8, del Codice, copia conforme della
+certificazione che giustifica la riduzione dell’importo della cauzione;
+➢ per gli operatori economici che occupano oltre cinquanta dipendenti: copia dell’ultimo rapporto periodico sulla
+situazione del personale maschile e femminile redatto ai sensi dell’articolo 46 del decreto legislativo n.198/2006,
+unitamente all’attestazione di conformità a quello già trasmesso alle rappresentanze sindacali aziendali e ai
+consiglieri regionali di parità ovvero, in mancanza di tale precedente trasmissione, unitamente all’attestazione della
+sua contestuale trasmissione alle rappresentanze sindacali aziendali e alla consigliera e al consigliere regionale di
+parità;
+➢ eventuale dichiarazione di equivalenza CCNL;
+16.1 Dichiarazione dell’operatore economico – “Allegato A)”
+Ai fini della corretta compilazione della Dichiarazione dell’operatore economico, l’operatore economico deve utilizzare
+il modello “Dichiarazione dell’operatore economico” (All. A) allegato al presente Disciplinare. Al termine
+dell’operazione di compilazione, l’operatore economico dovrà firmare digitalmente il documento ed allegarlo
+nell’apposita sezione della Piattaforma.
+L’allegato A) deve contenere tutte le seguenti informazioni e dichiarazioni.
+Il concorrente indica la forma singola o associata con la quale l’impresa partecipa alla gara (impresa singola, consorzio,
+RTI, aggregazione di imprese di rete, GEIE).
+In caso di partecipazione in RTI, consorzio ordinario, aggregazione di imprese di rete, GEIE, il concorrente fornisce i
+dati identificativi (ragione sociale, codice fiscale, sede) e il ruolo di ciascuna impresa (mandataria/mandante,
+capofila/consorziata).
+Nel caso di consorzio di cooperative e imprese artigiane o di consorzio stabile di cui all’art.65, comma 2 lett. b), c) e d)
+del Codice, la dichiarazione è sottoscritta dal consorzio medesimo.
+Il concorrente allega copia della procura oppure nel solo caso in cui dalla visura camerale del concorrente risulti
+l’indicazione espressa dei poteri rappresentativi conferiti con la procura, la dichiarazione sostitutiva resa dal procuratore
+attestante la sussistenza dei poteri rappresentativi risultanti dalla visura.
+La domanda e le relative dichiarazioni sono sottoscritte ai sensi del decreto legislativo n.82/2005:
+- dal concorrente che partecipa in forma singola;
+- nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE costituiti, dalla mandataria/capofila;
+- nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE non ancora costituiti, da tutti i soggetti che
+costituiranno il raggruppamento o il consorzio o il gruppo;
+- nel caso di aggregazioni di imprese aderenti al contratto di rete si fa riferimento alla disciplina prevista per i
+raggruppamenti temporanei di imprese, in quanto compatibile.
+In particolare:
+a) se la rete è dotata di un organo comune con potere di rappresentanza e con soggettività giuridica, ai sensi dell’art.3,
+comma 4-quater, del d.l. 10 febbraio 2009, n.5, la Dichiarazione dell’operatore economico deve essere sottoscritta
+dal solo operatore economico che riveste la funzione di organo comune;
+b) se la rete è dotata di un organo comune con potere di rappresentanza ma è priva di soggettività giuridica, ai sensi
+dell’art.3, comma 4-quater, del d.l. 10 febbraio 2009, n.5, la Dichiarazione dell’operatore economico deve essere
+sottoscritta dall’impresa che riveste le funzioni di organo comune nonché da ognuna delle imprese aderenti al
+contratto di rete che partecipano alla gara;
+c) se la rete è dotata di un organo comune privo del potere di rappresentanza o se la rete è sprovvista di organo comune,
+oppure se l’organo comune è privo dei requisiti di qualificazione richiesti per assumere la veste di mandataria, la
+Dichiarazione dell’operatore economico deve essere sottoscritta dall’impresa aderente alla rete che riveste la
+qualifica di mandataria, ovvero, in caso di partecipazione nelle forme del raggruppamento da costituirsi, da ognuna
+delle imprese aderenti al contratto di rete che partecipa alla gara.
+Il concorrente allega copia della procura oppure nel solo caso in cui dalla visura camerale del concorrente risulti
+l’indicazione espressa dei poteri rappresentativi conferiti con la procura, la dichiarazione sostitutiva resa dal procuratore
+attestante la sussistenza dei poteri rappresentativi risultanti dalla visura.
+Ulteriori dichiarazioni richieste al concorrente nell’allegato A:17
+- l’operatore economico coincidente con l’attuale gestore della piattaforma di e-procurement, dovrà dichiarare di non
+aver consultato la specifica cartella di gara né acquisito informazioni idonee a generare vantaggi, diretti o indiretti,
+nella predisposizione della propria offerta tecnica ed economica. A tal fine, l’operatore economico si impegna, in
+caso di partecipazione alla presente procedura, a mettere a disposizione della Stazione Appaltante, per tutta la durata
+della procedura di gara e fino alla comunicazione del provvedimento di aggiudicazione, i log di sistema giornalieri,
+corredati da firma digitale e marcatura temporale, al fine di consentire le opportune verifiche in merito al rispetto
+dei principi di parità di trattamento, trasparenza e concorrenza;
+- dichiara di non aver consultato la specifica cartella di gara né acquisito informazioni idonee a generare vantaggi,
+diretti o indiretti, nella predisposizione della propria offerta tecnica ed economica, fatta eccezione per le informazioni
+strettamente necessarie all'espletamento delle attività di supporto agli operatori economici eventualmente richieste
+nell'ambito della procedura.
+- dichiara remunerativa l’offerta economica presentata giacché per la sua formulazione ha preso atto e tenuto conto:
+delle condizioni contrattuali e degli oneri compresi quelli eventuali relativi in materia di sicurezza, di assicurazione,
+di condizioni di lavoro e di previdenza e assistenza in vigore nel luogo dove devono essere svolti le prestazioni;
+- di tutte le circostanze generali, particolari e locali, nessuna esclusa ed eccettuata, che possono avere influito o influire
+sia sulla prestazione sia sulla determinazione della propria offerta;
+- che con la presentazione dell’offerta l’operatore economico concorrente si dichiara a conoscenza ed accetta
+espressamente, oltre quanto altrove specificato negli atti di gara e nei capitolati specialistici che sono, altresì,
+compresi nell’appalto, che la prestazione oggetto dell’affidamento dovrà sempre e comunque essere effettuata
+secondo le regole dell’arte e l’appaltatore deve conformarsi alla massima diligenza nell’adempimento dei propri
+obblighi; trova sempre applicazione l’articolo 1374 del codice civile.
+- accetta, senza condizione o riserva alcuna, tutte le norme e disposizioni contenute nella documentazione di gara,
+nonché il Patto di integrità di Sogesid allegato al presente Disciplinare di gara;
+- dichiara di essere a conoscenza che, in caso di aggiudicazione e ai fini della sottoscrizione del contratto, dovrà
+produrre idonea garanzia definitiva;
+- dichiara di essere edotto degli obblighi derivanti dal Codice Etico adottato dalla stazione appaltante, reperibile sul
+sito aziendale www.sogesid.it, e si impegna, in caso di aggiudicazione, ad osservare e a far osservare ai propri
+dipendenti e collaboratori, per quanto applicabile, il suddetto codice, pena la risoluzione del contratto;
+- dichiara di aver preso conoscenza e accettato tutte le circostanze generali e speciali che possono interessare
+l’esecuzione di tutte le prestazioni oggetto dell’appalto e che di tali circostanze ha tenuto conto nella determinazione
+del prezzo offerto, ritenuto remunerativo;
+- dichiara che la propria offerta è irrevocabile e resterà immutata sino al 180° (centottantesimo) giorno successivo alla
+data di scadenza del termine stabilito per la presentazione delle offerte;
+- dichiara che la propria offerta non vincolerà in alcun modo la Stazione Appaltante;
+autorizza, qualora un partecipante alla gara eserciti la facoltà di “accesso agli atti”, la stazione appaltante a rilasciare
+copia di tutta la documentazione presentata per la partecipazione alla gara oppure non autorizza, qualora un partecipante
+alla gara eserciti la facoltà di “accesso agli atti”, la stazione appaltante a rilasciare copia dell’offerta e delle spiegazioni
+che saranno eventualmente richieste in sede di verifica delle offerte anomale, in quanto coperte da segreto
+tecnico/commerciale. Tale dichiarazione dovrà essere adeguatamente motivata e comprovata ai sensi dell’art.35, comma
+4, lett. a), del Codice;
+Per gli operatori economici non residenti e privi di stabile organizzazione in Italia
+• dichiara di impegnarsi ad uniformarsi, in caso di aggiudicazione, alla disciplina di cui agli artt.17, comma 2 e 53,
+comma 3 del d.P.R. n.633/1972 e a comunicare alla stazione appaltante la nomina del proprio rappresentante fiscale,
+nelle forme di legge;
+• dichiara di impegnarsi ad indicare i seguenti dati: domicilio fiscale; codice fiscale, partita IVA; indica l’indirizzo
+PEC oppure, solo in caso di concorrenti aventi sede in altri Stati membri, l’indirizzo di posta elettronica ai fini delle
+comunicazioni di cui all’art.76, comma 5 del Codice;
+• autorizza qualora un partecipante alla gara eserciti la facoltà di “accesso agli atti”, la stazione appaltante a rilasciare
+copia di tutta la documentazione presentata per la partecipazione alla gara oppure non autorizza, qualora un
+partecipante alla gara eserciti la facoltà di “accesso agli atti”, la stazione appaltante a rilasciare copia dell’offerta e
+delle spiegazioni che saranno eventualmente richieste in sede di verifica delle offerte anomale, in quanto coperte da
+segreto tecnico/commerciale. Tale dichiarazione dovrà essere adeguatamente motivata e comprovata ai sensi
+dell’art.35, comma 4, lett. a), del Codice;
+• attesta di essere informato, ai sensi e per gli effetti dell’art.13 del decreto legislativo 30 giugno 2003, n.196, che i
+dati personali raccolti saranno trattati, anche con strumenti informatici, esclusivamente nell’ambito della presente
+gara, nonché dell’esistenza dei diritti di cui all’articolo 7 del medesimo decreto legislativo.
+Per gli operatori economici ammessi al concordato preventivo con continuità aziendale di cui all’art.186 bis del
+R.D. 16 marzo 1942, n.26718
+• indica, ad integrazione di quanto indicato nella parte III, sez. C, lett. d) del E-DGUE, gli estremi del provvedimento
+di ammissione al concordato e del provvedimento di autorizzazione a partecipare alle gare, il Tribunale che ha
+rilasciato il predetto provvedimento, nonché dichiara di non partecipare alla gara quale mandataria di un
+raggruppamento temporaneo di imprese e che le altre imprese aderenti al raggruppamento non sono assoggettate ad
+una procedura concorsuale ai sensi dell’art.186 bis, comma 6 del R.D. 16 marzo 1942, n.267.
+La domanda e le relative dichiarazioni sono sottoscritte ai sensi del decreto legislativo n.82/2005
+➢ dal concorrente che partecipa in forma singola;
+➢ nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE costituiti, dalla mandataria/capofila;
+16.2 Documentazione ulteriore per i soggetti associati
+Per i raggruppamenti temporanei già costituiti
+- copia del mandato collettivo irrevocabile con rappresentanza conferito alla mandataria per atto pubblico o scrittura
+privata autenticata;
+- dichiarazione delle parti del servizio, ovvero della percentuale in caso di servizi indivisibili, che saranno eseguite
+dai singoli Operatori Economici riuniti.
+Per i consorzi ordinari o GEIE già costituiti
+- copia dell’atto costitutivo e dello statuto del consorzio o GEIE, con indicazione del soggetto designato quale
+capofila;
+- dichiarazione sottoscritta delle parti del servizio, ovvero la percentuale in caso di servizi indivisibili, che saranno
+eseguite dai singoli Operatori Economici consorziati.
+Per i raggruppamenti temporanei o consorzi ordinari o GEIE non ancora costituiti
+- dichiarazione resa da ciascun Concorrente, attestante:
+a. a quale Operatore Economico, in caso di aggiudicazione, sarà conferito mandato speciale con rappresentanza o
+funzioni di capogruppo;
+b. l’impegno, in caso di aggiudicazione, ad uniformarsi alla disciplina vigente con riguardo ai raggruppamenti
+temporanei o consorzi o GEIE ai sensi dell’articolo 68 del Codice conferendo mandato collettivo speciale con
+rappresentanza all’impresa qualificata come mandataria che stipulerà il contratto in nome e per conto delle
+mandanti/consorziate;
+c. le parti del servizio, ovvero la percentuale in caso di servizi indivisibili, che saranno eseguite dai singoli Operatori
+Economici riuniti o consorziati.
+Per le aggregazioni di retisti: se la rete è dotata di un organo comune con potere di rappresentanza e soggettività
+giuridica
+- copia del contratto di rete, con indicazione dell’organo comune che agisce in rappresentanza della rete;
+- dichiarazione che indichi per quali imprese la rete concorre;
+- dichiarazione sottoscritta con firma digitale delle parti del servizio, ovvero la percentuale in caso di servizi
+indivisibili, eseguite dai singoli Operatori Economici aggregati in rete.
+Per le aggregazioni di retisti: se la rete è dotata di un organo comune con potere di rappresentanza ma è priva
+di soggettività giuridica
+- copia del contratto di rete;
+- copia del mandato collettivo irrevocabile con rappresentanza conferito all’organo comune;
+- dichiarazione delle parti del servizio, ovvero la percentuale in caso di servizi indivisibili, eseguite dai singoli
+Operatori Economici aggregati in rete.
+Per le aggregazioni di imprese aderenti al contratto di rete: se la rete è dotata di un organo comune privo del
+potere di rappresentanza o se la rete è sprovvista di organo comune, ovvero, se l’organo comune è privo dei
+requisiti di qualificazione richiesti, partecipa nelle forme del raggruppamento temporaneo di imprese costituito
+o costituendo
+a) in caso di raggruppamento temporaneo di imprese costituito:
+- copia del contratto di rete;
+- copia del mandato collettivo irrevocabile con rappresentanza conferito alla mandataria;
+- dichiarazione delle parti del servizio, ovvero la percentuale in caso di servizi indivisibili, eseguite dai singoli
+Operatori Economici aggregati in rete.
+b) in caso di raggruppamento temporaneo di imprese costituendo:
+- copia del contratto di rete;
+- dichiarazioni, rese da ciascun Concorrente aderente all’aggregazione di rete, attestanti:
+I. a quale Concorrente, in caso di aggiudicazione, sarà conferito mandato speciale con rappresentanza o
+funzioni di capogruppo;
+II. l’impegno, in caso di aggiudicazione, ad uniformarsi alla disciplina vigente in materia di raggruppamenti
+temporanei;19
+III. le parti del servizio, ovvero la percentuale in caso di servizi indivisibili, eseguite dai singoli Operatori
+Economici aggregati in rete.
+Per i consorzi di cui all’art. 65, comma 2, lett. b), c) e d) del Codice
+- DGUE compilato e sottoscritto da ciascuna consorziata esecutrice e da ciascuna consorziata che presta i requisiti;
+- dichiarazione resa da ciascuna consorziata esecutrice e da ciascuna consorziata che presta i requisiti, attestante:
+a. [Eventuale in caso di adozione di misure di self-cleaning]:
+a1. di avere inserito nel FVOE la relazione che illustra le misure di self cleaning adottate in relazione alle cause
+di esclusione verificate prima della presentazione della presente domanda e di aver indicato nel DGUE, il
+riferimento al documento caricato nel FVOE;
+(o, in alternativa)
+a2. di essere stato impossibilitato ad adottare misure di self cleaning per i seguenti motivi
+……………………………. [indicare le motivazioni] e si impegna a adottare misure idonee e a comunicare
+le stesse tempestivamente e comunque prima dell’aggiudicazione;
+b. [Eventuale, in caso di sottoposizione a concordato preventivo con continuità aziendale]:
+➢ che il provvedimento di ammissione al concordato è stato emesso il ……………. da …………………
+➢ che il provvedimento di autorizzazione a partecipare alle gare è stato emesso il ……………. da …….;
+c. [Eventuale, in caso di sottoposizione a sequestro o confisca ai sensi dell’articolo 240-bis del codice penale o
+degli articoli 20 e 24 del decreto legislativo 6 settembre 2011, n.159, e affidamento a custode o amministratore
+giudiziario o finanziario. La dichiarazione è resa per gli effetti dell’articolo 96, comma 13, del codice]:
+➢ che è stato emesso il provvedimento …. (indicare il tipo di provvedimento: sottoposizione a sequestro o
+confisca ai sensi dell’articolo 240-bis del codice penale o degli articoli 20 e 24 del decreto legislativo 6
+settembre 2011, n.159, e affidamento a custode o amministratore giudiziario o finanziario) in data … da parte
+di ….;
+➢ [solo per i consorzi stabili] di non partecipare a più di un consorzio stabile;
+➢ di non partecipare alla medesima gara contemporaneamente in forme diverse (singola/associata, in più forme
+associate, in forma singola e quale consorziato esecutore di un consorzio) e come impresa ausiliaria di altro
+Concorrente che sia ricorso all’avvalimento per migliorare la propria offerta;
+(o, in alternativa)
+➢ di partecipare in più di una forma, ………………… [indicare quali] e inserisce nel FVOE idonea
+documentazione atta a dimostrare che la circostanza non ha influito sulla gara, né è idonea a incidere sulla
+capacità di rispettare gli obblighi contrattuali;
+(o, in alternativa)
+➢ di avere prestato risorse, in qualità di impresa ausiliaria, al Concorrente …. [indicare il nominativo], che se
+ne è avvalso ai fini del miglioramento dell’offerta, e inserisce nel FVOE idonea documentazione atta a
+dimostrare che non sussistono collegamenti tali da ricondurre entrambe le imprese allo stesso centro
+decisionale;
+➢ di prestare il consenso al trattamento dei dati tramite il FVOE, nel rispetto di quanto previsto dal D.lgs. 196
+del 30 giugno 2003, ai fini della verifica da parte della Stazione Appaltante del possesso dei requisiti
+dichiarati.
+16.3 Documentazione in caso di avvalimento
+L’impresa ausiliaria rende le dichiarazioni sul possesso dei requisiti di ordine generale e speciale mediante compilazione
+dell’apposita sezione del e-DGUE.
+Il concorrente, per ciascuna ausiliaria, allega:
+1. la dichiarazione di avvalimento;
+2. il contratto di avvalimento, anche premiale o misto.
+Nel caso di avvalimento finalizzato al miglioramento dell’offerta, il contratto di avvalimento è presentato nell’offerta
+tecnica.
+17 Imposta di bollo
+Come espressamente indicato dall’art.2, comma 2, dell’allegato I.4 del Codice, non va apposta alcuna marca da bollo
+su nessuno dei documenti presentati per la partecipazione alla gara; il pagamento dell’imposta di bollo sul contratto, da
+parte dell’aggiudicatario, ha natura sostituiva dell’imposta di bollo dovuta per tutti gli atti e documenti riguardanti la
+procedura di selezione e l’esecuzione dell’appalto.
+18 Contenuto dell’offerta tecnica – “Busta tecnica”
+L’operatore economico inserisce la documentazione relativa all’offerta tecnica nella Piattaforma secondo le seguenti
+modalità di caricamento mediante consultazione del documento denominato NT - “NORME TECNICHE DI20
+UTILIZZO” consultabile all’indirizzo https://sogesid.tuttogare.it/norme_tecniche.php, a pena di inammissibilità
+dell’offerta.
+All’interno della busta digitale denominata “Busta Tecnica”, l’operatore economico dovrà allegare, la seguente
+documentazione:
+a) una relazione di sintesi descrittiva delle proposte migliorative, sotto il profilo metodologico e qualitativo, composta
+da un massimo di 12 facciate complessive in formato A4, dattiloscritte e numerate, con carattere Times New Roman,
+dimensione 12, interlinea 1,15, per un massimo di 45 righe per facciata;
+b) un quadro sinottico delle migliorie proposte e delle relative finalità, composto da un massimo di 5 facciate
+complessive in formato A4, dattiloscritte e numerate, con carattere Times New Roman, dimensione 12, interlinea
+1,15, per un massimo di 45 righe per facciata;
+c) una relazione denominata “offerta tecnica” articolata nelle sezioni come sotto riportate:
+A. sezione tecnica relativa al Criterio A;
+B. sezione tecnica relativa al Criterio B;
+C. sezione tecnica relativa al Criterio C;
+D. sezione tecnica relativa al Criterio D - per il solo sub-criterio D2 è previsto apposito modello “All. G.”;
+E. documentazione probatoria relativa al Criterio E come di seguito:
+1. Eventuale certificazione ISO/IEC 27001, in corso di validità (rif. sub-criterio E.1).
+2. Eventuale certificazione ISO/IEC 27018, in corso di validità (rif. sub-criterio E.2).
+3. Eventuale certificazione ISO/IEC 22301, in corso di validità (rif. sub-criterio E.3).
+4. Eventuale certificazione UNI PdR 125:2022, in corso di validità, rilasciata da un organismo di valutazione
+della conformità accreditato ai sensi del regolamento (CE) n.765/2008 del Parlamento Europeo e del
+Consiglio, che opera sulla base della prassi UNI/PdR 125:2022 (rif. sub-criterio E.4).
+N.B. Ai fini dell’attribuzione del punteggio, il concorrente a dimostrazione del possesso delle suddette
+certificazioni in risposta al criterio dedicato all’interno della Relazione tecnica dovrà allegare copia delle
+stesse (l’allegazione non opera sul conteggio complessivo delle facciate sotto definito). Il punteggio
+attribuito è pari a zero qualora non venga allegata la relativa certificazione prevista. In caso di
+concorrente plurisoggettivo, la certificazione dovrà essere posseduta da almeno uno degli operatori che
+compongono l’operatore plurisoggettivo; in caso di consorzio dal consorzio stesso o dalla consorziata
+esecutrice indicata.
+d) Eventuale contratto di avvalimento premiale o misto.
+N.B. In caso di mancata allegazione del suddetto contratto la Stazione Appaltante potrà richiederne l’integrazione a
+condizione che il contratto sia preesistente e comprovabile con data certa anteriore al termine di presentazione
+dell’offerta risultante dall’apposizione della marca temporale o da ulteriori riferimenti temporali equivalenti ai sensi
+della vigente normativa, pena la mancata attribuzione del corrispondente punteggio premiale. Il contratto di
+avvalimento, premiale o misto, deve essere nativo digitale e firmato digitalmente dalle parti.
+**************
+La relazione di sintesi e il quadro sinottico di cui alle lettere a) e b) non costituiscono oggetto di autonoma valutazione,
+assolvendo esclusivamente a finalità di sintesi e supporto alla lettura dell’offerta.
+La relazione tecnica, articolata in sezioni, relative ai singoli criteri e sub-criteri (A1, B1, C1, C2, C3, C4, C5, C6, C7,
+D1, D3, D4 e D5 totale n.13 sezioni) dovrà essere composta da un numero massimo di n.20 facciate in formato A3
+ovvero n.40 facciate (il doppio) in formato A4. È consentito allegare n.1 elaborato grafico in formato A3 per ogni
+Criterio (numero massimo di quattro elaborati grafici). La proposta tecnico-organizzativa con riferimento ai predetti
+criteri e sub-criteri di valutazione sono indicati nella tabella di cui al successivo paragrafo 20.1.
+Nella predetta relazione, per il sub-criterio D2 dovrà essere prevista apposita sezione denominata “D2 offerta
+temporale” predisposta compilando il “Modello di Offerta temporale” (All. G). Tale modello non opera sul conteggio
+complessivo delle facciate della relazione come sopra definito. L’offerta temporale è firmata secondo le modalità di cui
+al precedente paragrafo 13. Non sono ammesse offerte condizionate e/o plurime espresse in modo indeterminato. Sono
+inammissibili le offerte che superino il tempo di 60 giorni previsto per il Phase-in posto a base di gara.
+Ai fini del presente disciplinare, per “facciata” si intende ciascuna pagina utilizzata su una sola faccia del foglio.
+I termini “pagina”, “cartella” e “scheda”, ove eventualmente utilizzati, devono intendersi riferiti alla medesima
+unità di conteggio, salvo diversa ed espressa indicazione.
+La documentazione potrà contenere, a scelta del concorrente, schemi, diagrammi, elaborati grafici e disegni esplicativi.
+Non sono computati nel numero massimo consentito gli indici, i sommari, le copertine e le eventuali certificazioni
+rilasciate da organismi indipendenti.
+Ciascuna facciata dovrà essere dattiloscritta e numerata, con carattere Times New Roman, dimensione 12, interlinea
+1,15, per un massimo di 45 righe per facciata.
+Le eventuali facciate eccedenti il numero massimo consentito non saranno oggetto di valutazione, seguendo l’ordine21
+della impaginazione presentata.
+Per ogni criterio ovvero sub criterio di seguito descritto, saranno valutati la completezza, esaustività e qualità della
+prestazione proposta e l’adeguatezza delle soluzioni organizzative e gestionali proposta.
+19 Contenuto dell’offerta economica – “Busta economica”
+All’interno della busta digitale denominata “Busta Economica”, l’operatore economico dovrà allegare, pena
+l’esclusione, l’offerta economica predisposta secondo il “Modello di Offerta economica” (All. G), firmata digitalmente.
+L’offerta economica firmata secondo le modalità di cui al precedente paragrafo 13, deve indicare, a pena di esclusione,
+i seguenti elementi:
+a) RIBASSO PERCENTUALE OFFERTO.
+Verranno prese in considerazione fino a 3 (tre) cifre decimali.
+Sono inammissibili le offerte economiche risultino superiori all’importo a base d’asta.
+Nella formulazione dell’offerta economica l’Operatore Economico concorrente dovrà tenere conto di tutti gli oneri
+previsti dal Capitolato Speciale.
+Non sono ammesse offerte condizionate e/o plurime espresse in modo indeterminato.
+Sono inammissibili le offerte economiche che superino l’importo a base di gara.
+L’offerta economica dovrà essere sottoscritta digitalmente come descritto nella seguente tabella riepilogativa:
+Forma di partecipazione Firme digitali richieste
+Forma singola firma digitale del legale rappresentante (o persona munita di comprovati poteri di firma)
+R.T.I. costituendo
+Consorzio ordinario di operatori economici costituendo
+(art.65, c. 1, lett. e) del Codice
+firme digitali del legale rappresentante (o persona munita di comprovati poteri di firma) di
+ciascun operatore economico facente parte del raggruppamento / consorzio.
+R.T.I. costituito
+Consorzio ordinario di operatori economici costituito
+(art.65, c. 1, lett. e) del Codice
+firma digitale del legale rappresentante (o persona munita di comprovati poteri di firma) della
+mandataria del raggruppamento o del consorzio.
+Consorzio (art.65, c.1, lett. b) e c) del Codice firma digitale del legale rappresentante (o persona munita di comprovati poteri di firma) del
+consorzio medesimo.
+Aggregazioni di imprese aderenti al contratto di rete Allegare il documento con firma digitale del/i legale/i rappresentante/i (o persona/e munita/e si
+comprovati poteri di firma)
+20 Criterio di aggiudicazione
+L’appalto è aggiudicato mediante l’applicazione del criterio dell’offerta economicamente più vantaggiosa, individuata
+sula base del miglior rapporto qualità/prezzo, ai sensi dell’art.108, comma 2 lett. b) del Codice.
+La valutazione dell’offerta tecnica e dell’offerta economica sarà effettuata in base ai seguenti punteggi:
+OFFERTA PUNTEGGIO MASSIMO
+Offerta Tecnica 80
+Ribasso Economica 20
+Totale 100
+Si procederà all’aggiudicazione anche in presenza di una sola offerta valida, se ritenuta congrua e conveniente per la
+Stazione Appaltante.
+20.1 Criteri di valutazione dell’offerta tecnica
+Il “Punteggio Tecnico” (PT) è attribuito sulla base della valutazione dei seguenti “Ambiti di Valutazione”:
+Ambiti di valutazione Punti
+Organizzazione e governo della fornitura 7
+Caratteristiche tecniche della piattaforma 7
+Caratteristiche funzionali della piattaforma 35
+Organizzazione per l’erogazione dei servizi 23
+Certificazioni 8
+Il punteggio dell’offerta tecnica è attribuito sulla base dei criteri di valutazione elencati nella sottostante tabella con la
+relativa ripartizione dei punteggi.
+Nella colonna identificata con la lettera D vengono indicati i “Punteggi discrezionali”, vale a dire i punteggi il cui
+coefficiente è attribuito in ragione dell’esercizio della discrezionalità spettante alla commissione giudicatrice.
+Nella colonna identificata dalla lettera Q vengono indicati i “Punteggi quantitativi”, vale a dire i punteggi il cui
+coefficiente è attribuito mediante applicazione di una formula matematica.
+Nella colonna identificata dalla lettera T vengono indicati i “Punteggi tabellari”, vale a dire i punteggi fissi e predefiniti22
+che saranno attribuiti o non attribuiti in ragione dell’offerta o mancata offerta di quanto specificamente richiesto.
+Tabella dei criteri di valutazione dell’offerta tecnica
+Criteri di valutazione Punti
+max
+Sub-criteri di valutazione Punti D
+max
+Punti
+Q
+max
+Punti
+T max
+A
+Organizzazione e
+governo della fornitura 7 A.1 Modello organizzativo 7
+B
+Caratteristiche
+tecniche della
+piattaforma
+7 B.1 Integrazione portali trasparenza e anticorruzione 7
+C
+Caratteristiche
+funzionali della
+piattaforma
+35
+C.1 Configurazione, gestione, registrazione e qualifica Albo
+Fornitori 6
+C.2 Procedura Negoziata 5
+C.3 Procedura Aperta 5
+C.4 Reportistica e monitoraggio 5
+C.5 Gestione multiente 5
+C.6 Modulo gestione documentale per la fase di esecuzione 5
+C.7 Ulteriori elementi migliorativi dell’offerta 4
+D Organizzazione per
+l’erogazione dei servizi 23
+D.1 Servizi di phase in e phase out 5
+D.2 Riduzione della durata del servizio di phase-in 3
+D.3 Servizio di assistenza tecnica e manutenzione 5
+D.4 Servizio di help desk 5
+D.5 Servizio di formazione e account management 5
+E Certificazioni 8
+E.1 Possesso della certificazione ISO/IEC 27001 2
+E.2 Possesso della certificazione ISO/IEC 27018 2
+E.3 Possesso della certificazione ISO/IEC 22301 2
+E.4 Possesso della certificazione della parità di genere di cui
+all’articolo 46-bis del codice delle pari opportunità tra uomo e
+donna, di cui al decreto legislativo 11 aprile 2006, n.198
+(certificazione UNI/PdR 125/2022 o equivalente) 2
+Totale 80 69 3 8
+OFFERTA
+ECONOMICA
+(elemento quantitativo)
+20 Punteggio offerta economica (ribasso offerto) 20
+Totale 20 0 20 0
+100 TOTALE 100
+Il concorrente è escluso dalla gara nel caso in cui consegua un punteggio inferiore alla soglia minima di sbarramento
+pari a 55 punti per il punteggio tecnico complessivo.
+Il superamento della soglia di sbarramento è calcolato dopo della riparametrazione di cui al paragrafo 20.2.
+NN.BB.:
+Resta inteso che gli aspetti tecnico-gestionali dichiarati dal Concorrente in sede di offerta, compresi i documenti
+presentati, utilizzati per la valutazione tecnica della stessa e l’assegnazione del relativo punteggio, costituiranno
+condizioni contrattuali vincolanti per il Concorrente aggiudicatario.
+Il punteggio totale massimo ottenibile è quindi pari a 100 e sarà pari alla somma dei punteggi attribuiti alle componenti
+Offerta Tecnica ed Offerta Economica.
+L’offerta tecnica dovrà essere sottoscritta, con le modalità indicate per la sottoscrizione della domanda di cui al presente
+disciplinare.
+In caso di utilizzo di sistemi di intelligenza artificiale nella predisposizione della proposta tecnico- organizzativa
+il concorrente è tenuto ad indicare le attività strumentali e di supporto per le quali si è avvalso di detti sistemi.
+L’operatore economico che intende avanzare richiesta di oscuramento di parte dell’offerta tecnica allega, oltre
+all’offerta in chiaro, una versione della stessa con oscuramento delle parti che ritiene riservate in quanto
+costituenti segreti tecnici o commerciali, anche risultanti da scoperte, innovazioni, progetti tutelati da titoli di
+proprietà industriale, nonché di contenuto altamente tecnologico, unitamente a una dichiarazione firmata
+contenente le ragioni della richiesta.
+Di seguito, si riportano le tabelle dei criteri discrezionali (D), quantitativi (Q) e tabellari (T) di valutazione dell’offerta
+tecnica.
+Il criterio A si articola secondo il sub-criterio di seguito elencato:23
+ID Sub-criterio Organizzazione e governo della fornitura Punteggio D
+massimo
+A.1
+Modello organizzativo
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, l’efficacia
+delle soluzioni proposte per assicurare elevati standard qualitativi nell’erogazione dei servizi
+e il rispetto dei livelli di servizio. In particolare, saranno oggetto di valutazione i seguenti
+aspetti:
+- assetto organizzativo e governance della fornitura, comprese, in caso di RTI o consorzio, la
+definizione delle responsabilità, delle competenze e dei servizi affidati a ciascuna impresa
+coinvolta;
+-sistemi di monitoraggio e rendicontazione, con riferimento alla misurazione dei Service Level
+Agreement SLA, al controllo degli indicatori di qualità e agli strumenti messi a disposizione
+della Stazione Appaltante per la consultazione dei relativi dati;
+- approcci metodologici adottati, con particolare attenzione all’impiego di framework
+riconosciuti, quali ITIL, PMI o equivalenti, a supporto dell’esecuzione contrattuale;
+- strumenti di gestione operativa, finalizzati alla pianificazione e al controllo delle attività,
+nonché alla condivisione e gestione della documentazione contrattuale;
+- gestione della transizione in uscita, attraverso soluzioni volte ad assicurare il completo
+trasferimento delle conoscenze alla Stazione Appaltante e a mitigare i rischi associati a ciascun
+servizio affidato, in coerenza con quanto previsto dal Capitolato Speciale.
+7
+Punteggio massimo criterio A (PT max A) 7
+Il criterio B si articola secondo il sub-criterio di seguito elencato:
+ID Sub-criterio Caratteristiche tecniche della Piattaforma Punteggio D
+massimo
+B.1
+Integrazione con altri sistemi
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, le modalità
+proposte per assicurare l’integrazione della Piattaforma con sistemi informativi esterni con
+riferimento alle caratteristiche descritte nel par. 3.1.10 del Capitolato Speciale. In particolare,
+saranno oggetto di valutazione i seguenti aspetti:
+- modello dati delle entità gestite dalla Piattaforma (es. utenti, procedure di gara, Operatori
+Economici);
+- informazioni importabili ed esportabili da sistemi esterni;
+- modalità tecniche di scambio (es. servizi web SOAP o REST e importazione o esportazione
+di file XML o JSON);
+- modalità di riversamento nel Data Warehouse aziendale delle informazioni relative alle
+procedure di gara, in coerenza con quanto previsto nel Capitolato Speciale.
+7
+Punteggio massimo criterio B (PT max B) 7
+Il criterio C si articola secondo il sub-criterio di seguito elencato:
+ID Sub-criterio Caratteristiche funzionali della Piattaforma Punteggio D
+massimo
+C.1
+Configurazione, gestione, registrazione e qualifica Albo fornitori
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, le
+caratteristiche funzionali e le soluzioni offerte dalla Piattaforma per la configurazione e la
+gestione dell’Albo Fornitori, nonché per i processi di registrazione e qualifica degli Operatori
+Economici. In particolare, saranno oggetto di valutazione i seguenti aspetti:
+- configurazione e gestione dell’Albo Fornitori, con riferimento alla definizione e
+all’organizzazione dell’alberatura merceologica, alla gestione delle categorie e sottocategorie
+e delle relative qualifiche;
+- registrazione degli Operatori Economici, con particolare attenzione alle funzionalità
+disponibili per la registrazione alla Piattaforma e per la richiesta di iscrizione a una o più
+categorie e sottocategorie merceologiche;
+- qualifica degli Operatori Economici, con riferimento alle funzionalità a disposizione di
+Sogesid per la gestione dei processi di valutazione, qualificazione e sospensione degli iscritti
+all’Albo Fornitori;
+- automazione ed efficienza dei processi, attraverso funzionalità in grado di semplificare le
+attività operative, ottimizzare la gestione dell’Albo Fornitori e ridurre il rischio di errori;
+- usabilità e accessibilità delle funzionalità, con particolare riferimento all’intuitività
+dell’interfaccia utente, alla facilità di utilizzo della Piattaforma;
+- completezza della soluzione proposta, in termini di copertura dei processi e delle
+caratteristiche funzionali previste dal Capitolato Speciale.
+Ai fini di una quanto più coerente valutazione, il Concorrente potrà includere alla descrizione
+delle funzionalità offerte gli screenshot rappresentativi della Piattaforma, idonei a consentire
+la verifica e la valutazione degli aspetti sopra indicati.
+6
+C.2
+Procedura Negoziata
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, le
+caratteristiche funzionali e le soluzioni offerte dalla Piattaforma per la configurazione, la
+pubblicazione, la gestione e l’aggiudicazione di una procedura negoziata sottosoglia con
+riferimento alle funzionalità minime descritte nel par. 3.2.5 del Capitolato Speciale. In
+particolare, saranno oggetto di valutazione i seguenti aspetti:
+524
+- modalità di individuazione e invito degli Operatori Economici, anche mediante selezione
+dall’Albo Fornitori e applicazione di criteri configurabili, nonché le funzionalità di supporto
+alla verifica del principio di rotazione, ove applicabile; - configurazione della procedura, incluse le modalità di presentazione della documentazione; - gestione della Commissione giudicatrice, con riguardo ai ruoli, ai profili di accesso, alle
+eventuali sostituzioni e alla tracciabilità delle attività; - valutazione delle offerte, comprese la gestione delle buste, le richieste di chiarimenti e
+integrazioni; - formazione della graduatoria e la gestione dell
+’aggiudicazione;
+- gestione degli adempimenti verso ANAC e il supporto alle verifiche tramite FVOE; - messa a disposizione degli atti e identificazione dello stato dei documenti; - efficacia complessiva del percorso operativo, con riguardo all’intuitività dell’interfaccia, alle
+automazioni e ai controlli che riducono le attività manuali e il rischio di errore, alla chiarezza
+dei passaggi tra i soggetti coinvolti (es. Partecipanti, Commissione di Gara, RUP, Buyer), in
+coerenza con quanto previsto dal Capitolato Speciale.
+Ai fini di una quanto più coerente valutazione, il Concorrente potrà includere alla descrizione
+delle funzionalità offerte gli screenshot rappresentativi della Piattaforma, idonei a consentire
+la verifica e la valutazione degli aspetti sopra indicati.
+C.3
+Procedura Aperta
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, le soluzioni
+offerte dalla Piattaforma per la configurazione, la pubblicazione, la gestione, la valutazione
+delle offerte e l’aggiudicazione di una procedura aperta con riferimento alle funzionalità
+minime descritte nel par. 3.2.5 del Capitolato Speciale.
+In particolare, saranno oggetto di valutazione i seguenti aspetti:
+- configurazione della procedura, incluse le modalità di presentazione della documentazione; - gestione della Commissione giudicatrice, con riguardo ai ruoli, ai profili di accesso, alle
+eventuali sostituzioni e alla tracciabilità delle attività; - valutazione delle offerte, comprese la gestione delle buste, le richieste di chiarimenti e
+integrazioni; - formazione della graduatoria e la gestione dell
+’aggiudicazione;
+- gestione degli adempimenti verso ANAC e il supporto alle verifiche tramite FVOE; - messa a disposizione degli atti e identificazione dello stato dei documenti; - efficacia complessiva del percorso operativo, con riguardo all’intuitività dell’interfaccia, alle
+automazioni e ai controlli che riducono le attività manuali e il rischio di errore, alla chiarezza
+dei passaggi tra i soggetti coinvolti (es. Partecipanti, Commissione di Gara, RUP, Buyer), in
+coerenza con quanto previsto dal Capitolato Speciale.
+Ai fini di una quanto più coerente valutazione, il Concorrente potrà includere alla descrizione
+delle funzionalità offerte gli screenshot rappresentativi della Piattaforma, idonei a consentire
+la verifica e la valutazione degli aspetti sopra indicati.
+5
+C.4
+Reportistica e monitoraggio
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, le funzionalità
+offerte dalla Piattaforma nell’effettuare ricerche con riferimento alle funzionalità minime
+descritte nel par. 3.2.6.2 del Capitolato Speciale.
+La valutazione riguarderà la qualità delle soluzioni proposte, fermo restando il
+soddisfacimento dei requisiti obbligatori previsti dal Capitolato Speciale. In particolare,
+saranno oggetto di valutazione i seguenti aspetti: - flessibilità dei filtri di ricerca relativi alle procedure, agli affidamenti e agli Operatori
+Economici; - chiarezza delle viste di sintesi e di dettaglio rappresentando anche lo stato delle attività per
+singola procedura, affidamento od Operatore Economico e in forma aggregata; - modalità di configurazione, produzione ed esportazione dei report; - efficacia complessiva delle soluzioni proposte, con riguardo all’intuitività delle viste, alla
+praticità delle operazioni di ricerca e recupero delle informazioni e alla riduzione delle
+elaborazioni manuali.
+Ai fini di una quanto più coerente valutazione, il Concorrente potrà includere alla descrizione
+delle funzionalità offerte gli screenshot rappresentativi della Piattaforma, idonei a consentire
+la verifica e la valutazione degli aspetti sopra indicati.
+5
+C.5
+Gestione multiente
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, le modalità
+con cui la Piattaforma consente la gestione delle utenze aggiuntive riferite a Stazioni
+Appaltanti, Enti concedenti, Strutture commissariali e altri soggetti autorizzati, distinguendo i
+rispettivi profili, livelli di accesso e ambiti operativi con riferimento alle funzionalità minime
+descritte nel par. 3.2.2 del Capitolato Speciale. In particolare, saranno oggetto di valutazione i
+seguenti aspetti: - modalità di registrazione, abilitazione, profilazione e gestione delle utenze, con riguardo alla
+configurabilità dei ruoli, dei diritti di accesso e delle facoltà operative; - separazione degli ambiti di operatività e delle informazioni accessibili ai diversi soggetti, con
+riguardo alla chiarezza delle autorizzazioni e alla tracciabilità delle operazioni svolte e dei
+relativi esiti; - efficacia complessiva della gestione multi
+-ente, con riguardo alla semplicità di
+amministrazione delle utenze e alla riduzione degli errori di attribuzione dei permessi, in
+coerenza con quanto previsto dal Capitolato Speciale.
+525
+Ai fini di una quanto più coerente valutazione, il Concorrente potrà includere alla descrizione
+delle funzionalità offerte gli screenshot rappresentativi della Piattaforma, idonei a consentire
+la verifica e la valutazione degli aspetti sopra indicati.
+C.6
+Modulo gestione documentale per la fase di esecuzione
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, le funzionalità
+offerte dalla Piattaforma per la gestione documentale per la fase di esecuzione dei contratti e
+per il monitoraggio delle scadenze e della validità dei documenti richiesti ed acquisiti con
+riferimento alle funzionalità espresse nel par. 3.3.4 del Capitolato Speciale. In particolare,
+saranno oggetto di valutazione i seguenti aspetti:
+- modalità di gestione delle richieste documentali o pacchetti di richieste di uno specifico
+rapporto contrattuale;
+- supporto alla verifica della documentazione ricevuta, inclusa l’individuazione di eventuale
+documentazione da integrare, la registrazione degli esiti da parte dei soggetti competenti e la
+tracciabilità delle operazioni svolte;
+- monitoraggio delle scadenze e della validità dei documenti, ponendo attenzione alla chiarezza
+degli stati, agli avvisi e ai solleciti.
+Ai fini di una quanto più coerente valutazione, il Concorrente potrà includere alla descrizione
+delle funzionalità offerte gli screenshot rappresentativi della Piattaforma, idonei a consentire
+la verifica e la valutazione degli aspetti sopra indicati.
+5
+C.7
+Ulteriori elementi migliorativi dell’offerta
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, gli ulteriori
+elementi migliorativi della Piattaforma offerta rispetto alle funzionalità descritte nel Capitolato
+Speciale.
+Ai fini di una quanto più coerente valutazione, il Concorrente potrà includere alla descrizione
+delle funzionalità offerte, gli screenshot rappresentativi della Piattaforma, idonei a consentire
+la verifica e la valutazione degli aspetti sopra indicati.
+4
+Punteggio massimo criterio C (PT max C) 35
+Il criterio D si articola secondo il sub-criterio di seguito elencato:
+ID Sub-criterio Organizzazione per l’erogazione dei servizi Punteggio D
+massimo
+Punteggio Q
+massimo
+D.1
+Servizi di phase in e phase out
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, il modello
+organizzativo, le modalità operative e le risorse professionali previste per il servizio di phase
+in e phase out descritti ai par. 4 e 8 del Capitolato Speciale.
+In particolare, saranno oggetto di valutazione il livello di competenza e specializzazione delle
+risorse professionali impiegate, nonché l’adeguatezza delle soluzioni proposte rispetto al
+contesto operativo di riferimento, l’efficacia dell’organizzazione e delle modalità di
+esecuzione:
+- servizio di phase in: avvio e messa a regime della Piattaforma, inclusi la configurazione
+iniziale, il coordinamento con Sogesid e il fornitore uscente, la migrazione dei dati dell’Albo
+Fornitori e delle procedure di gara, nonché le verifiche e la validazione dei dati importati;
+- servizio di phase out: continuità operativa e passaggio di consegne all’eventuale fornitore
+subentrante, inclusi il trasferimento delle conoscenze e l’esportazione di dati, documenti e
+informazioni in formati interoperabili, con modalità che ne consentano la verifica e il
+successivo utilizzo.
+5
+D.2
+Riduzione della durata del servizio di phase-in
+Il Concorrente dovrà inserire, nell’apposita sezione della Relazione Tecnica, il “Tempo offerto
+per il termine del servizio di phase-in” (espresso in giorni) che dovrà essere inferiore al valore
+previsto al par. 2.2 del Capitolato Speciale (60 giorni solari decorrenti dalla data di
+sottoscrizione del Verbale di avvio del servizio). Si allega il modello di offerta temporale.
+3
+D.3
+Servizio di assistenza tecnica e manutenzione
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, il modello
+organizzativo e le modalità operative proposte per l’erogazione del servizio di assistenza e
+manutenzione della Piattaforma di e-Procurement descritto al par. 5 del Capitolato Speciale.
+In particolare, saranno oggetto di valutazione l’efficacia dell’organizzazione e delle soluzioni
+adottate per assicurare il corretto funzionamento della Piattaforma durante l’esercizio,
+garantire la continuità operativa dei servizi e il rispetto dei livelli di servizio (SLA) previsti
+dal Capitolato Speciale.
+5
+D.4
+Servizio di help desk
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, il modello
+organizzativo, le modalità operative e le risorse professionali previste per l’erogazione del
+servizio di Help Desk, finalizzato a fornire supporto tecnico e funzionale agli Operatori
+Economici e agli utenti Sogesid, descritto al par. 6 del Capitolato Speciale. In particolare,
+saranno oggetto di valutazione l’adeguatezza delle soluzioni proposte rispetto al contesto
+operativo di riferimento, l’efficacia dell’organizzazione e delle modalità di erogazione del
+servizio, nonché il livello di competenza e specializzazione delle figure professionali
+impiegate.
+5
+D.5
+Servizio di formazione e account management
+Il Concorrente dovrà descrivere, nell’apposita sezione della Relazione Tecnica, il modello
+organizzativo, le modalità operative e le risorse professionali previste per il servizio di
+formazione e account management, descritto al par. 7 del Capitolato Speciale. In particolare,
+526
+saranno oggetto di valutazione il livello di competenza e specializzazione delle risorse
+professionali impiegate, nonchè l’efficacia dell’organizzazione e delle modalità di erogazione
+del servizio:
+- account management: affiancamento operativo specialistico dei RUP di Sogesid, dei RUP
+delle Strutture commissariali e/o degli Enti concedenti e delle Commissioni di valutazione
+delle offerte;
+- formazione al personale Sogesid e al personale degli Enti concedenti e/o delle Strutture
+commissariali coinvolti.
+Punteggio massimo criterio D (PT max D) 20 3
+Il criterio E si articola secondo il sub-criterio di seguito elencato:
+ID Sub-criterio Certificazioni Punteggio T
+massimo
+E.1
+Possesso della certificazione ISO/IEC 27001
+Il Concorrente dovrà indicare, nell’apposita sezione della Relazione Tecnica, il possesso della
+certificazione ISO/IEC 27001 -in corso di validità alla data di presentazione dell’offerta- che
+definisce i requisiti per un SGSI (Sistema di Gestione della Sicurezza delle Informazioni) ed
+è progettata per garantire la selezione di controlli di sicurezza adeguati e proporzionati.
+In particolare, verranno assegnati 2 punti:
+- in caso di impresa singola: se l’impresa possiede la certificazione;
+- in caso di soggetti di cui all’articolo 65, comma 2, lettere e), f), g) e h) del Codice: se la
+certificazione è posseduta almeno da una delle imprese raggruppate/raggruppande;
+- in caso di consorzio di cui all’art.65, comma 2, lett. b) e c) d) del Codice (salvo il caso in cui
+concorrano per conto proprio): se la certificazione è posseduta dal consorzio o almeno da una
+delle consorziate esecutrici.
+Ai fini della comprova del sub-criterio, il Concorrente dovrà allegare all’Offerta Tecnica la
+certificazione richiesta, in corso di validità, rilasciata da un organismo di valutazione della
+conformità accreditato.
+2
+E.2
+Possesso della certificazione ISO/IEC 27018
+Il Concorrente dovrà indicare, nell’apposita sezione della Relazione Tecnica, il possesso della
+certificazione ISO/IEC 27018, in corso di validità alla data di presentazione dell’offerta, che
+definisce le linee guida e i controlli per la protezione dei dati personali identificabili (PII)
+trattati in ambienti cloud pubblici ed è progettata per garantire l’adozione di misure adeguate
+di sicurezza e tutela della riservatezza delle informazioni personali da parte dei fornitori di
+servizi cloud.
+In particolare, verranno assegnati 2 punti:
+- in caso di impresa singola: se l’impresa possiede la certificazione;
+- in caso di soggetti di cui all’articolo 65, comma 2, lettere e), f), g) e h) del Codice: se la
+certificazione è posseduta almeno da una delle imprese raggruppate/raggruppande;
+- in caso di consorzio di cui all’art. 65, comma 2, lett. b) e c) d) del Codice (salvo il caso in cui
+concorrano per conto proprio): se la certificazione è posseduta dal consorzio o almeno da una
+delle consorziate esecutrici.
+Ai fini della comprova del sub-criterio, il concorrente dovrà allegare all’Offerta Tecnica la
+certificazione richiesta, in corso di validità, rilasciata da un organismo di valutazione della
+conformità accreditato.
+2
+E.3
+Possesso della certificazione ISO/IEC 22301
+Il Concorrente dovrà indicare, nell’apposita sezione della Relazione Tecnica, il possesso della
+certificazione ISO/IEC 22301 -in corso di validità alla data di presentazione dell’offerta- sulla
+gestione della continuità operativa che definisce i requisiti per pianificare, attuare, monitorare
+e migliorare un sistema di gestione volto a prevenire, gestire e ripristinare eventi critici che
+possono compromettere un’organizzazione.
+In particolare, verranno assegnati 2 punti:
+- in caso di impresa singola: se l’impresa possiede la certificazione;
+- in caso di soggetti di cui all’articolo 65, comma 2, lettere e), f), g) e h) del Codice: se la
+certificazione è posseduta almeno da una delle imprese raggruppate/raggruppande;
+- in caso di consorzio di cui all’art. 65, comma 2, lett. b) e c) d) del Codice (salvo il caso in cui
+concorrano per conto proprio): se la certificazione è posseduta dal consorzio o almeno da una
+delle consorziate esecutrici.
+Ai fini della comprova del sub-criterio, il concorrente dovrà allegare all’Offerta Tecnica la
+certificazione richiesta, in corso di validità, rilasciata da un organismo di valutazione della
+conformità accreditato
+2
+E.4
+Possesso della certificazione della parità di genere di cui all’art.46-bis del Codice delle
+Pari Opportunità tra uomo e donna, di cui al D.Lgs. 11/4/2006, n.198
+Il Concorrente dovrà indicare, nell’apposita sezione della Relazione Tecnica, il possesso della
+certificazione -in corso di validità alla data di presentazione dell’offerta- in materia di parità
+di genere ai sensi della UNI/PdR 125:2022, di cui all’articolo 46-bis del codice delle pari
+opportunità tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n.198.
+In particolare, verranno assegnati 2 punti:
+- in caso di impresa singola: se l’impresa possiede la certificazione;
+- in caso di soggetti di cui all’articolo 65, comma 2, lettere e), f), g) e h) del Codice: se la
+certificazione è posseduta almeno da una delle imprese raggruppate/raggruppande;
+227
+- in caso di consorzio di cui all’art.65, comma 2, lett. b) e c) d) del Codice (salvo il caso in cui
+concorrano per conto proprio): se la certificazione è posseduta dal consorzio o almeno da una
+delle consorziate esecutrici.
+Ai fini della comprova del sub-criterio, il concorrente dovrà allegare alla Relazione Tecnica la
+certificazione richiesta, in corso di validità, rilasciata da un organismo di valutazione della
+conformità accreditato ai sensi del regolamento (CE) n.765/2008 del Parlamento Europeo e
+del Consiglio, che opera sulla base della prassi UNI/PdR 125:2022.
+Punteggio massimo criterio E (PT max E) 8
+Per tutti gli elementi identificati con la lettera D (Discrezionali) nella suesposta Tabella, oltre ai criteri motivazionali
+già indicati nella predetta Tabella per ciascuno di tali elementi, si prevedono i seguenti criteri di valutazione:
+• Chiarezza (anche espressivo – compositiva) e sintesi nella formulazione delle proposte;
+• Efficienza e realismo delle proposte formulate anche in un’ottica di plausibile compatibilità economica con i
+compensi previsti ed il necessario utile dell’Affidatario;
+• Livello di approfondimento delle soluzioni proposte.
+La proposta del concorrente dovrà essere articolata secondo quanto indicato precedentemente; in merito al supporto
+offerto per l’espletamento di tutte le attività che il committente è tenuto a svolgere per garantire la certezza della qualità
+del progetto nel suo complesso, nonché la rispondenza alle specifiche esigenze della committenza.
+20.2 Metodo di attribuzione del coefficiente e calcolo del punteggio dell’offerta tecnica
+A ciascuno degli elementi qualitativi cui è assegnato un punteggio discrezionale nella colonna “D” della tabella,
+ovvero in riferimento ai sub-criteri A.1, B.1, C.1, C.2, C.3, C.4, C.5, C.6, C.7, D.1, D.3, D.4 e D.5, è attribuito un
+coefficiente sulla base del metodo discrezionale di un coefficiente variabile da zero ad uno da parte di ciascun
+commissario:
+1. utilizzando la seguente griglia di valutazione, saranno tuttavia ammissibili punteggi intermedi qualora ritenuto
+necessario da parte dei Commissari:
+COEFFICIENTE LIVELLO DI VALUTAZIONE
+0 Livello 1. Totalmente inadeguato. La proposta appare totalmente inadeguata al perseguimento di finalità,
+obiettivi e risultati attesi definiti con i documenti di gara.
+da oltre lo 0 a 0,2 Livello 2. Parzialmente Inadeguato. La proposta presenta elementi, specifiche e condizioni che appaiono
+parzialmente inadeguate a garantire il perseguimento di finalità, obiettivi e risultati attesi definiti con i
+documenti di gara.
+da oltre lo 0,3 a 0,5 Livello 3. Parzialmente Adeguato. La proposta presenta elementi, specifiche e condizioni che appaiono
+parzialmente adeguate a garantire il perseguimento di finalità, obiettivi e risultati attesi definiti con i documenti
+di gara.
+da oltre lo 0,6 a 0,8 Livello 4. Più che Adeguato. La proposta presenta elementi, specifiche e condizioni che garantiscono il
+raggiungimento di un livello più che adeguato per ciò che concerne finalità, obiettivi e risultati attesi definiti
+con i documenti di gara.
+da oltre lo 0,9 a 1 Livello 5. Massimo livello. La proposta presenta un mix di elementi, specifiche e condizioni tale da garantire
+elevati standard qualitativi nel perseguimento di finalità, obiettivi e risultati attesi definiti con i documenti di
+gara.
+2. la commissione calcola la media aritmetica dei coefficienti attribuiti dai singoli commissari al criterio (qualora non
+vi siano sub-criteri) ovvero al sub-criterio, dell’offerta in esame;
+3. al fine di non alterare i pesi stabiliti tra i vari criteri, se nel singolo sub-criterio nessun concorrente ottiene il punteggio
+massimo, tale punteggio viene riparametrato attribuendo all’offerta del concorrente che ha ottenuto il punteggio più alto
+per il sub-criterio il punteggio massimo previsto e alle offerte degli altri concorrenti un punteggio proporzionale
+decrescente – prima riparametrazione;
+4. tale valore, moltiplicato per il fattore ponderale attribuito a quel criterio (qualora non vi siano sub-criteri) ovvero
+sub-criterio, costituisce il punteggio definitivo per quel criterio/sub-criterio;
+5. al fine di non alterare i pesi stabiliti tra i vari criteri, se nel punteggio per l’offerta tecnica complessiva nessun
+concorrente ottiene il punteggio massimo attribuibile per i criteri discrezionali, tale punteggio viene nuovamente
+riparametrato attribuendo all’offerta del concorrente che ha ottenuto il punteggio complessivo più alto per l’offerta
+tecnica il punteggio massimo previsto per i criteri discrezionali e alle offerte degli altri concorrenti un punteggio
+proporzionale decrescente - seconda riparametrazione.
+La somma dei punteggi dei criteri Discrezionali colonna “D” sarà calcolata arrotondando alla terza cifra decimale
+saranno altresì sommati i valori assoluti relativi agli elementi quantitativi e tabellari come sotto assegnati:
+A ciascuno degli elementi Quantitativi cui è assegnato un punteggio nella colonna “Q” della tabella, ovvero in
+riferimento al sub-criterio D.2, è attribuito un coefficiente, variabile tra zero e uno, sulla base del metodo
+dell’interpolazione lineare. In caso di una sola offerta o di offerte tutte uguali pari al valore soglia riportato nel testo
+del sub-criterio, verrà assegnato a tutte le offerte un coefficiente pari a 1.28
+Il punteggio massimo attribuibile al sub-criterio, moltiplicato per il coefficiente ottenuto, costituisce il punteggio
+definitivo per il suddetto sub-criterio.
+Quanto agli elementi cui è assegnato un punteggio Tabellare identificato dalla colonna “T” della tabella, ovvero
+in riferimento ai sub-criteri E.1, E.2, E.3 e E.4, il relativo punteggio è assegnato, automaticamente e in valore
+assoluto, sulla base della presenza o assenza nell’offerta, dell’elemento richiesto.
+20.3 Metodo di attribuzione del coefficiente per il calcolo del punteggio dell’offerta economica.
+La valutazione del punteggio economico verrà calcolato mediante applicazione della seguente formula nel rispetto di
+quanto previsto dall’art.2-bis dell’Allegato I.13 del Codice:
+Dal punto di vista matematico la formula si presenta nel seguente modo:
+Se Ri < Rmax
+POEi = (Ri/Rmax)
+α *PE
+Se Ri > Rmax
+POEi = PE
+dove:
+POEi = punteggio economico definitivo del concorrente i-esimo;
+Ri = ribasso offerto dall’operatore economico i-esimo;
+Rmax = ribasso percentuale più conveniente;
+α = coefficiente dal valore di 0,2;
+PE = punteggio massimo attribuibile all’offerta economica (20).
+20.4 Definizione dell’unico parametro numerico finale per la formulazione della graduatoria, ai sensi dell’art.108,
+comma 8 del Codice
+La Commissione procederà, in relazione a ciascuna offerta, a definire la graduatoria di merito secondo la seguente
+formula:
+dove:
+Pi = punteggio concorrente i-esimo;
+POTi = punteggio offerta tecnica del concorrente i-esimo derivante dalla sommatoria dei punteggi attribuiti ai criteri
+da A ad E attribuito con le modalità di cui al paragrafo 20.2;
+POEi = punteggio offerta economica del concorrente i-esimo attribuito con le modalità di cui al paragrafo 20.3;
+21 Commissione giudicatrice
+La commissione giudicatrice è nominata dopo la scadenza del termine per la presentazione delle offerte ed è composta
+da un numero dispari di componenti, esperti nello specifico settore cui si riferisce l’oggetto del contratto. Possono essere
+nominati componenti supplenti e della commissione giudicatrice può far parte anche il RUP. In capo ai commissari non
+devono sussistere cause ostative alla nomina ai sensi dell’articolo 93 comma 5 del Codice. A tal fine viene richiesta,
+prima del conferimento dell’incarico, apposita dichiarazione.
+La composizione della commissione giudicatrice e i curricula dei componenti sono pubblicati sul sito istituzionale nella
+sezione “Amministrazione trasparente”.
+La commissione giudicatrice è responsabile della valutazione delle offerte tecniche ed economiche dei concorrenti, può
+riunirsi con modalità telematiche che salvaguardino la riservatezza delle comunicazioni ed opera attraverso la
+piattaforma di approvvigionamento digitale.
+Il RUP si può avvalere dell’ausilio della commissione giudicatrice ai fini della verifica e dell’anomalia delle offerte.
+La Commissione può lavorare presso la sede aziendale in presenza o anche a distanza con procedure telematiche che
+salvaguardino la riservatezza delle comunicazioni e opera attraverso la piattaforma di approvvigionamento digitale per
+la valutazione della documentazione di gara e delle offerte dei partecipanti.
+Salvo diversa motivata determinazione della stazione appaltante, in caso di rinnovo del procedimento di gara per effetto
+dell’annullamento dell’aggiudicazione o dell’esclusione di taluno dei concorrenti, è riconvocata la medesima
+commissione, tranne quando l’annullamento sia derivato da un vizio nella composizione della commissione.
+22 Svolgimento operazioni di gara
+La prima sessione telematica sarà comunicata tramite apposita sezione denominata “comunicazioni” dalla Piattaforma
+contestualmente all’avvio della stessa.
+Pi = POTi + POEi29
+La PAD consente lo svolgimento delle sessioni di gara preordinate all’esame:
+• della documentazione amministrativa;
+• delle offerte tecniche;
+• delle offerte economiche.
+La PAD garantisce il rispetto delle disposizioni del Codice in materia di riservatezza delle operazioni e delle
+informazioni relative alla procedura di gara, nonché il rispetto dei principi di trasparenza.
+Trattandosi di procedura interamente telematica, nella quale la segretezza e l’immodificabilità delle offerte presentate è
+garantita dai requisiti di sicurezza del sistema informatico in uso e dalla completa tracciabilità nei log di sistema di tutte
+le operazioni eseguite sul Portale, non sono previste sedute pubbliche per l’apertura delle buste telematiche contenenti
+la documentazione amministrativa, le offerte economiche e le offerte tecniche.
+La Stazione Appaltante ha stabilito di ricorrere all’inversione procedimentale ai sensi dell’art.107, comma 3 del
+Codice.
+Con l’inversione procedimentale si procede, preliminarmente, nei confronti di tutti i concorrenti, alla verifica del
+pagamento del contributo ANAC. Successivamente, si procede alla valutazione dell’offerta tecnica, poi alla valutazione
+dell’offerta economica, poi alla verifica dell’anomalia e, parallelamente, alla verifica della restante documentazione
+amministrativa dei concorrenti.
+Tale seduta, se necessario, è aggiornata ad altra ora o a giorni successivi, nella data e negli orari comunicati ai
+concorrenti tramite la piattaforma.
+22.1 Apertura delle “Buste amministrative” – verifica della documentazione amministrativa
+Il Responsabile della fase di affidamento ovvero il seggio di gara - se nominato, accede alla documentazione
+amministrativa di ciascun concorrente, mentre l’offerta tecnica e l’offerta economica restano, chiuse, segrete e bloccate
+dal sistema, e procede a:
+a) controllare la completezza della documentazione amministrativa presentata;
+b) verificare la conformità della documentazione amministrativa a quanto richiesto nel presente disciplinare;
+c) attivare la procedura di soccorso istruttorio di cui al precedente paragrafo.
+Gli eventuali provvedimenti di esclusione dalla procedura di gara sono comunicati entro cinque giorni dalla loro
+adozione. È fatta salva la possibilità di chiedere agli offerenti, in qualsiasi momento nel corso della procedura, di
+presentare tutti i documenti complementari o parte di essi, qualora questo sia necessario per assicurare il corretto
+svolgimento della procedura.
+22.2 Apertura delle “Buste tecniche” e delle “Buste economiche” – valutazione della documentazione tecnica ed
+economica
+La data e l’ora in cui si procede all’apertura delle offerte tecniche sono comunicate tramite la PAD ai concorrenti
+ammessi alla presente fase di gara.
+La Commissione giudicatrice procede all’apertura delle offerte presentate.
+La Commissione giudicatrice procede in seduta riservata all’esame e valutazione delle offerte presentate dai concorrenti
+e all’assegnazione dei relativi punteggi applicando i criteri e le formule indicati nel presente disciplinare. Gli esiti della
+valutazione sono registrati dalla PAD.
+La commissione procede alla riparametrazione dei punteggi secondo quanto indicato nel presente disciplinare.
+La commissione giudicatrice rende visibile ai concorrenti:
+a) i punteggi tecnici attribuiti alle singole offerte tecniche;
+b) le eventuali esclusioni dalla gara dei concorrenti.
+Al termine delle operazioni di cui sopra la PAD consente la prosecuzione della procedura ai soli concorrenti ammessi
+alla valutazione delle offerte economiche.
+La Commissione giudicatrice procede all’apertura delle offerte economiche ed alla valutazione delle offerte
+economiche, secondo i criteri e le modalità descritte nel disciplinare e, successivamente, all’individuazione dell’unico
+parametro numerico finale per la formulazione della graduatoria.
+Nel caso in cui le offerte di due o più concorrenti ottengano lo stesso punteggio complessivo, ma punteggi differenti per
+il prezzo e per tutti gli altri elementi di valutazione, è collocato primo in graduatoria il concorrente che ha ottenuto il
+miglior punteggio sull’offerta tecnica.
+Nel caso in cui le offerte di due o più concorrenti ottengano lo stesso punteggio complessivo e gli stessi punteggi parziali
+per il prezzo e per l’offerta tecnica, la commissione procede mediante sorteggio ad individuare il concorrente che verrà
+collocato primo nella graduatoria.30
+La data e l’ora in cui si procede al sorteggio sono comunicate tramite la PAD secondo le modalità previste sopra indicate.
+La Commissione giudicatrice rende visibile ai concorrenti i ribassi.
+All’esito delle operazioni di cui sopra, la Commissione giudicatrice redige la graduatoria di merito e la rende visibile
+agli operatori.
+L’offerta è esclusa in caso di:
+- mancata separazione dell’offerta economica dall’offerta tecnica, ovvero inserimento di elementi concernenti il
+prezzo nella documentazione amministrativa o nell’offerta tecnica;
+- presentazione di offerte parziali, plurime, condizionate, alternative oppure irregolari in quanto non rispettano i
+documenti di gara, ivi comprese le specifiche tecniche, o anormalmente basse;
+- presentazione di offerte inammissibili in quanto la commissione giudicatrice ha ritenuto sussistenti gli estremi
+per l’informativa alla Procura della Repubblica per reati di corruzione o fenomeni collusivi o ha verificato essere in
+aumento rispetto all’importo a base di gara;
+23 Verifica di anomalia delle offerte
+Sono considerate anomale le offerte qualora ricorra una o più delle seguenti casistiche:
+1- Sono considerate anormalmente basse le offerte che dovessero superare i quattro quinti del punteggio tecnico
+e i quattro quinti del punteggio economico attribuibili. In presenza di un numero di offerte superiore a tre, il
+superamento dei quattro quinti del punteggio tecnico e dei quattro quinti del punteggio economico attribuibili.
+2- un costo della manodopera dichiarato inferiore a quello stimato per appalto in argomento;
+Ai fini della verifica di anomalia, si terrà conto del punteggio attribuito dalla Commissione giudicatrice prima della
+riparametrazione (cfr. Consiglio di Stato, sez. III, 1° agosto 2016, n.3455 e sez. V, 30 gennaio 2017, n.373; TAR Veneto,
+sez. I, 9 febbraio 2018 n.145 e T.A.R. Lazio, Roma, III-quater, 11 agosto 2020, n.9155).
+Nel caso in cui la prima migliore offerta appaia anomala, il Responsabile del Procedimento per la fase di affidamento
+ne valuta la congruità, serietà, sostenibilità e realizzabilità.
+Qualora tale offerta risulti anomala, si procede con le stesse modalità nei confronti delle successive offerte apparse
+anomale, fino a individuare la migliore offerta ritenuta non anomala.
+Il concorrente allega, in sede di presentazione dell’offerta economica, le giustificazioni relative alle voci di prezzo e di
+costo. La mancata presentazione anticipata delle giustificazioni non è causa di esclusione.
+Il Responsabile del Procedimento per la fase di affidamento richiede al concorrente la presentazione delle spiegazioni,
+se del caso, indicando le componenti specifiche dell’offerta ritenute anomale.
+A tal fine, assegna un termine non superiore a quindici giorni dal ricevimento della richiesta.
+Il Responsabile di Progetto eventualmente assistito dalla Commissione giudicatrice e dal Responsabile della fase di
+affidamento esaminate le spiegazioni fornite dall’offerente e, ove le ritenga non sufficienti a escludere l’anomalia, può
+chiedere anche mediante audizione orale, ulteriori chiarimenti, assegnando un termine perentorio per il riscontro.
+Il Responsabile di Progetto esclude le offerte che, in base all’esame degli elementi forniti con le spiegazioni, risultino,
+nel complesso, inaffidabili.
+Come previsto dall'art.1, comma 4 dell'Allegato I.3 del D.lgs. n.36/2023, ove la Stazione Appaltante debba effettuare la
+procedura di verifica dell’anomalia, i termini di cui al comma 1, secondo periodo del medesimo articolo, sono prorogati
+per il periodo massimo di un mese.
+La stazione appaltante può, comunque, valutare la congruità, la serietà, la sostenibilità e la realizzabilità della migliore
+offerta, che in base a elementi specifici, appaia anormalmente bassa ai sensi dell’art.110 del Codice.
+24 Aggiudicazione dell’appalto e stipula del contratto
+La presentazione delle offerte non vincola la Stazione Appaltante all’aggiudicazione della gara, né è costitutiva di diritti
+dei concorrenti all’espletamento della procedura di aggiudicazione, che Sogesid si riserva di sospendere o annullare in
+qualsiasi momento in base a valutazioni di propria ed esclusiva pertinenza. Agli offerenti, in caso di sospensione o
+annullamento della procedura, non spetterà alcun risarcimento o indennizzo, né rimborso spese.
+Qualora nessuna offerta risulti conveniente o idonea in relazione all’oggetto del contratto, la stazione appaltante si
+riserva la facoltà di non procedere all’aggiudicazione ai sensi dell’art.108, comma 10 del Codice. Nella suddetta ipotesi,
+l’esperimento si intenderà nullo a tutti gli effetti e i concorrenti non avranno nulla a pretendere per la mancata
+aggiudicazione.
+La proposta di aggiudicazione è formulata in favore del concorrente che ha presentato la migliore offerta.31
+Qualora nessuna offerta risulti conveniente o idonea in relazione all’oggetto del contratto, la Stazione Appaltante può
+decidere, entro 30 giorni dalla conclusione delle valutazioni delle offerte, di non procedere all’aggiudicazione.
+La Stazione Appaltante si riserva di procedere all’aggiudicazione anche in caso di presentazione di una sola offerta.
+Non si procede all’aggiudicazione dell’appalto all’offerente che ha presentato l’offerta economicamente più
+vantaggiosa, qualora venga accertato che tale offerta non soddisfa gli obblighi in materia ambientale, sociale e del lavoro
+stabiliti dalla normativa europea e nazionale, dai contratti collettivi o dalle disposizioni internazionali elencate
+nell’allegato X della direttiva 2014/24/UE.
+Il Responsabile di Progetto procede, laddove non effettuata in sede di verifica di congruità dell’offerta, a verificare, ai
+sensi dell’Allegato I.01 del Codice:
+a) l’equivalenza delle tutele nel caso in cui l’Aggiudicatario abbia dichiarato di applicare un diverso contratto
+collettivo nazionale diverso rispetto a quello indicato dalla Stazione Appaltante e il rispetto di quanto indicato nella
+clausola sociale per l’applicazione dei contratti collettivi nazionali e territoriali di cui al paragrafo - REQUISITI DI
+PARTECIPAZIONE E/O CONDIZIONI DI ESECUZIONE;
+b) l’attendibilità degli impegni assunti dall’Aggiudicatario in relazione a quanto richiesto dal paragrafo -
+REQUISITI DI PARTECIPAZIONE E/O CONDIZIONI DI ESECUZIONE e riguardante la stabilità occupazionale
+e le pari opportunità generazionali, di genere e di inclusione lavorativa per le persone con disabilità o svantaggiate.
+Prima dell’aggiudicazione la Stazione appaltante procede, inoltre, nei confronti dell’operatore economico offerente
+risultato primo nella graduatoria, alla richiesta della documentazione indicata nel presente Disciplinare al fine di
+verificare la rispondenza a quanto offerto in gara. Verrà assegnato un termine di 15 giorni naturali e consecutivi dal
+ricevimento della richiesta per l’invio di quanto richiesto.
+L’aggiudicazione è disposta all’esito positivo della verifica del possesso dei requisiti prescritti dal presente Disciplinare
+(inclusi quelli indicati al paragrafo precedente) ed è immediatamente efficace.
+La verifica è effettuata tramite il FVOE 2.0. In caso di malfunzionamento, anche parziale, del fascicolo virtuale
+dell’operatore economico o delle piattaforme, banche dati o sistemi di interoperabilità ad esso connessi, la Stazione
+Appaltante si riserva di aggiudicare dopo che sono trascorsi trenta giorni dalla proposta di aggiudicazione. In tal caso
+richiede un’autocertificazione all’offerente, resa ai sensi del d.P.R. 28 dicembre 2000, n.445, che attesti il possesso dei
+requisiti e l’assenza delle cause di esclusione che, a causa del predetto malfunzionamento, non è stato possibile
+verificare.
+Per le certificazioni che, allo stato, non sono ancora verificabili tramite il fascicolo virtuale dell’operatore economico,
+la Stazione Appaltante procede direttamente alla verifica presso gli Enti certificatori e, decorsi inutilmente 30 giorni
+dalla richiesta, si riserva di aggiudicare previa acquisizione di un’autocertificazione dall’operatore economico, resa ai
+sensi del d.P.R. 28 dicembre 2000, n.445, che attesti il possesso dei requisiti e l’assenza delle cause di esclusione che
+non è stato possibile verificare.
+In caso di esito negativo delle verifiche, si procede all’esclusione, alla segnalazione all’ANAC e ad incamerare la
+garanzia provvisoria.
+Successivamente si procede allo scorrimento della graduatoria procedendo altresì, alle verifiche nei termini sopra
+indicati. Nell’ipotesi di ulteriore esito negativo delle verifiche si procede nei termini sopra detti.
+Il contratto è stipulato non prima di 32 giorni dall’invio dell’ultima delle comunicazioni del provvedimento di
+aggiudicazione e comunque entro 60 giorni dall’aggiudicazione, salvo quanto previsto dall’art.18, comma 2 del Codice.
+A seguito di richiesta motivata proveniente dall’Aggiudicatario la data di stipula del contratto può essere differita purché
+ritenuta compatibile con la sollecita esecuzione del contratto stesso.
+La garanzia provvisoria dell’Aggiudicatario è svincolata automaticamente al momento della stipula del contratto; la
+garanzia provvisoria degli altri concorrenti è svincolata con il provvedimento di aggiudicazione e perde, in ogni caso,
+efficacia entro 30 giorni dall’aggiudicazione.
+All’atto della stipulazione del contratto, l’Aggiudicatario deve presentare la garanzia definitiva da calcolare sull’importo
+contrattuale, secondo le misure e le modalità previste dall’art.117 del Codice.
+Se la stipula del contratto non avviene nel termine per fatto della Stazione Appaltante, l’Aggiudicatario può farne
+constatare il silenzio inadempimento o, in alternativa, può sciogliersi da ogni vincolo mediante atto notificato.
+All’Aggiudicatario non spetta alcun indennizzo, salvo il rimborso delle spese contrattuali.
+Se la stipula del contratto non avviene nel termine fissato per fatto dell’Aggiudicatario può costituire motivo di revoca
+dell’aggiudicazione.
+La mancata o tardiva stipula del contratto al di fuori delle ipotesi predette, costituisce violazione del dovere di buona
+fede, anche in pendenza di contenzioso.32
+L’Aggiudicatario comunica, per ogni sub-contratto che non costituisce subappalto, l’importo e l’oggetto del medesimo,
+nonché il nome del sub-contraente, prima dell’inizio della prestazione.
+Il contratto sarà stipulato, a pena di nullità, in forma scritta ai sensi dell’allegato I.1, art.3, comma 1, lettera b) del
+Codice, in modalità elettronica nel rispetto delle pertinenti disposizioni del D.lgs. 7 marzo 2005, n.82, nel rispetto delle
+forme prescritte dall’art.18 del Codice e di quanto previsto dall’ordinamento della Stazione appaltante.
+Sono a carico dell’Aggiudicatario tutte le spese contrattuali, gli oneri fiscali quali imposte e tasse - ivi comprese quelle
+di registro ove dovute - relative alla stipulazione del contratto.
+In caso di interpello a seguito di risoluzione/recesso del contratto in corso di esecuzione, il nuovo affidamento avviene
+alle condizioni proposte dall'originario aggiudicatario in sede in offerta, ai sensi del I capoverso dell’art.124, comma 2
+del Codice.
+All’atto della stipulazione del contratto, l’aggiudicatario deve presentare:
+o garanzia definitiva da calcolare sull’importo contrattuale, secondo le misure e le modalità previste dall’art.117 del
+Codice;
+o codici di qualifica del livello QC1 del servizio erogato in modalità SaaS o, ove la qualifica risulti in corso di
+rinnovo, copia dell’autorizzazione rilasciata dall’Agenzia per la cybersicurezza nazionale ad operare in continuità
+fino alla conclusione del procedimento di rinnovo; iscrizione nel Catalogo dei servizi cloud qualificati ACN per il
+livello QC1 (o documentazione attestante la regolare presentazione dell’istanza di rinnovo nei termini previsti dal
+Regolamento ACN)”________
+o idonea copertura assicurativa rilasciata in relazione alla esecuzione del presente Contratto da primaria società di
+Assicurazione e riferita anche all’attività di eventuali ditte subappaltatrici, relativamente a:
+➢ Polizza R.C.O. - Responsabilità civile per danni diretti e materiali verso i prestatori d’opera con massimale
+minimo unico di Euro 2.000.000,00 (duemilioni/00) per sinistro.
+➢ Polizza R.C.T. - Responsabilità civile per danni diretti e materiali verso terzi e/o cose di terzi in conseguenza di
+eventi accidentali causati dal Fornitore o da persone di cui il Fornitore è tenuto a rispondere.
+Caratteristiche della polizza:
+▪ massimale minimo unico di Euro 5.000.000,00 (cinquemilioni/00) per evento/anno;
+▪ danni a cose in consegna e/o custodia;
+▪ danni a terzi da incendio di cose di proprietà dell’assicurato;
+▪ danni da mancato inizio o interruzione o sospensione di attività di terzi.
+➢ Polizza Cyber - Responsabilità civile per danni derivanti da attacchi informatici, violazioni dei dati (data breach)
+e blocchi dei sistemi operativi.
+Caratteristiche della polizza:
+▪ massimale minimo unico di Euro 3.000.000,00 (tremilioni/00) per evento/anno;
+▪ responsabilità civile per violazione, diffusione, distruzione, deterioramento di dati personali e/o
+informazioni riservate;
+▪ responsabilità civile per difetto di sicurezza (es: uso o accesso non autorizzato, diffusione di malware,
+attacco hacker, attacco DDOS, attacco ransomware), da cui derivi un danno patrimoniale al terzo, inclusa
+l’interruzione attività di quest’ultimo;
+▪ responsabilità civile derivante dall’utilizzo dei social media e sito internet, da cui derivino: diffamazione,
+calunnia, discredito della reputazione commerciale, denigrazione di prodotto, plagio, pirateria, violazione
+di copyright, violazione di marchio, nomi di dominio, nomi di servizi e denominazioni commerciali,
+escludendo in ogni caso la violazione di brevetti e segreti commerciali ed escludendo il dolo dell’assicurato.
+L’Impresa Aggiudicataria è tenuta a informare tempestivamente la Stazione Appaltante in caso di disdetta di una o più
+delle polizze assicurative sopra descritte eventualmente intervenuta nel corso della durata dell’appalto e a consegnare
+immediatamente nuova polizza con relative quietanze di pagamento.
+L’aggiudicatario deposita, prima o contestualmente alla sottoscrizione del contratto di appalto, i contratti continuativi
+di cooperazione, servizio e/o fornitura di cui all’articolo 119, comma 3, lett. d) del Codice.
+Fermo quanto previsto dall’art.50, comma 6, del Codice l’esecuzione del contratto può essere iniziata, anche prima della
+stipula, per motivate ragioni. L’esecuzione è sempre iniziata prima della stipula se sussistono le ragioni d’urgenza di
+cui all’art.17, al comma 9, del Codice.
+Il contratto è soggetto agli obblighi in tema di tracciabilità dei flussi finanziari di cui alla L. 13 agosto 2010, n.136.
+Sono altresì parte integrante del contratto e verranno richiamati nello stesso, anche se non materialmente allegati, i
+seguenti documenti:
+a) l’offerta economica e l’offerta tecnica presentate in sede di gara;
+b) le polizze di garanzia;
+c) il Patto di Integrità;
+Tali documenti dovranno essere controfirmati dall’aggiudicatario e verranno conservati dalla Stazione Appaltante.33
+25 Obblighi relativi alla tracciabilità dei flussi finanziari
+Il contratto d’appalto, quelli di subappalto e i subcontratti sono soggetti agli obblighi in tema di tracciabilità dei flussi
+finanziari di cui alla legge 13 agosto 2010, n.136.
+L’Aggiudicatario deve comunicare alla Stazione Appaltante:
+• gli estremi identificativi dei conti correnti bancari o postali dedicati, con l'indicazione dell'opera/servizio/fornitura
+alla quale sono dedicati;
+• le generalità e il codice fiscale delle persone delegate ad operare sugli stessi;
+• ogni modifica relativa ai dati trasmessi.
+La comunicazione deve essere effettuata entro sette giorni dall'accensione del conto corrente ovvero, nel caso di conti
+correnti già esistenti, dalla loro prima utilizzazione in operazioni finanziarie relative ad una commessa pubblica. In caso
+di persone giuridiche, la comunicazione de quo deve essere sottoscritta da un legale rappresentante ovvero da un
+soggetto munito di apposita procura. L'omessa, tardiva o incompleta comunicazione degli elementi informativi
+comporta, a carico del soggetto inadempiente, l'applicazione di una sanzione amministrativa pecuniaria da 500,00 a
+3.000,00 euro.
+Il mancato adempimento agli obblighi previsti per la tracciabilità dei flussi finanziari relativi al contratto comporta la
+risoluzione di diritto dello stesso.
+In occasione di ogni pagamento all’Appaltatore o di interventi di controllo ulteriori si procede alla verifica
+dell’assolvimento degli obblighi relativi alla tracciabilità dei flussi finanziari.
+Il contratto è sottoposto alla condizione risolutiva in tutti i casi in cui le transazioni siano state eseguite senza avvalersi
+di banche o di Società Poste Italiane S.p.A. o anche senza strumenti diversi dal bonifico bancario o postale che siano
+idonei a garantire la piena tracciabilità delle operazioni per il corrispettivo dovuto in dipendenza del presente contratto.
+26 Codice di comportamento
+Nello svolgimento delle attività oggetto del contratto di appalto, l’aggiudicatario deve uniformarsi ai principi e, per
+quanto compatibili, ai doveri di condotta richiamati nel Decreto del Presidente della Repubblica 16 aprile 2013 n.62 e
+nel codice di comportamento di questa stazione appaltante nonché nel Modello di organizzazione, gestione e controllo
+adottato dalla medesima ai sensi del decreto legislativo n.231/01.
+In seguito alla comunicazione di aggiudicazione e prima della stipula del contratto, ha l’onere di prendere visione dei
+predetti documenti pubblicati sul sito della stazione appaltante organismodivigilanza@sogesid.it
+27 Accesso agli atti
+L’accesso agli atti della procedura è assicurato in modalità digitale mediante acquisizione diretta dei dati e delle
+informazioni inseriti nelle piattaforme di e-procurement, nel rispetto di quanto previsto dall’articolo 35 del Codice e
+dalle vigenti disposizioni in materia di diritto di accesso ai documenti amministrativi, secondo le modalità indicate
+all’articolo 36 del codice.
+I partecipanti collocatisi oltre il quinto posto della graduatoria possono accedere alle offerte dei concorrenti diversi dal
+primo presentando apposita istanza ai sensi degli articoli 3 bis e 22 della legge n.241/90.
+Nel caso in cui sia richiesto l’oscuramento di parti delle offerte e dei giustificativi, le decisioni in ordine all’accoglimento
+o al rigetto della richiesta sono rese note dal Responsabile unico di progetto al momento della comunicazione digitale
+dell’aggiudicazione. Le decisioni di cui sopra possono essere impugnate innanzi al Tribunale Amministrativo di
+competenza nel termine di dieci giorni dalla comunicazione. Prima del decorso di tale termine le offerte e i giustificativi
+dei primi cinque classificati sono messi reciprocamente a disposizione, con le modalità suindicate, nella versione
+oscurata.
+Fatti salvi i casi di esclusione di cui all’articolo 35, comma 4, del Codice, gli atti della procedura sono resi accessibili
+ai soggetti che presentino apposita istanza di accesso civico ai sensi dell’articolo 5 del decreto legislativo 14/3/2013,
+n.33. L’esercizio del diritto di accesso è differito nei casi indicati al comma 2 dell’articolo 35 del Codice.
+28 Definizione delle controversie
+Ai sensi dell’art.215, co. 1 del Codice, al fine di prevenire le controversie o consentire la rapida risoluzione delle stesse
+o delle dispute tecniche di ogni natura che possano insorgere nell’esecuzione dei contratti, ciascuna parte può chiedere
+la costituzione di un collegio consultivo tecnico (CCT), formato secondo le modalità di cui all’allegato V.2 del Codice.
+Per i lavori diretti alla realizzazione delle opere pubbliche di importo pari o superiore alle soglie di rilevanza europea e
+di forniture e servizi di importo pari o superiore a 1 milione di euro, la costituzione del collegio è obbligatoria.
+Per le controversie derivanti dal contratto è competente il TAR Lazio, rimanendo espressamente esclusa la34
+compromissione in arbitri.
+29 Trattamento dei dati personali
+I dati raccolti, ivi inclusi quelli acquisiti tramite il FVOE, sono trattati e conservati ai sensi del Regolamento UE
+n.2016/679 relativo alla protezione delle persone fisiche con riguardo al trattamento dei dati personali, nonché alla libera
+circolazione di tali dati, del decreto legislativo 30 giugno 2003, n.196 recante il “Codice in materia di protezione dei
+dati personali”, del decreto della Presidenza del Consiglio dei ministri n.148/21 e dei relativi atti di attuazione. In
+particolare, si forniscono le seguenti informazioni sul trattamento dei dati personali.
+30 Consenso al trattamento dei dati personali
+I dati raccolti sono trattati e conservati ai sensi del Regolamento UE n.2016/679 relativo alla protezione delle persone
+fisiche con riguardo al trattamento dei dati personali, nonché alla libera circolazione di tali dati, del decreto legislativo
+30 giugno 2003, n.196 recante il “Codice in materia di protezione dei dati personali” e ss.mm. e ii, secondo quanto
+riportato nell’apposita scheda “Informativa”, redatta ai sensi degli articoli 13 e 14 del Regolamento 679/2016/UE,
+consultabile sul sito istituzionale dell’Ente e allegata al presente disciplinare.
+Si comunica che tutti i dati personali (comuni identificativi, particolari e/o giudiziari) comunicati a SOGESID S.p.A.
+saranno trattati esclusivamente per finalità istituzionali nel rispetto delle prescrizioni previste dal Regolamento
+679/2016/UE. Il trattamento dei dati personali avviene utilizzando strumenti e supporti sia cartacei che informatici. Il
+Titolare del trattamento dei dati personali è l’Amministratore Delegato. L’Interessato può esercitare i diritti previsti
+dagli articoli 15, 16, 17, 18, 20, 21 e 22 del Regolamento 679/2016/UE.
+I dati di contatto del Data Protection Officer/Responsabile della Protezione dei dati individuato dal Titolare sono
+reperibili sul sito istituzionale dell’Azienda.

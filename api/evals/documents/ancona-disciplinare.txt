@@ -1,0 +1,2043 @@
+ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 1 a 51
+ANCONA ENTRATE SRL
+DISCIPLINARE DI GARA
+GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DELLA FORNITURA
+IN MODALITÀ SAAS, E SERVIZI COLLEGATI, DI UN'ARCHITETTURA
+INFORMATICA INTEGRATA INTERATTIVA PER LA GESTIONE DIRETTA DELLE
+ENTRATE TRIBUTARIE ED EXTRATRIBUTARIE ORDINARIA E COATTIVA,
+RILASCIO DELLE AUTORIZZAZIONI IN CONCESSIONE ALLA SOCIETÀ
+ANCONA ENTRATE SRL – CIG BE721652AFANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 2 a 51
+Indice
+PREMESSE ...........................................................................................................................................................................................4
+1. PIATTAFORMA........................................................................................................................................................................4
+1.1. LA PIATTAFORMA DI APPROVVIGIONAMENTO DIGITALE (PAD)....................................................4
+1.2. DOTAZIONI TECNICHE ............................................................................................................................................6
+1.3. IDENTIFICAZIONE......................................................................................................................................................7
+2. DOCUMENTAZIONE DI GARA, CHIARIMENTI E COMUNICAZIONI..............................................................7
+2.1. DOCUMENTI DI GARA..............................................................................................................................................7
+2.2. CHIARIMENTI ...............................................................................................................................................................8
+2.3. COMUNICAZIONI........................................................................................................................................................8
+3. OGGETTO DELL’APPALTO, IMPORTO E SUDDIVISIONE IN LOTTI...............................................................8
+3.1. DURATA.........................................................................................................................................................................10
+3.2. REVISIONE PREZZI...................................................................................................................................................10
+3.3. MODIFICA DEL CONTRATTO IN FASE DI ESECUZIONE .......................................................................10
+4. SOGGETTI AMMESSI IN FORMA SINGOLA E ASSOCIATA E CONDIZIONI DI PARTECIPAZIONE.11
+5. REQUISITI DI ORDINE GENERALE E ALTRE CAUSE DI ESCLUSIONE........................................................13
+6. REQUISITI DI ORDINE SPECIALE E MEZZI DI PROVA........................................................................................14
+6.1. REQUISITI DI IDONEITÀ PROFESSIONALE ..................................................................................................15
+6.2. REQUISITI DI CAPACITÀ ECONOMICA E FINANZIARIA.......................................................................15
+6.3. REQUISITI DI CAPACITÀ TECNICA E PROFESSIONALE........................................................................15
+6.4. INDICAZIONI SUI REQUISITI SPECIALI NEI RAGGRUPPAMENTI TEMPORANEI, CONSORZI
+ORDINARI, AGGREGAZIONI DI IMPRESE DI RETE, GEIE .....................................................................16
+6.5. INDICAZIONI SUI REQUISITI SPECIALI NEI CONSORZI DI COOPERATIVE, CONSORZI DI
+IMPRESE ARTIGIANE, CONSORZI STABILI..................................................................................................17
+7. AVVALIMENTO ....................................................................................................................................................................17
+8. SUBAPPALTO.........................................................................................................................................................................19
+9. REQUISITI DI PARTECIPAZIONE E CONDIZIONI DI ESECUZIONE...............................................................19
+10. GARANZIA PROVVISORIA ..............................................................................................................................................20
+11. SOPRALLUOGO.....................................................................................................................................................................22
+12. PAGAMENTO DEL CONTRIBUTO A FAVORE DELL’ANAC..............................................................................22
+13. MODALITÀ DI PRESENTAZIONE DELL’OFFERTA E SOTTOSCRIZIONE DEI DOCUMENTI DI GARA
+......................................................................................................................................................................................................22
+13.1. Regole per la presentazione dell’offerta...................................................................................................................24
+14. SOCCORSO ISTRUTTORIO...............................................................................................................................................25
+15. DOMANDA DI PARTECIPAZIONE E DOCUMENTAZIONE AMMINISTRATIVA.......................................27
+15.1. DOMANDA DI PARTECIPAZIONE ED EVENTUALE PROCURA ..........................................................28
+15.2. DICHIARAZIONI DA RENDERE A CURA DEGLI OPERATORI ECONOMICI AMMESSI AL
+CONCORDATO PREVENTIVO CON CONTINUITà AZIENDALE DI CUI ALL’ARTICOLO 372
+DEL DECRETO LEGISLATIVO 12 GENNAIO 2019, N. 14..........................................................................30
+15.3. DICHIARAZIONI DA RENDERE NEL DGUE ..................................................................................................30
+15.4. DOCUMENTAZIONE IN CASO DI AVVALIMENTO....................................................................................31
+15.5. DOCUMENTAZIONE ULTERIORE PER I SOGGETTI ASSOCIATI ........................................................31
+16. OFFERTA TECNICA.............................................................................................................................................................34
+17. OFFERTA ECONOMICA.....................................................................................................................................................37ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 3 a 51
+18. CRITERIO DI AGGIUDICAZIONE ..................................................................................................................................38
+18.1. CRITERI DI VALUTAZIONE DELL’OFFERTA TECNICA..........................................................................38
+18.2. METODO DI ATTRIBUZIONE DEL COEFFICIENTE PER IL CALCOLO DEL PUNTEGGIO
+DELL’OFFERTA TECNICA.....................................................................................................................................41
+18.3. METODO DI ATTRIBUZIONE DEL COEFFICIENTE PER IL CALCOLO DEL PUNTEGGIO
+DELL’OFFERTA ECONOMICA.............................................................................................................................42
+18.4. METODO DI CALCOLO DEI PUNTEGGI COMPLESSIVI ..........................................................................42
+19. COMMISSIONE GIUDICATRICE ....................................................................................................................................43
+20. SVOLGIMENTO DELLE OPERAZIONI DI GARA.....................................................................................................43
+21. VERIFICA DOCUMENTAZIONE AMMINISTRATIVA...........................................................................................43
+22. VALUTAZIONE DELLE OFFERTE TECNICHE ED ECONOMICHE ..................................................................44
+23. VERIFICA DI ANOMALIA DELLE OFFERTE.............................................................................................................45
+24. AGGIUDICAZIONE DELL’APPALTO E STIPULA DEL CONTRATTO.............................................................46
+25. OBBLIGHI RELATIVI ALLA TRACCIABILITÀ DEI FLUSSI FINANZIARI....................................................48
+26. CODICE DI COMPORTAMENTO ....................................................................................................................................48
+27. ACCESSO AGLI ATTI ..........................................................................................................................................................49
+28. DEFINIZIONE DELLE CONTROVERSIE......................................................................................................................50
+29. TRATTAMENTO DEI DATI PERSONALI.....................................................................................................................50ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 4 a 51
+PREMESSE
+Con determinazione n. 5 del 22/12/2026 Ancona Entrate S.r.l. ha deciso di affidare la fornitura
+in modalità Saas, e servizi collegati, di un'architettura informatica integrata interattiva per la
+gestione diretta delle entrate tributarie ed extratributarie ordinaria e coattiva, rilascio delle
+autorizzazioni in concessione alla società ancona entrate srl, finalizzata alla gestione delle entrate
+tributarie ed extratributarie, della riscossione ordinaria e coattiva e delle autorizzazioni e
+concessioni gestite dalla Società.
+La presente procedura è interamente svolta tramite la PAD denominata “TUTTOGARE”
+accessibile all’indirizzo https://anconaentrate.tuttogare.it
+L’affidamento avviene mediante procedura aperta con applicazione del criterio dell’offerta
+economicamente più vantaggiosa individuata sulla base del miglior rapporto qualità prezzo.
+La durata del procedimento è prevista pari a 9 mesi dalla pubblicazione del bando, salvo il
+verificarsi delle ipotesi di proroga previste all’articolo 1, commi 4 e 5, dell’allegato I.3 del
+Codice.
+Il luogo di svolgimento del servizio è il Comune di Ancona codice NUTS ITI32
+CIG BE721652AF
+Il Responsabile unico del progetto è la dott.ssa [nome], e-mail
+[email]
+1. PIATTAFORMA
+1.1. LA PIATTAFORMA DI APPROVVIGIONAMENTO DIGITALE (PAD)
+L’utilizzo della PAD comporta l’accettazione tacita ed incondizionata di tutti i termini, le
+condizioni di utilizzo e le avvertenze contenute nei documenti di gara, in particolare, del
+Regolamento UE n. 910/2014 (di seguito Regolamento eIDAS - electronic IDentification
+Authentication and Signature), del decreto legislativo n. 82/2005 recante Codice
+dell’amministrazione digitale (CAD) e delle Linee guida dell’AGID, nonché delle “Norme
+tecniche di utilizzo” della Piattaforma accessibili all’indirizzo
+https://anconaentrate.tuttogare.it/norme_tecniche.php e di quanto portato a conoscenza degli
+utenti tramite le comunicazioni sulla PAD.
+L’utilizzo della PAD avviene nel rispetto dei principi di autoresponsabilità e di diligenza
+professionale, secondo quanto previsto dall’articolo 1176, comma 2, del Codice civile.
+La Stazione appaltante non assume alcuna responsabilità per perdita di documenti e dati,
+danneggiamento di file e documenti, ritardi nell’inserimento di dati, documenti e/o nella
+presentazione della domanda, malfunzionamento, danni, pregiudizi derivanti all’operatore
+economico, da:ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 5 a 51
+− difetti di funzionamento delle apparecchiature e dei sistemi di collegamento e programmi
+impiegati dal singolo operatore economico per il collegamento alla PAD;
+− utilizzo della PAD da parte dell’operatore economico in maniera non conforme al Disciplinare
+e a quanto previsto nel documento denominato “Norme tecniche di utilizzo”, accessibili
+all’indirizzo https://anconaentrate.tuttogare.it/norme_tecniche.php
+In caso di mancato funzionamento della PAD o di malfunzionamento della stessa, non dovuti alle
+predette circostanze, che impediscono la corretta presentazione delle offerte, al fine di assicurare
+la massima partecipazione, la stazione appaltante valuta la necessità di disporre la sospensione
+del termine per la presentazione delle offerte per il periodo di tempo strettamente necessario a
+ripristinare il normale funzionamento e la proroga dello stesso per una durata proporzionale alla
+durata del mancato o non corretto funzionamento, tenuto conto della gravità dello stesso e del
+momento in cui si verifica. La proroga o la riapertura del termine di scadenza di presentazione
+delle offerte limitata ad un periodo massimo di 48 ore dalla data di scadenza indicata nel bando
+è resa nota sulla PAD e sul sito internet della stazione appaltante www.anconaentrate.it,
+unitamente all’indicazione della durata e dei motivi del malfunzionamento. In tali casi, non è
+richiesta la pubblicazione di una rettifica al bando di gara ai sensi dell’articolo 27 del Codice, né
+la riedizione della procedura.
+Nel caso in cui la proroga dei termini per la presentazione delle offerte abbia una durata superiore,
+la stazione appaltante rettifica il bando di gara con indicazione della nuova scadenza.
+Nei soli casi in cui la sospensione o la proroga dei termini non siano considerati idonei a garantire
+la par condicio dei partecipanti e/o la segretezza delle offerte, la stazione appaltante procede alla
+riedizione della procedura.
+La stazione appaltante si riserva di agire in tal modo anche quando, esclusa la negligenza
+dell’operatore economico, non sia possibile accertare la causa del mancato funzionamento o del
+malfunzionamento.
+Le attività e le operazioni effettuate nell'ambito della PAD sono registrate e attribuite
+all’operatore economico e si intendono compiute nell’ora e nel giorno risultanti dalle
+registrazioni di sistema.
+Il sistema operativo della PAD è sincronizzato sulla scala di tempo nazionale di cui al decreto
+del Ministro dell'industria, del commercio e dell'artigianato 30 novembre 1993, n. 591, tramite
+protocollo NTP o standard superiore.
+L’utilizzo e il funzionamento della PAD avvengono in conformità a quanto riportato nel
+documento “Norme tecniche di utilizzo”, che costituisce parte integrante del presente
+disciplinare.
+L’acquisto, l’installazione e la configurazione dell’hardware, del software, dei certificati digitali
+di firma, della casella di PEC o comunque di un indirizzo di servizio elettronico di recapito
+certificato qualificato, nonché dei collegamenti per l’accesso alla rete Internet, restano a esclusivoANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 6 a 51
+carico dell’operatore economico.
+La PAD è accessibile in qualsiasi orario dalla data di pubblicazione del bando alla data di
+scadenza del termine di presentazione delle offerte.
+1.2. DOTAZIONI TECNICHE
+Ai fini della partecipazione alla presente procedura, ogni operatore economico deve dotarsi, a
+propria cura, spesa e responsabilità della strumentazione tecnica ed informatica conforme a quella
+indicata nel presente disciplinare e nel documento “Norme tecniche di utilizzo”, accessibili
+all’indirizzo https://anconaentrate.tuttogare.it/norme_tecniche.php, che disciplina il
+funzionamento e l’utilizzo della PAD.
+In ogni caso è indispensabile:
+a) disporre almeno di un personal computer conforme agli standard aggiornati di mercato, con
+connessione internet e dotato di un comune browser idoneo ad operare in modo corretto sulla
+PAD;
+b) disporre di una identità digitale SPID (Sistema Pubblico di Identità Digitale) o di altri mezzi
+di identificazione elettronica (CIE o CNS) di cui all’articolo 64 del Codice
+dell’Amministrazione Digitale (decreto legislativo 7 marzo 2005, n. 82 e successive
+modificazioni), nonché di mezzi di identificazione elettronica per il riconoscimento reciproco
+transfrontaliero ai sensi del Regolamento eIDAS; in caso di operatore economico extra-UE,
+disporre di un’identità digitale compatibile con il framework di autenticazione stabilito dalla
+PAD di riferimento e caratterizzata da un Level of Assurance (LoA) pari o superiore a 3, in
+conformità allo standard ISO/IEC 29115 (e relative evoluzioni).
+c) avere un domicilio digitale presente negli indici di cui agli articoli 6-bis e 6-ter del decreto
+legislativo 7 marzo 2005, n. 82 o, per l’operatore economico transfrontaliero, un indirizzo di
+servizio elettronico di recapito certificato qualificato ai sensi del Regolamento eIDAS;
+d) avere da parte del legale rappresentante dell’operatore economico (o da persona munita di
+idonei poteri di firma) un certificato di firma digitale, in corso di validità, rilasciato da:
+− un organismo incluso nell’elenco pubblico dei certificatori tenuto dall’Agenzia per l’Italia
+Digitale (previsto dall’articolo 29 del decreto legislativo n. 82/05);
+− un certificatore operante in base a una licenza o autorizzazione rilasciata da uno Stato
+membro dell’Unione europea e in possesso dei requisiti previsti dal Regolamento n.
+910/14;
+− un certificatore stabilito in uno Stato non facente parte dell’Unione europea quando
+ricorre una delle seguenti condizioni:
+i. il certificatore possiede i requisiti previsti dal Regolamento n. 910/14 ed è qualificato
+in uno stato membro;
+ii. il certificato qualificato è garantito da un certificatore stabilito nell’Unione Europea,
+in possesso dei requisiti di cui al regolamento n. 910/14;
+iii. il certificato qualificato, o il certificatore, è riconosciuto in forza di un accordoANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 7 a 51
+bilaterale o multilaterale tra l’Unione Europea e paesi terzi o organizzazioni
+internazionali.
+1.3. IDENTIFICAZIONE
+Per poter presentare offerta è necessario accedere alla PAD.
+L’accesso è gratuito ed è consentito a seguito dell’identificazione dell’operatore economico.
+L’identificazione avviene o mediante identità digitale SPID, o mediante carta d’identità
+elettronica (CIE) oppure carta nazionale dei servizi (CNS), secondo quanto previsto dal Codice
+dell'Amministrazione Digitale (decreto legislativo 7 marzo 2005, n. 82 e successive
+modificazioni), o attraverso gli altri mezzi di identificazione elettronica per il riconoscimento
+reciproco transfrontaliero ai sensi del Regolamento eIDAS. In caso di operatore economico extra-UE, l’identificazione avviene attraverso una identità digitale compatibile con il framework di
+autenticazione stabilito dalla PAD di riferimento e caratterizzata da un Level of Assurance (LoA)
+pari o superiore a 3, in conformità agli standard ISO/IEC 29115 (e relative evoluzioni).
+Una volta completata la procedura di identificazione, ad ogni operatore economico identificato
+viene attribuito un profilo da utilizzare nella procedura di gara.
+2. DOCUMENTAZIONE DI GARA, CHIARIMENTI E COMUNICAZIONI
+2.1. DOCUMENTI DI GARA
+La documentazione di gara comprende:
+a) bando di gara;
+b) disciplinare di gara;
+c) capitolato tecnico;
+d) schema di contratto;
+e) schema di domanda di partecipazione;
+f) documento di gara unico europeo;
+g) istruzioni operative per accedere alla PAD e regole tecniche per l’utilizzo della stessa
+“Norme tecniche di utilizzo”, accessibili all’indirizzo
+https://anconaentrate.tuttogare.it/norme_tecniche.php.
+La documentazione di gara è accessibile gratuitamente, sul sito istituzionale della stazione
+appaltante e nella sezione “Società trasparente”, al seguente link:
+https://anconaentrate.portaleamministrazionetrasparente.it/ e sulla Piattaforma “TUTTOGARE”
+accessibile all’indirizzo https://anconaentrate.tuttogare.itANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 8 a 51
+2.2. CHIARIMENTI
+É possibile ottenere chiarimenti sulla presente procedura mediante la proposizione di quesiti
+scritti da inoltrare almeno 10 giorni prima della scadenza del termine fissato per la presentazione
+delle offerte attraverso la sezione della PAD riservata alle richieste di chiarimenti, previa
+registrazione alla Piattaforma stessa.
+Le richieste di chiarimenti e le relative risposte sono formulate esclusivamente in lingua italiana.
+Le risposte alle richieste di chiarimenti presentate in tempo utile sono fornite in formato
+elettronico almeno 6 giorni prima della scadenza del termine fissato per la presentazione delle
+offerte, mediante pubblicazione delle richieste in forma anonima e delle relative risposte sulla
+PAD nell’apposita sezione “Chiarimenti” e sul sito istituzionale di Ancona Entrate Srl. Si
+invitano i concorrenti a visionare costantemente tale sezione della PAD o il sito istituzionale.
+Non viene fornita risposta alle richieste presentate con modalità diverse da quelle sopra indicate.
+2.3. COMUNICAZIONI
+Tutte le comunicazioni e gli scambi di informazioni tra stazione appaltante e operatori economici
+sono eseguiti in conformità con quanto disposto dal decreto legislativo n. 82/05, tramite la PAD
+e, per quanto non previsto dalla stessa piattaforma, mediante utilizzo del domicilio digitale
+estratto da uno degli indici di cui agli articoli 6-bis, 6-ter, 6-quater, del decreto legislativo n.
+82/05 o, per gli operatori economici transfrontalieri, attraverso un indirizzo di servizio elettronico
+di recapito certificato qualificato ai sensi del Regolamento eIDAS.
+In caso di malfunzionamento della PAD, la stazione appaltante provvederà all’invio di qualsiasi
+comunicazione al domicilio digitale presente negli indici di cui ai richiamati articoli 6-bis,6-ter,
+6-quater del decreto legislativo n. 82/05.
+In caso di raggruppamenti temporanei, GEIE, aggregazioni di rete o consorzi ordinari, anche se
+non ancora costituiti formalmente, gli operatori economici raggruppati, aggregati o consorziati
+eleggono domicilio digitale presso il mandatario/capofila al fine della ricezione delle
+comunicazioni relative alla presente procedura.
+In caso di consorzi di cui all’art. 65 lett. b), c), d) del Codice, la comunicazione recapitata nei
+modi sopra indicati al consorzio si intende validamente resa a tutte le consorziate.
+In caso di avvalimento, la comunicazione recapitata all’offerente nei modi sopra indicati si
+intende validamente resa a tutti gli operatori economici ausiliari.
+3. OGGETTO DELL’APPALTO, IMPORTO E SUDDIVISIONE IN LOTTI
+L’appalto è costituito da un unico lotto funzionale in quanto le prestazioni richieste riguardano
+la fornitura in modalità SaaS e la gestione di un’architettura informatica nativamente integrata eANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 9 a 51
+su base dati unica. Un'eventuale suddivisione in lotti comprometterebbe l'interoperabilità tra i
+moduli (entrate ordinarie, coattive e autorizzazioni), la sicurezza dei flussi informativi e
+l'efficienza complessiva del servizio.
+n.
+Descrizione fornitura e servizi
+collegati CPV ATECO 2025
+P (principale)
+S (secondaria)
+Importo
+1
+Fornitura in modalità SaaS,
+e servizi collegati, di
+un'architettura informatica
+integrata interattiva per la
+gestione diretta delle entrate
+tributarie ed extratributarie
+ordinaria e coattiva, rilascio
+delle autorizzazioni in
+concessione
+48900000-7
+Pacchetti
+software e
+sistemi
+informatici
+vari
+62.10.00 P € 525.000,00
+A) Importo a base di gara € 525.000,00
+B) Costi della sicurezza da interferenze non soggetti a ribasso € 0,00
+A) + B) Importo complessivo € 525.000,00
+L’importo a base di gara comprende i costi della manodopera — riferiti esclusivamente ai servizi
+collegati (migrazione dati, configurazione, formazione e supporto operativo) — che la stazione
+appaltante ha stimato pari ad € 52.500,00 (per i 5 anni), calcolati sulla base delle Tabelle del
+Costo del Lavoro Ministero del lavoro e delle Politiche Sociali approvate con Decreto
+Direttoriale n. 94 del 26 ottobre 2026 (decorrenza giugno 2026), esclusivamente ai servizi
+collegati (migrazione dati, configurazione, formazione e supporto operativo), contenente il costo
+medio orario del lavoro per il personale dipendente impiegato delle aziende dell’Industria
+Metalmeccanica e della Installazione di Impianti (Codice CNEL C011).
+I costi della manodopera non sono ribassabili se non per dimostrate ragioni attinenti ad una più
+efficiente organizzazione aziendale o a condizioni fiscali o contributive di maggior favore che
+non comportano penalizzazioni per la manodopera.
+Il ribasso percentuale offerto dall’operatore economico è calcolato sull’importo a base di gara
+comprensivo dei costi della manodopera stimati dalla stazione appaltante.
+Il contratto collettivo nazionale di lavoro applicato al personale dipendente impiegato nell'attività
+oggetto dell'appalto è il seguente: CCNL per l’Industria Metalmeccanica e della Installazione
+di Impianti – Codice CNEL C011.
+L’importo dei costi della sicurezza da interferenze è pari a € 0,00 poiché la stazione appaltante
+ha valutato l’assenza di rischi interferenziali tra le attività lavorative dell’appaltatore e quelle del
+committente.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 10 a 51
+L’importo complessivo è al netto di Iva.
+L’appalto è finanziato con i fondi di bilancio della stazione appaltante.
+3.1. DURATA
+La durata dell’appalto, escluse le eventuali opzioni, è di 60 (sessanta) mesi e quindi 5 (cinque)
+anni, decorrenti dalla data di perfezionamento del contratto o dalla data del verbale di consegna
+del servizio in via d’urgenza, nelle more del perfezionamento del contratto.
+3.2. REVISIONE PREZZI
+Qualora nel corso di esecuzione del contratto, al verificarsi di particolari condizioni di natura
+oggettiva, si determina una variazione, in aumento o in diminuzione, del costo dei beni superiore
+al cinque per cento dell’importo complessivo, i prezzi sono aggiornati automaticamente, nella
+misura dell’ottanta per cento del valore eccedente la variazione del 5 per cento applicata alle
+prestazioni da eseguire. Ai fini della determinazione della variazione dei costi e dei prezzi si
+utilizza l’indice ISTAT dei prezzi alla produzione dei servizi PPS 63.1 (“Elaborazione dati,
+hosting e attività connesse; portali web”) con frequenza trimestrale, in applicazione di quanto
+previsto dall’articolo 5, comma 3, dello Schema di Contratto.
+Al verificarsi delle particolari condizioni di natura oggettiva indicate al primo capoverso, si
+applica la revisione dei prezzi anche ai contratti di subappalto e ai subcontratti comunicati alla
+stazione appaltante.
+3.3. MODIFICA DEL CONTRATTO IN FASE DI ESECUZIONE
+Opzione di proroga del contratto: la stazione appaltante si riserva di prorogare il contratto per
+una durata massima pari a 6 (sei) mesi ai prezzi, patti e condizioni stabiliti nel contratto, per il
+tempo strettamente necessario alla conclusione delle procedure per l’individuazione del nuovo
+contraente ai sensi dell’articolo 120, comma 11, del Codice. L’importo stimato di tale opzione è
+pari a € 52.500,00 al netto di Iva. L’esercizio di tale facoltà è comunicato all’appaltatore almeno
+15 giorni prima della scadenza del contratto.
+Variazione fino a concorrenza del quinto dell’importo del contratto: qualora in corso di
+esecuzione si renda necessario un aumento o una diminuzione delle prestazioni fino alla
+concorrenza del quinto dell'importo del contratto, ai sensi dell'articolo 120, comma 9, del Codice,
+la stazione appaltante può imporre all'appaltatore l'esecuzione alle condizioni originariamente
+previste. In tal caso l'appaltatore non può fare valere il diritto alla risoluzione del contratto.
+Modifiche del contratto ai sensi dell’articolo 120, comma 1, lettera a) del Codice: la stazione
+appaltante si riserva di modificare il contratto in corso di esecuzione, entro il limite massimo
+complessivo di € 65.000,00 al netto di Iva, al verificarsi di una o più delle seguenti condizioni:ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 11 a 51
+• affidamento ad Ancona Entrate S.r.l. della gestione delle entrate tributarie, extratributarie o
+patrimoniali di ulteriori Comuni o Enti locali, con conseguente necessità di attivare e
+configurare la piattaforma SaaS in modalità multi-ente e migrare i relativi archivi;
+• necessità di realizzare sviluppi evolutivi, personalizzazioni specifiche o nuove integrazioni
+applicative non derivanti da obblighi di legge e non ricomprese nel Capitolato Tecnico, da
+contabilizzare a consumo mediante applicazione delle tariffe giornata/persona offerte in gara.
+Il valore globale stimato dell’appalto è pari ad € 747.500,00 al netto di Iva così suddiviso:
+Voce Importo (IVA esclusa)
+Importo complessivo a base di gara (A + B) per 5 anni € 525.000,00
+Importo stimato per l'opzione di proroga (6 mesi – art. 120, comma 11) € 52.500,00
+Importo massimo per modifiche contrattuali (art. 120, comma 1, lett. a) € 65.000,00
+Importo massimo, in caso di variazioni in aumento (art. 120, comma 9 -
+quinto d’obbligo per 5 anni)
+€ 105.000,00
+Valore globale stimato € 747.500,00
+4. SOGGETTI AMMESSI IN FORMA SINGOLA E ASSOCIATA E CONDIZIONI DI
+PARTECIPAZIONE
+Gli operatori economici possono partecipare alla presente gara in forma singola o associata.
+Ai soggetti costituiti in forma associata si applicano le disposizioni di cui agli articoli 67 e 68 del
+Codice.
+I consorzi di cui agli articoli 65, comma 2 lett. d) del Codice che intendono eseguire le prestazioni
+tramite le proprie consorziate sono tenuti ad indicare in sede di offerta per quali consorziati il
+consorzio concorre.
+I consorzi di cui all’articolo 65, comma 2, lettere b) e c) sono tenuti ad indicare in sede di offerta
+per quali consorziati il consorzio concorre.
+Quando la consorziata designata è, a sua volta, un consorzio di cui all'articolo 65, comma 2,
+lettere b) e c), è tenuto anch'esso a indicare, in sede di offerta, le consorziate per le quali concorre.
+È fatto divieto di partecipare a più di un consorzio stabile.
+Il concorrente che partecipa alla gara in una delle forme di seguito indicate è escluso nel caso in
+cui la stazione appaltante accerti la sussistenza di rilevanti indizi tali da far ritenere che le offerte
+degli operatori economici siano imputabili ad un unico centro decisionale a cagione di accordi
+intercorsi con altri operatori economici partecipanti alla stessa gara:
+− partecipazione in più di un raggruppamento temporaneo o consorzio ordinario di concorrenti
+o aggregazione di operatori economici aderenti al contratto di rete (nel prosieguo,
+aggregazione di retisti);
+− partecipazione sia in raggruppamento o consorzio ordinario di concorrenti sia in forma
+individuale;ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 12 a 51
+− partecipazione sia in aggregazione di retisti sia in forma individuale. Tale esclusione non si
+applica alle retiste non partecipanti all’aggregazione, le quali possono presentare offerta, per
+la medesima gara, in forma singola o associata;
+− partecipazione di un consorzio di cui all’articolo 65, comma 2, lett. b), c) e d) del Codice che
+ha designato una consorziata esecutrice la quale, a sua volta, partecipa in una qualsiasi altra
+forma.
+Nel caso venga accertato quanto sopra, si provvede ad informare gli operatori economici
+coinvolti i quali possono, entro 5 giorni, dimostrare che la circostanza non ha influito sulla gara,
+né è idonea a incidere sulla capacità di rispettare gli obblighi contrattuali.
+Le aggregazioni di retisti di cui all’articolo 65, comma 2, lettera g) del Codice, rispettano la
+disciplina prevista per i raggruppamenti temporanei in quanto compatibile. In particolare:
+a) nel caso in cui la rete sia dotata di organo comune con potere di rappresentanza e soggettività
+giuridica (cd. Rete – soggetto), l’aggregazione di retisti partecipa a mezzo dell’organo
+comune, che assume il ruolo del mandatario, qualora in possesso dei relativi requisiti.
+L’organo comune può indicare anche solo alcuni tra i retisti per la partecipazione alla gara
+ma deve obbligatoriamente far parte di questi;
+b) nel caso in cui la rete sia dotata di organo comune con potere di rappresentanza ma priva di
+soggettività giuridica (cd. Rete – contratto), l’aggregazione di retisti partecipa a mezzo
+dell’organo comune, che assume il ruolo del mandatario, qualora in possesso dei requisiti
+previsti per la mandataria e qualora il contratto di rete rechi mandato allo stesso a presentare
+domanda di partecipazione o offerta per determinate tipologie di procedure di gara. L’organo
+comune può indicare anche solo alcuni tra i retisti per la partecipazione alla gara ma deve
+obbligatoriamente far parte di questi;
+c) nel caso in cui la rete sia dotata di organo comune privo di potere di rappresentanza ovvero
+sia sprovvista di organo comune, oppure se l’organo comune è privo dei requisiti di
+qualificazione, l’aggregazione di retisti partecipa nella forma del raggruppamento costituito
+o costituendo, con applicazione integrale delle relative regole.
+Per tutte le tipologie di rete, la partecipazione congiunta alle gare deve risultare individuata nel
+contratto di rete come uno degli scopi strategici inclusi nel programma comune, mentre la durata
+dello stesso dovrà essere commisurata ai tempi di realizzazione dell’appalto.
+Ad un raggruppamento temporaneo può partecipare anche un consorzio di cui all’articolo 65,
+comma 2, lettera b), c), d).
+L’impresa in concordato preventivo può concorrere anche riunita in raggruppamento temporaneo
+di imprese e sempre che le altre imprese aderenti al raggruppamento temporaneo di imprese non
+siano assoggettate ad una procedura concorsuale.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 13 a 51
+5. REQUISITI DI ORDINE GENERALE E ALTRE CAUSE DI ESCLUSIONE
+I concorrenti devono essere in possesso, a pena di esclusione, dei requisiti di ordine generale
+previsti dal Codice nonché degli ulteriori requisiti indicati nel presente paragrafo.
+La stazione appaltante verifica il possesso dei requisiti di ordine generale accedendo al fascicolo
+virtuale dell’operatore economico (di seguito: FVOE), fatto salvo quanto previsto nel paragrafo
+25.
+Nella domanda di partecipazione, gli operatori economici acconsentono al trattamento dei dati
+tramite il FVOE, nel rispetto di quanto previsto dal codice in materia di protezione dei dati
+personali, di cui al decreto legislativo 30 giugno 2003, n.196.
+Le circostanze di cui all’articolo 94 del Codice sono cause di esclusione automatica. La
+sussistenza delle circostanze di cui all’articolo 95 del Codice è accertata previo contraddittorio
+con l’operatore economico.
+In caso di partecipazione dei soggetti di cui all’articolo 65, comma 2, lettera e), f) g) e h) del
+Codice, i requisiti di cui al presente paragrafo sono posseduti da ciascun componente del
+raggruppamento/consorzio/GEIE anche da costituire, nonché dal GEIE medesimo, e da ciascun
+componente dell’aggregazione di rete che partecipa alla gara nonché dall’organo comune nel
+caso in cui questi abbia soggettività giuridica.
+In caso di partecipazione di consorzi di cui all’articolo 65, comma 2, lettere b) e c) e d) del
+Codice, i requisiti di cui al presente paragrafo sono posseduti dal consorzio, dalle consorziate
+indicate quali esecutrici e dalle consorziate che prestano i requisiti.
+Self cleaning
+Un operatore economico che si trovi in una delle situazioni di cui agli articoli 94 e 95 del Codice,
+ad eccezione delle irregolarità contributive e fiscali definitivamente e non definitivamente
+accertate, può fornire prova di aver adottato misure (c.d. self cleaning) sufficienti a dimostrare la
+sua affidabilità.
+Se la causa di esclusione si è verificata prima della presentazione dell’offerta, l’operatore
+economico indica nel DGUE la causa ostativa e, alternativamente:
+− descrive le misure adottate ai sensi dell’articolo 96, comma 6 del Codice;
+− motiva l’impossibilità ad adottare dette misure e si impegna a provvedere successivamente.
+L’adozione delle misure è comunicata alla stazione appaltante.
+Se la causa di esclusione si è verificata successivamente alla presentazione dell’offerta,
+l’operatore economico adotta le misure di cui al comma 6 dell’articolo 96 del Codice dandone
+comunicazione alla stazione appaltante.
+Sono considerate misure sufficienti il risarcimento o l’impegno a risarcire qualunque danno
+causato dal reato o dall’illecito, la dimostrazione di aver chiarito i fatti e le circostanze in modo
+globale collaborando attivamente con le autorità investigative e di aver adottato provvedimentiANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 14 a 51
+concreti, di carattere tecnico, organizzativo o relativi al personale idonei a prevenire ulteriori reati
+o illeciti
+Se le misure adottate sono ritenute sufficienti e tempestive, l’operatore economico non è escluso.
+Se dette misure sono ritenute insufficienti e intempestive, la stazione appaltante ne comunica le
+ragioni all’operatore economico.
+Non può avvalersi del self-cleaning l’operatore economico escluso con sentenza definitiva dalla
+partecipazione alle procedure di affidamento, nel corso del periodo di esclusione derivante da
+tale sentenza.
+Nel caso in cui un raggruppamento/consorzio abbia estromesso o sostituito un
+partecipante/esecutrice/consorziata, avente i requisiti di cui i consorzi si avvalgono, interessato
+da una clausola di esclusione di cui agli articoli 94 e 95 del Codice, si valutano le misure adottate
+ai sensi dell’articolo 97 del Codice al fine di decidere sull’esclusione.
+Altre cause di esclusione
+Sono esclusi gli operatori economici che abbiano affidato incarichi in violazione dell’articolo 53,
+comma 16-ter, del decreto legislativo del 2001 n. 165 a soggetti che hanno esercitato, in qualità
+di dipendenti, poteri autoritativi o negoziali presso l’amministrazione affidante negli ultimi tre
+anni.
+Sono esclusi dalla procedura di gara gli operatori economici che occupano oltre cinquanta
+dipendenti che, al momento della presentazione dell'offerta, non caricano nel FVOE (ove non sia
+già presente), copia dell'ultimo rapporto periodico sulla situazione del personale maschile e
+femminile redatto ai sensi dell’articolo 46, decreto legislativo n. 198 del 2006, unitamente
+all’attestazione di conformità a quello già trasmesso alle rappresentanze sindacali aziendali e ai
+consiglieri regionali di parità ovvero, in mancanza di tale precedente trasmissione, unitamente
+all’attestazione della sua contestuale trasmissione alle rappresentanze sindacali aziendali e alla
+consigliera e al consigliere regionale di parità.
+Sono esclusi dalla procedura di gara gli operatori economici che occupano un numero di
+dipendenti pari o superiore a quindici e non superiore a cinquanta, che nei dodici mesi precedenti
+al termine di presentazione dell’offerta, hanno omesso di produrre alla stazione appaltante di un
+precedente contratto d’appalto la relazione di cui all’articolo 47, comma 3, del decreto-legge n.
+77 del 2021 o di cui all'articolo 1, comma 2, dell’Allegato II.3 del Codice.
+6. REQUISITI DI ORDINE SPECIALE E MEZZI DI PROVA
+I concorrenti devono possedere, a pena di esclusione, i requisiti previsti nei commi seguenti.
+La stazione appaltante verifica il possesso dei requisiti di ordine speciale accedendo al fascicolo
+virtuale dell’operatore economico (FVOE), fatto salvo quanto previsto nel paragrafo 25.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 15 a 51
+L’operatore economico è tenuto ad inserire nel FVOE i dati e le informazioni richiesti per la
+comprova del requisito, qualora questi non siano già presenti nel fascicolo o non siano già in
+possesso della stazione appaltante e non possano essere acquisiti d’ufficio da quest’ultima.
+6.1. REQUISITI DI IDONEITÀ PROFESSIONALE
+a) Iscrizione nel Registro delle Imprese oppure nell’Albo delle Imprese artigiane per attività
+pertinenti con quelle oggetto della presente procedura di gara.
+Per l’operatore economico di altro Stato membro, non residente in Italia: iscrizione in uno
+dei registri professionali o commerciali degli altri Stati membri di cui all’allegato II.11 del
+Codice.
+Ai fini della comprova, l’iscrizione nel Registro è acquisita d’ufficio dalla stazione appaltante
+tramite il FVOE. Gli operatori stabiliti in altri Stati membri caricano nel fascicolo virtuale la
+dichiarazione, resa ai sensi del decreto del Presidente della Repubblica del 28 dicembre 2000,
+n. 445, di iscrizione in uno dei registri professionali o commerciali di cui all'allegato II.11,
+nonché i dati e le informazioni utili alla comprova del requisito, se disponibili.
+6.2. REQUISITI DI CAPACITÀ ECONOMICA E FINANZIARIA
+a) Fatturato globale maturato nei migliori tre anni degli ultimi cinque precedenti a quello in
+cui è stata pubblicata la gara almeno pari € 525.000,00 IVA esclusa.
+La comprova del requisito è fornita mediante uno dei seguenti documenti:
+• per le società di capitali mediante bilanci, o estratti di essi, approvati alla data di scadenza
+del termine per la presentazione delle offerte corredati della nota integrativa;
+• per gli operatori economici costituiti in forma d’impresa individuale ovvero di società di
+persone mediante copia del Modello Unico o la Dichiarazione IVA;
+• dichiarazione resa, ai sensi e per gli effetti dell’articolo 47 del decreto del Presidente della
+Repubblica n. 445/2000, dal soggetto o organo preposto al controllo contabile della
+società ove presente (sia esso il Collegio sindacale, il revisore contabile o la società di
+revisione), attestante la misura (importo) del fatturato dichiarato in sede di partecipazione.
+Per le imprese che abbiano iniziato l’attività da meno di tre anni, il requisito di fatturato è
+rapportato al periodo di attività effettivamente svolto.
+6.3. REQUISITI DI CAPACITÀ TECNICA E PROFESSIONALE
+a) L’operatore economico deve aver eseguito, per almeno 12 mesi consecutivi negli ultimi dieci
+anni antecedenti la data di pubblicazione del bando di gara, almeno n. 1 fornitura/servizio
+avente a oggetto la fornitura in modalità SaaS di una piattaforma software per la gestione
+delle entrate tributarie ed extratributarie (almeno IMU, TARI e riscossione coattiva) a
+favore di un Comune con popolazione non inferiore a 100.000 abitanti.
+Il requisito sarà considerato soddisfatto anche in caso di gestione disgiunta tra più Comuni
+(per esempio uno per l’IMU, uno per la TARI, uno per la riscossione coattiva) e in caso diANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 16 a 51
+gestione disgiunta tra un Comune e/o un Concessionario e/o un Gestore ambientale, purché
+il/i Comune/i gestito/i — direttamente o tramite Concessionario / Gestore ambientale —
+abbia/no una popolazione pari o superiore a 100.000 abitanti ciascuno e il servizio sia
+erogato a ciascuno in modalità SaaS:
+• Comune (IMU, TARI e riscossione coattiva);
+• Concessionario (IMU, TARI e riscossione coattiva);
+• Comune (IMU) e Concessionario (TARI e riscossione coattiva);
+• Comune (IMU e riscossione coattiva) e Gestore ambientale (TARI);
+• Concessionario (IMU e riscossione coattiva) e Gestore ambientale (TARI);
+• Comuni, Concessionari e/o Gestori ambientali diversi per ciascuna delle tre componenti
+(IMU, TARI, riscossione coattiva), fermo restando il requisito minimo di popolazione (≥
+100.000 abitanti) per ciascun Comune servito.
+La comprova del requisito è fornita mediante uno o più dei seguenti documenti:
+• certificati rilasciati dall’amministrazione/ente contraente, con l’indicazione dell’oggetto,
+dell’importo e del periodo di esecuzione;
+• contratti stipulati con le amministrazioni pubbliche, completi di copia delle fatture
+quietanzate ovvero dei documenti bancari attestanti il pagamento delle stesse;
+• attestazioni rilasciate dal committente privato, con l’indicazione dell’oggetto,
+dell’importo e del periodo di esecuzione;
+• contratti stipulati con privati, completi di copia delle fatture quietanzate ovvero dei
+documenti bancari attestanti il pagamento delle stesse.
+6.4. INDICAZIONI SUI REQUISITI SPECIALI NEI RAGGRUPPAMENTI TEMPORANEI,
+CONSORZI ORDINARI, AGGREGAZIONI DI IMPRESE DI RETE, GEIE
+I soggetti di cui all’articolo 65, comma 2, lettera e), f) g) e h) del Codice devono possedere i
+requisiti di ordine speciale nei termini di seguito indicati.
+Alle aggregazioni di retisti, ai consorzi ordinari ed ai GEIE si applica la disciplina prevista per i
+raggruppamenti temporanei.
+Requisiti di idoneità professionale
+a) Il requisito relativo all’iscrizione nel Registro delle Imprese oppure nell’Albo delle Imprese
+artigiane di cui al paragrafo 6.1 deve essere posseduto:
+− da ciascun componente del raggruppamento/consorzio/GEIE anche da costituire, nonché
+dal GEIE medesimo;
+− da ciascun componente dell’aggregazione di rete nonché dall’organo comune nel caso in
+cui questi abbia soggettività giuridica.
+Requisiti di capacità economico-finanziariaANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 17 a 51
+a) Il requisito relativo al fatturato globale di cui al paragrafo 6.2. lett. a) deve essere soddisfatto
+dal raggruppamento temporaneo nel complesso.
+Requisiti di capacità tecnico-professionale
+a) Il requisito di capacità tecnica e professionale relativo all’esecuzione, per almeno 12 mesi
+consecutivi negli ultimi dieci anni antecedenti la data di pubblicazione del bando di gara, di
+almeno n. 1 fornitura/servizio avente a oggetto la fornitura in modalità SaaS di una
+piattaforma software per la gestione delle entrate tributarie ed extratributarie (almeno IMU,
+TARI e riscossione coattiva) a favore di un Comune con popolazione non inferiore a 100.000
+abitanti (anche in caso di gestione disgiunta nei termini previsti dal medesimo paragrafo), di
+cui al precedente paragrafo 6.3, deve essere soddisfatto dal raggruppamento temporaneo nel
+complesso.
+Nel caso in cui un raggruppamento abbia estromesso o sostituito un partecipante allo stesso
+poiché privo di un requisito di ordine speciale di cui all’articolo 100 del Codice, si valutano
+le misure adottate ai sensi dell’articolo 97 del Codice al fine di decidere sull’esclusione del
+raggruppamento.
+6.5. INDICAZIONI SUI REQUISITI SPECIALI NEI CONSORZI DI COOPERATIVE,
+CONSORZI DI IMPRESE ARTIGIANE, CONSORZI STABILI
+Requisiti di idoneità professionale
+a) Il requisito relativo all’iscrizione nel Registro delle Imprese oppure nell’Albo delle Imprese
+artigiane di cui al paragrafo 6.1 lett. a) deve essere posseduto dal consorzio e dalle consorziate
+indicate come esecutrici.
+Requisiti di capacità economico finanziaria e tecnico-professionale
+I consorzi di cui all’articolo 65, comma 2, lettera b) e c) del Codice, utilizzano i requisiti propri
+e, nel novero di questi, fanno valere i mezzi d’opera, le attrezzature e l’organico medio nella
+disponibilità delle consorziate che li costituiscono.
+Per i consorzi di cui all’articolo 65, comma 2, lett. d) del Codice, i requisiti di capacità tecnica e
+finanziaria sono computati cumulativamente in capo al consorzio ancorché posseduti dalle
+singole consorziate.
+Nel caso in cui un consorzio abbia estromesso o sostituito una consorziata poiché priva di un
+requisito di ordine speciale di cui all’articolo 100 del Codice, si valutano le misure adottate ai
+sensi dell’articolo 97 del Codice al fine di decidere sull’esclusione.
+7. AVVALIMENTO
+Il concorrente può avvalersi di dotazioni tecniche, risorse umane e strumentali messe a
+disposizione da uno o più operatori economici ausiliari per dimostrare il possesso dei requisiti di
+ordine speciale di cui al paragrafo 6 e/o per migliorare la propria offerta.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 18 a 51
+Nel contratto di avvalimento le parti specificano le risorse strumentali e umane che l’impresa
+ausiliaria mette a disposizione del concorrente e indicano se l’avvalimento è finalizzato ad
+acquisire un requisito di partecipazione o a migliorare l’offerta del concorrente, o se serve ad
+entrambe le finalità.
+Nel caso di avvalimento finalizzato a migliorare l’offerta, l’impresa ausiliata e l’impresa
+ausiliaria non possono partecipare alla stessa gara, pena l’esclusione di entrambi i soggetti, salvo
+che l’impresa ausiliaria non dimostri, facendo ricorso ad idoneo supporto documentale, che non
+sussistono collegamenti con l‘impresa ausiliata tali da ricondurre entrambe le imprese ad uno
+stesso centro decisionale.
+Il concorrente e l’impresa ausiliaria sono responsabili in solido nei confronti della stazione
+appaltante in relazione alle prestazioni oggetto del contratto.
+Non è consentito l’avvalimento per soddisfare i requisiti di ordine generale e dell’iscrizione alla
+Camera di commercio.
+L’impresa ausiliaria deve:
+a) possedere i requisiti previsti dall’articolo 5 e dichiararli presentando un proprio DGUE, da
+compilare nelle parti pertinenti;
+b) possedere i requisiti i di cui all’articolo 6 oggetto di avvalimento e dichiararli nel proprio
+DGUE, da compilare nelle parti pertinenti;
+c) impegnarsi, verso il concorrente che si avvale e verso la stazione appaltante, a mettere a
+disposizione, per tutta la durata dell’appalto, le risorse (riferite a requisiti di partecipazione
+e/o premiali) oggetto di avvalimento.
+Le dichiarazioni dell’ausiliaria sono allegate alla domanda di partecipazione.
+Il contratto di avvalimento, anche premiale e misto, deve essere nativo digitale e firmato
+digitalmente dalle parti.
+Qualora per l’impresa ausiliaria sussistano motivi di esclusione o laddove essa non soddisfi i
+requisiti di ordine speciale, il concorrente sostituisce l’impresa ausiliaria entro 10 giorni
+decorrenti dal ricevimento della richiesta da parte della stazione appaltante. Contestualmente il
+concorrente produce i documenti richiesti per l’avvalimento.
+Nel caso in cui l’impresa ausiliaria si sia resa responsabile di una falsa dichiarazione sul possesso
+dei requisiti, la stazione appaltante procede a segnalare all’Autorità nazionale anticorruzione il
+comportamento tenuto dall’impresa ausiliaria per consentire le valutazioni di cui all’articolo 96,
+comma 15, del Codice. L’operatore economico può indicare un’altra impresa ausiliaria nel
+termine di dieci giorni, pena l’esclusione dalla gara. La sostituzione può essere effettuata soltanto
+nel caso in cui non conduca a una modifica sostanziale dell’offerta. Il mancato rispetto del
+termine assegnato per la sostituzione comporta l’esclusione del concorrente.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 19 a 51
+8. SUBAPPALTO
+Il concorrente indica le prestazioni che intende subappaltare o concedere in cottimo. In caso di
+mancata indicazione il subappalto è vietato.
+Non può essere affidata in subappalto l’integrale esecuzione delle prestazioni oggetto del
+contratto.
+Nella domanda di partecipazione il concorrente si impegna a subappaltare alle piccole e medie
+imprese una quota non inferiore al 20 per cento delle prestazioni che intende subappaltare, oppure
+una quota inferiore, dandone nel caso adeguata motivazione con riferimento all'oggetto, alle
+caratteristiche delle prestazioni o al mercato di riferimento.
+L’aggiudicatario e il subappaltatore sono responsabili in solido nei confronti della stazione
+appaltante dell’esecuzione delle prestazioni oggetto del contratto di subappalto.
+9. REQUISITI DI PARTECIPAZIONE E CONDIZIONI DI ESECUZIONE
+L’aggiudicatario è tenuto a garantire l’applicazione del contratto collettivo nazionale e territoriale
+di cui al paragrafo 3. In alternativa, l’aggiudicatario è tenuto a garantire l’applicazione di un altro
+contratto che garantisca le stesse tutele economiche e normative per i propri lavoratori e per quelli
+in subappalto.
+Il concorrente si impegna, a pena di esclusione, in caso di aggiudicazione del contratto, ad
+assicurare:
+• una quota pari almeno al 30% delle assunzioni necessarie per l'esecuzione del contratto o
+per la realizzazione di attività ad esso connesse o strumentali di occupazione giovanile;
+• una quota pari almeno al 30% delle assunzioni necessarie per l'esecuzione del contratto o
+per la realizzazione di attività ad esso connesse o strumentali di occupazione femminile.
+Gli operatori economici che occupano un numero pari o superiore a quindici dipendenti e non
+superiore a cinquanta, non tenuti alla redazione del rapporto sulla situazione del personale, ai
+sensi dell'articolo 46 del decreto legislativo 11 aprile 2006, n. 198, sono tenuti, entro sei mesi
+dalla conclusione del contratto, a consegnare una relazione di genere sulla situazione del
+personale maschile e femminile in ognuna delle professioni ed in relazione allo stato di
+assunzioni, della formazione, della promozione professionale, dei livelli, dei passaggi di
+categoria o di qualifica, di altri fenomeni di mobilità, dell'intervento della Cassa integrazione
+guadagni, dei licenziamenti, dei prepensionamenti e pensionamenti, della retribuzione
+effettivamente corrisposta. L'operatore economico è altresì tenuto a trasmettere la relazione alle
+rappresentanze sindacali aziendali e alla consigliera e al consigliere regionale di parità.
+Gli operatori economici che occupano un numero di dipendenti pari o superiore a quindici sono
+tenuti, entro sei mesi dalla conclusione del contratto, a consegnare alla stazione appaltante una
+relazione che chiarisca l'avvenuto assolvimento degli obblighi previsti a carico delle impreseANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 20 a 51
+dalla legge 12 marzo 1999, n. 68, e illustri eventuali sanzioni e provvedimenti imposti a carico
+delle imprese nel triennio precedente la data di scadenza della presentazione delle offerte.
+L'operatore economico è altresì tenuto a trasmettere la relazione alle rappresentanze sindacali
+aziendali.
+10. GARANZIA PROVVISORIA
+L’offerta è corredata, a pena di esclusione, da una garanzia provvisoria pari al 2% del valore
+complessivo dell’appalto e precisamente di importo pari ad € 14.950,00 costituita in data certa
+anteriore al termine di presentazione delle offerte, resa a favore della presente stazione appaltante
+e sottoscritta da un soggetto legittimato a rilasciare la garanzia e ad impegnare il concorrente. Si
+applicano le riduzioni di cui all’articolo 106, comma 8 del Codice.
+La garanzia provvisoria è costituita, a scelta del concorrente sotto forma di cauzione o di
+fideiussione.
+La cauzione è costituita mediante accredito, con bonifico o con altri strumenti e canali di
+pagamento elettronici, presso il conto corrente bancario di Ancona Entrate Srl (BPER Banca
+IBAN [IBAN]).
+La fideiussione può essere rilasciata:
+− da imprese bancarie o assicurative che rispondono ai requisiti di solvibilità previsti dalle
+leggi che ne disciplinano le rispettive attività;
+− da un intermediario finanziario iscritto nell'albo di cui all'articolo 106 del decreto legislativo
+1 settembre 1993, n. 385, che svolge in via esclusiva o prevalente attività di rilascio di
+garanzie, che è sottoposto a revisione contabile da parte di una società di revisione iscritta
+nell'albo previsto dall'articolo 161 del decreto legislativo 24 febbraio 1998, n. 58; e che abbia
+i requisiti minimi di solvibilità richiesti dalla vigente normativa bancaria assicurativa.
+Gli operatori economici, prima di procedere alla sottoscrizione della garanzia, sono tenuti a
+verificare che il soggetto garante sia in possesso dell’autorizzazione al rilascio di garanzie,
+seguendo le indicazioni fornite nella Comunicazione congiunta della Banca D’Italia, dell’Istituto
+per la vigilanza sulle assicurazioni e dell’Autorità Nazionale Anticorruzione pubblicata il 18
+luglio 2025 e consultabile al seguente link: https://www.anticorruzione.it/-
+/news.garanzie.finanziarie.18.07.2025.
+La garanzia fideiussoria deve essere emessa e firmata digitalmente da un soggetto in possesso
+dei poteri necessari per impegnare il garante.
+L’operatore economico può, alternativamente:
+- presentare una garanzia fideiussoria gestita in tutte le fasi mediante ricorso ad una
+piattaforma, operante con tecnologie basate su registri distribuiti o su registri elettronici,
+conforme alle caratteristiche stabilite dall’AgID;
+- presentare una garanzia fideiussoria verificabile telematicamente presso l’emittente;ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 21 a 51
+indicando nella domanda le modalità di verifica messe a disposizione dall’emittente medesimo.
+La fideiussione deve:
+a) contenere espressa menzione dell’oggetto del contratto di appalto e del soggetto garantito;
+b) essere intestata a tutti gli operatori economici del costituito/costituendo raggruppamento
+temporaneo o consorzio ordinario o GEIE, ovvero a tutte le imprese retiste che partecipano
+alla gara ovvero, in caso di consorzi di cui all’articolo 65, comma 2 lettere b), c), d) del Codice,
+al solo consorzio;
+c) essere conforme allo schema tipo approvato con decreto del Ministro dello sviluppo
+economico del 16 settembre 2022 n. 193;
+d) avere validità per 180 giorni dalla data di presentazione dell’offerta;
+e) prevedere espressamente:
+1. la rinuncia al beneficio della preventiva escussione del debitore principale di cui
+all’articolo 1944 del Codice civile;
+2. la rinuncia ad eccepire la decorrenza dei termini di cui all’articolo 1957, secondo comma,
+del Codice civile;
+3. l’operatività della stessa entro quindici giorni a semplice richiesta scritta della stazione
+appaltante.
+f) essere corredata dall’impegno del garante a rinnovare la garanzia ai sensi dell’articolo 106,
+comma 5 del Codice, su richiesta della stazione appaltante per ulteriori 180 giorni, nel caso in
+cui al momento della sua scadenza non sia ancora intervenuta l’aggiudicazione.
+In caso di richiesta di estensione della durata e validità dell’offerta e della garanzia fideiussoria,
+il concorrente potrà produrre nelle medesime forme di cui sopra una nuova garanzia provvisoria
+del medesimo o di altro garante, in sostituzione della precedente, a condizione che abbia espressa
+decorrenza dalla data di presentazione dell’offerta.
+Ai sensi dell’articolo 106, comma 8, del Codice l’importo della garanzia è ridotto nei termini di
+seguito indicati.
+a. Riduzione del 30% in caso di possesso della certificazione di qualità conforme alle norme
+europee della serie UNI CEI ISO 9000. In caso di partecipazione in forma associata, la
+riduzione si ottiene:
+− per i soggetti di cui all’articolo 65, comma 2, lettere e), f), g), h) del Codice solo se tutti i
+soggetti che costituiscono il raggruppamento, consorzio ordinario o GEIE, o tutte le
+imprese retiste che partecipano alla gara siano in possesso della certificazione;
+− per i consorzi di cui all’articolo 65, comma 2, lettere b, c) e d) del Codice se il consorzio
+o almeno una delle imprese consorziate sia in possesso della certificazione.
+b. Riduzione del 50% in caso di partecipazione di micro, piccole e medie imprese e di
+raggruppamenti di operatori economici o consorzi ordinari costituiti esclusivamente da micro,
+piccole e medie imprese. Tale riduzione non è cumulabile con quella indicata alla lett. a).
+c. Riduzione del 10% cumulabile con quelle di cui alle precedenti lettere a) e b) in caso di
+presentazione di garanzie fideiussorie:ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 22 a 51
+− gestite mediante ricorso a piattaforme telematiche operanti con tecnologie basate su
+registri distribuiti;
+− verificabili telematicamente sul sito internet dell'emittente.
+d. Riduzione del 20% in caso di possesso di una o più delle seguenti certificazioni/marchi:
+− UNI EN ISO 14001 Sistemi di gestione ambientale;
+− UNI ISO 45001 Sistemi di gestione per la salute e sicurezza sul lavoro.
+Tale riduzione è cumulabile con quelle indicate alle lett. a), b) e c). In caso di partecipazione
+in forma associata la riduzione si ottiene:
+− per i soggetti di cui all’articolo 65, comma 2, lettere e), f), g), h) del Codice se uno dei
+soggetti che costituiscono il raggruppamento, consorzio ordinario o GEIE, o una delle
+imprese retiste che partecipano alla gara sia in possesso della certificazione;
+− per i consorzi di cui all’articolo 65, comma 2, lettere b), c), d) del Codice se il consorzio o
+una delle consorziate sia in possesso della certificazione.
+Per fruire delle riduzioni di cui all’articolo 106, comma 8 del Codice, il concorrente dichiara nella
+domanda di partecipazione il possesso delle certificazioni e inserisce copia delle certificazioni
+possedute qualora non già presenti nel fascicolo virtuale.
+11. SOPRALLUOGO
+Non previsto in relazione all’oggetto del presente appalto.
+12. PAGAMENTO DEL CONTRIBUTO A FAVORE DELL’ANAC
+I concorrenti effettuano il pagamento del contributo previsto dalla legge in favore dell’Autorità
+Nazionale Anticorruzione per un importo pari a € 77,00 secondo le modalità di cui alla delibera
+ANAC numero 598 del 30 dicembre 2024 o successiva delibera pubblicata al seguente
+https://www.anticorruzione.it/-/gestione-contributi-gara.
+Il pagamento del contributo è condizione di ammissibilità dell’offerta.
+Il pagamento è verificato prima della valutazione dell’offerta, anche in caso di inversione
+procedimentale. Qualora il pagamento non risulti dal sistema, la stazione appaltante può
+richiedere, mediante soccorso istruttorio, la regolarizzazione del pagamento. In caso di mancata
+regolarizzazione nel termine assegnato, l’offerta è dichiarata inammissibile.
+13. MODALITÀ DI PRESENTAZIONE DELL’OFFERTA E SOTTOSCRIZIONE DEI
+DOCUMENTI DI GARA
+L’offerta e la documentazione relativa alla procedura devono essere presentate esclusivamente
+attraverso la PAD “TUTTOGARE”, accessibile all’indirizzo https://anconaentrate.tuttogare.itANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 23 a 51
+Non sono considerate valide le offerte presentate attraverso modalità diverse da quelle previste
+nel presente disciplinare. L’offerta e la documentazione devono essere sottoscritte con firma
+digitale o altra firma elettronica qualificata o firma elettronica avanzata.
+Le dichiarazioni sostitutive si redigono ai sensi degli articoli 19, 46 e 47 del decreto del Presidente
+della Repubblica n. 445/2000.
+La documentazione presentata in copia viene prodotta ai sensi del decreto legislativo n. 82/05.
+Essendo la presente procedura gestita integralmente con modalità telematica, verranno
+ammesse solo le offerte firmate digitalmente presentate attraverso la piattaforma
+telematica.
+Non saranno ritenute valide offerte presentate in forma cartacea o a mezzo pec o qualsiasi
+altra modalità di presentazione.
+Per partecipare occorre:
+− collegarsi al Portale Tuttogare, https://anconaentrate.tuttogare.it e, se non registrati,
+cliccare sulla voce “Registrati” visualizzabile in homepage;
+− cliccare sulla voce “Accedi” con le credenziali ottenute in fase di registrazione;
+− visualizzare la procedura di interesse dal menù Procedura di gara presenti in
+Homepage.
+Si precisa che gli utenti già registrati al portale non devono ripetere la procedura di
+registrazione.
+L’offerta deve pervenire entro e non oltre le ore 12:00 del giorno 05/02/2027 a pena di
+irricevibilità. La PAD non accetta offerte presentate dopo la data e l’orario stabiliti come termine
+ultimo di presentazione dell’offerta.
+Oltre il termine predetto il sistema telematico non consentirà la trasmissione dell'offerta.
+Si precisa che il termine finale scade al primo secondo successivo all’orario stabilito e non al
+minuto successivo. A titolo esemplificativo: se la scadenza del termine è prevista per le ore 12:00,
+tale orario deve intendersi come 12:00:00. Sono pertanto considerate tardive, e quindi non
+accettate dal sistema, le offerte caricate o inviate dalle 12:00:01.
+Per l’individuazione di data e ora di arrivo dell’offerta fa fede l’orario registrato dalla PAD.
+Le operazioni di inserimento sulla PAD di tutta la documentazione richiesta rimangono ad
+esclusivo rischio del concorrente. Si invitano pertanto i concorrenti ad avviare tali attività con
+congruo anticipo rispetto alla scadenza prevista onde evitare la non completa e quindi mancata
+trasmissione dell’offerta entro il termine previsto.
+Qualora si verifichi un mancato funzionamento o un malfunzionamento della PAD si applica
+quanto previsto al paragrafo 1.1.
+La PAD TuttoGare non prevede limiti dimensionali predefiniti per il caricamento dei singoli file;
+tuttavia, poiché file di grandi dimensioni possono richiedere tempi tecnici di upload più lunghiANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 24 a 51
+(anche in funzione della velocità di connessione dell’utente), si raccomanda agli operatori
+economici di avviare le operazioni di caricamento della documentazione con congruo anticipo
+rispetto al termine di scadenza della gara.
+La PAD supporta i principali formati standard di documentazione e firma digitale previsti dalla
+normativa vigente (Linee Guida AgID), e in particolare accetta esclusivamente file nei seguenti
+formati:
+• Documenti: .pdf, .doc, .docx, .xls, .xlsx, .odt, .ods, .rtf, .txt;
+• Immagini: .jpg, .jpeg, .png, .tiff;
+• File firmati digitalmente: .p7m (firma CAdES), .pdf (firma PAdES), .xml (firma XAdES);
+• Archivi compressi: .zip, .rar, .7z (si precisa che i singoli file contenuti all'interno della
+cartella compressa devono rispettare i requisiti di firma digitale richiesti dal presente
+disciplinare).
+13.1. REGOLE PER LA PRESENTAZIONE DELL’OFFERTA
+Fermo restando le indicazioni tecniche riportate al paragrafo 1 e nel documento “Norme tecniche
+di utilizzo” della PAD accessibili all’indirizzo
+https://anconaentrate.tuttogare.it/norme_tecniche.php , di seguito sono indicate le modalità di
+caricamento dell’offerta nella PAD.
+L’“OFFERTA” è composta da:
+A - Documentazione amministrativa;
+B - Offerta tecnica;
+C - Offerta economica.
+L’operatore economico ha facoltà di inserire nella PAD offerte successive che sostituiscono la
+precedente, ovvero ritirare l’offerta presentata, nel periodo di tempo compreso tra la data e ora di
+inizio e la data e ora di chiusura della fase di presentazione delle offerte. La stazione appaltante
+considera esclusivamente l’ultima offerta presentata.
+Si precisa inoltre che:
+− l’offerta è vincolante per il concorrente;
+− con la trasmissione dell’offerta, il concorrente accetta tutta la documentazione di gara,
+allegati e chiarimenti inclusi.
+Al momento della ricezione delle offerte, ciascun concorrente riceve notifica della corretta
+ricezione della documentazione inviata.
+La PAD consente al concorrente di visualizzare l’avvenuta trasmissione della domanda.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 25 a 51
+Il concorrente che intenda partecipare in forma associata (per esempio raggruppamento
+temporaneo di imprese/Consorzi, sia costituiti che costituendi) in sede di presentazione
+dell’offerta indica la forma di partecipazione e indica gli operatori economici riuniti o consorziati.
+Tutta la documentazione da produrre deve essere in lingua italiana.
+L’offerta vincola il concorrente per 180 giorni dalla scadenza del termine indicato per la
+presentazione dell’offerta.
+Nel caso in cui alla data di scadenza della validità delle offerte le operazioni di gara siano ancora
+in corso, sarà richiesto agli offerenti di confermare la validità dell’offerta sino alla data indicata
+e di produrre un apposito documento attestante la validità della garanzia prestata in sede di gara
+fino alla medesima data.
+Il mancato riscontro alla richiesta della stazione appaltante entro il termine fissato da quest’ultima
+o comunque in tempo utile alla celere prosecuzione della procedura è considerato come rinuncia
+del concorrente alla partecipazione alla gara.
+Fino al giorno fissato per l’apertura delle offerte tecniche o economiche, l’operatore economico
+può effettuare, tramite la PAD, la richiesta di rettifica di un errore materiale contenuto
+rispettivamente nell’offerta tecnica o nell’offerta economica, di cui si sia avveduto dopo la
+scadenza del termine per la loro presentazione. A tal fine, richiede di potersi avvalere di tale
+facoltà.
+A seguito della richiesta, sono comunicate all’operatore economico le modalità e i tempi con cui
+procedere all’indicazione degli elementi che consentono l’individuazione dell’errore materiale e
+la sua correzione. La rettifica è operata nel rispetto della segretezza dell’offerta e non può
+comportare la presentazione di una nuova offerta, né la sua modifica sostanziale.
+Se la rettifica è ritenuta non accoglibile perché sostanziale, è valutata la possibilità di dichiarare
+l’offerta inammissibile.
+14. SOCCORSO ISTRUTTORIO
+Con la procedura di soccorso istruttorio di cui all’articolo 101 del Codice, possono essere sanate
+le carenze della documentazione trasmessa con la domanda di partecipazione ma non quelle della
+documentazione che compone l’offerta tecnica e l’offerta economica.
+Con la medesima procedura può essere sanata ogni omissione, inesattezza o irregolarità della
+domanda di partecipazione e di ogni altro documento richiesto per la partecipazione alla
+procedura di gara, con esclusione della documentazione che compone l’offerta tecnica e l’offerta
+economica. Non sono sanabili le omissioni, le inesattezze e irregolarità che rendono
+assolutamente incerta l’identità del concorrente.
+A titolo esemplificativo, si chiarisce che sono sanabili:ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 26 a 51
+- il mancato o parziale pagamento del contributo ANAC anche laddove non effettuato entro la
+scadenza del termine di presentazione delle offerte;
+- l’omessa o incompleta nonché irregolare presentazione delle dichiarazioni sul possesso dei
+requisiti di partecipazione e ogni altra mancanza, incompletezza o irregolarità della domanda;
+- la mancata produzione del contratto di avvalimento anche premiale o misto, della
+dichiarazione di impegno dell’impresa ausiliaria, della garanzia provvisoria, del mandato
+collettivo speciale o dell’impegno a conferire mandato collettivo, solo se i citati documenti
+sono preesistenti e comprovabili con data certa anteriore al termine di presentazione
+dell’offerta risultante dall’apposizione della marca temporale o da ulteriori riferimenti
+temporali equivalenti ai sensi della vigente normativa;
+- il non corretto ammontare della garanzia provvisoria;
+- l’erronea indicazione del beneficiario della garanzia provvisoria che non comporti la
+costituzione di una nuova polizza;
+- l’intestazione della garanzia provvisoria non a tutti i componenti del costituendo RTI;
+- il difetto di sottoscrizione della domanda di partecipazione, delle dichiarazioni richieste e
+dell’offerta, a condizione che la mancanza della sottoscrizione non precluda la riconoscibilità
+della provenienza dell’offerta e non comporti un’incertezza assoluta sulla stessa;
+- la mancata, incompleta o irregolare traduzione in italiano della documentazione di gara,
+quando richiesta ai sensi del paragrafo 13.
+Non sono sanabili:
+- il mancato possesso dei prescritti requisiti di partecipazione;
+- le false dichiarazioni circa il possesso dei prescritti requisiti di partecipazione;
+- la mancata indicazione nel contratto di avvalimento delle risorse messe a disposizione
+dell’ausiliario, in quanto causa di nullità del contratto di avvalimento;
+- la sottoscrizione della garanzia provvisoria da parte di un soggetto non legittimato a rilasciare
+la garanzia o non autorizzato ad impegnare il garante.
+Inoltre, si rappresenta che:
+- sono sanabili l’omessa dichiarazione sull’assolvimento degli obblighi di cui alla legge
+68/1999 e, per i concorrenti che occupano oltre cinquanta dipendenti, l’omessa presentazione
+di copia dell’ultimo rapporto periodico sulla situazione del personale maschile e femminile,
+redatto ai sensi dell’articolo 46 decreto legislativo n. 198 del 2006, e la trasmissione dello
+stesso alle rappresentanze sindacali e ai consiglieri regionali di parità, purché il rapporto sia
+stato redatto e trasmesso in data anteriore al termine per la presentazione delle offerte;ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 27 a 51
+- non è sanabile mediante soccorso istruttorio l’omesso impegno ad assicurare, in caso di
+aggiudicazione del contratto, l’assunzione di una quota di occupazione giovanile e femminile
+di cui al paragrafo 9 del presente Disciplinare.
+Ai fini del soccorso istruttorio la stazione appaltante assegna al concorrente un termine non
+inferiore a cinque e non superiore a dieci giorni, affinché siano rese, integrate o regolarizzate le
+dichiarazioni necessarie, indicando il contenuto e i soggetti che le devono rendere, nonché la
+sezione della PAD dove deve essere inserita la documentazione richiesta.
+In caso di inutile decorso del termine, se la mancata allegazione, integrazione o regolarizzazione
+riguarda la domanda di partecipazione, il DGUE o ogni altro documento richiesto
+necessariamente ai fini della partecipazione alla gara, la stazione appaltante procede
+all’esclusione del concorrente dalla procedura.
+Restano salvi i casi, che non riguardano un requisito necessario ai fini della partecipazione, come
+la mancata produzione del contratto di avvalimento premiale, che non comporta l’esclusione ma
+la mancata attribuzione del corrispondente punteggio premiale.
+Ove il concorrente produca dichiarazioni o documenti non perfettamente coerenti con la richiesta,
+la stazione appaltante può chiedere ulteriori precisazioni o chiarimenti, limitati alla
+documentazione presentata in fase di soccorso istruttorio, fissando un termine a pena di
+esclusione.
+La stazione appaltante può sempre chiedere chiarimenti sui contenuti dell’offerta tecnica e
+dell’offerta economica e su ogni loro allegato. L’operatore economico è tenuto a fornire risposta
+nel termine di 5 giorni. I chiarimenti resi dall’operatore economico non possono modificare il
+contenuto dell’offerta.
+15. DOMANDA DI PARTECIPAZIONE E DOCUMENTAZIONE AMMINISTRATIVA
+L’operatore economico utilizza la PAD di gara per compilare o allegare la seguente
+documentazione:
+1) domanda di partecipazione;
+2) documento di gara unico europeo DGUE;
+3) eventuale procura;
+4) garanzia provvisoria;
+5) eventuali certificazioni per la riduzione della garanzia provvisoria;
+6) copia informatica della ricevuta di avvenuto pagamento del contributo all’ANAC;
+7) documentazione in caso di avvalimento di cui al punto 15.4;
+8) documentazione ulteriore per i soggetti associati di cui al punto 15.5;ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 28 a 51
+9) pagamento marca da bollo su domanda di partecipazione.
+La mancata allegazione di uno o più dei citati documenti negli appositi slot contrassegnati come
+obbligatori viene segnalata dalla PAD con un alert all’operatore economico interessato e
+comporta l’impossibilità di procedere con l’invio della documentazione amministrativa. Si
+precisa che la PAD esegue esclusivamente un controllo formale sull'avvenuto caricamento del
+file e sulla validità tecnica della firma digitale, restando a esclusivo carico del concorrente la
+verifica della correttezza, completezza e conformità sostanziale del contenuto dei documenti
+caricati.
+15.1. DOMANDA DI PARTECIPAZIONE ED EVENTUALE PROCURA
+La domanda di partecipazione è redatta secondo il modello predisposto dalla stazione appaltante.
+In conformità alla vigente normativa in tema di utilizzo di sistemi di intelligenza artificiale, nella
+domanda il concorrente è tenuto a dichiarare:
+• se nell’elaborazione dell’offerta tecnica si è avvalso dei sistemi di intelligenza artificiale,
+garantendo che l’uso di tali sistemi è avvenuto nel pieno rispetto del Regolamento UE
+2024/1689, della legge n. 132 del 2025 e della vigente normativa sul trattamento e protezione
+dei dati (Regolamento UE 2016/679, decreto legislativo 196/2003);
+• se, in caso di aggiudicazione dell’appalto, si avvarrà di sistemi di intelligenza artificiale ai
+fini dell’esecuzione della prestazione impegnandosi ad assicurare il rispetto delle medesime
+condizioni e garantendo l’osservanza del medesimo Regolamento UE 2024/1689, della legge
+n. 132 del 2025 e della normativa sul trattamento e protezione dei dati.
+La domanda e le relative dichiarazioni sono sottoscritte secondo le modalità di cui al precedente
+paragrafo 13:
+− dal concorrente che partecipa in forma singola;
+− nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE costituiti, dalla
+mandataria/capofila;
+− nel caso di raggruppamento temporaneo o consorzio ordinario o GEIE non ancora costituiti,
+da tutti i soggetti che costituiranno il raggruppamento o il consorzio o il gruppo;
+− nel caso di aggregazioni di retisti:
+a. se la rete è dotata di un organo comune con potere di rappresentanza e con soggettività
+giuridica, ai sensi dell’articolo 3, comma 4-quater, del decreto-legge 10 febbraio 2009, n.
+5, la domanda di partecipazione deve essere sottoscritta dal solo operatore economico che
+riveste la funzione di organo comune;
+b. se la rete è dotata di un organo comune con potere di rappresentanza ma è priva di
+soggettività giuridica, ai sensi dell’articolo 3, comma 4-quater, del decreto-legge 10
+febbraio 2009, n. 5, la domanda di partecipazione deve essere sottoscritta dall’impresaANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 29 a 51
+che riveste le funzioni di organo comune nonché da ognuno dei retisti che partecipa alla
+gara;
+c. se la rete è dotata di un organo comune privo del potere di rappresentanza o se la rete è
+sprovvista di organo comune, oppure se l’organo comune è privo dei requisiti di
+qualificazione richiesti per assumere la veste di mandataria, la domanda di partecipazione
+deve essere sottoscritta dal retista che riveste la qualifica di mandatario, ovvero, in caso
+di partecipazione nelle forme del raggruppamento da costituirsi, da ognuno dei retisti che
+partecipa alla gara.
+− nel caso di consorzio di cooperative e imprese artigiane o di consorzio stabile di cui
+all’articolo 65, comma 2, lettera b), c) e d) del Codice, la domanda è sottoscritta digitalmente
+dal consorzio medesimo.
+La domanda e le relative dichiarazioni sono firmate dal legale rappresentante del concorrente o
+da un suo procuratore munito della relativa procura. In tal caso, il concorrente allega alla
+domanda copia conforme all’originale della procura. Non è necessario allegare la procura se dalla
+visura camerale del concorrente risulti l’indicazione espressa dei poteri rappresentativi conferiti
+al procuratore.
+La domanda di partecipazione deve essere presentata nel rispetto di quanto stabilito dal Decreto
+del Presidente della Repubblica n. 642/72 in ordine all’assolvimento dell’imposta di bollo. Il
+pagamento della suddetta imposta del valore di € 16,00 viene effettuato tramite F24, bollo
+virtuale previa autorizzazione rilasciata dall’Agenzia delle Entrate o tramite il servizio @e.bollo
+dell'Agenzia delle Entrate o per gli operatori economici esteri tramite il pagamento del tributo
+con bonifico utilizzando il codice Iban [IBAN] e specificando nella
+causale la propria denominazione, codice fiscale (se presente) e gli estremi dell'atto a cui si
+riferisce il pagamento.
+A comprova del pagamento, il concorrente allega la ricevuta di pagamento elettronico ovvero del
+bonifico bancario.
+In alternativa il concorrente può acquistare la marca da bollo da euro 16,00 ed inserire il suo
+numero seriale all'interno della dichiarazione contenuta nell'istanza telematica e allegare,
+obbligatoriamente, copia del contrassegno in formato .pdf. Il concorrente si assume ogni
+responsabilità in caso di utilizzo plurimo dei contrassegni.
+In caso di raggruppamento temporaneo, consorzio ordinario, aggregazione di retisti, GEIE, il
+concorrente fornisce i dati identificativi (ragione sociale, codice fiscale, sede) e il ruolo di ciascun
+partecipante.
+In caso di consorzio di cooperative, consorzio imprese artigiane o di consorzio stabile di cui
+all’articolo 65, comma 2, lettera b), c), d) del Codice, il consorzio indica il consorziato per il
+quale concorre alla gara.
+Inoltre, all'interno della domanda di partecipazione il concorrente è tenuto a inserire le
+dichiarazioni relative ai soggetti di cui all'art. 94, comma 3 del Codice, l'impegno a non
+partecipare in forme multiple alla medesima procedura e l'incondizionata accettazione delleANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 30 a 51
+regole di gara. Vengono altresì richieste le attestazioni relative all'applicazione del CCNL di
+settore (con relativo codice alfanumerico ai sensi del d.l. 76/20), l'osservanza del codice di
+comportamento aziendale e il consenso al trattamento dei dati personali (punto 29). Per i
+concorrenti esteri privi di stabile organizzazione in Italia, si richiedono i dati fiscali identificativi
+e l'impegno a nominare un rappresentante fiscale ai sensi del DPR 633/72.
+15.2. DICHIARAZIONI DA RENDERE A CURA DEGLI OPERATORI ECONOMICI
+AMMESSI AL CONCORDATO PREVENTIVO CON CONTINUITÀ AZIENDALE DI
+CUI ALL’ARTICOLO 372 DEL DECRETO LEGISLATIVO 12 GENNAIO 2019, N. 14
+Nella domanda di partecipazione, il concorrente dichiara ai sensi degli articoli 46 e 47 del decreto
+del Presidente della Repubblica n. 445/2000 gli estremi del provvedimento di ammissione al
+concordato e del provvedimento di autorizzazione a partecipare alle gare, nonché dichiara che le
+altre imprese aderenti al raggruppamento non sono assoggettate ad una procedura concorsuale,
+ai sensi dell’articolo 95, commi 4 e 5, del decreto legislativo n. 14/2019.
+Il concorrente presenta una relazione di un professionista in possesso dei requisiti di cui
+all'articolo 2, comma 1, lettera o) del decreto legislativo succitato che attesta la conformità al
+piano e la ragionevole capacità di adempimento del contratto.
+15.3. DICHIARAZIONI DA RENDERE NEL DGUE
+Il Documento di gara unico europeo (DGUE) è da compilare direttamente sulla piattaforma. La
+PAD è integrata con un compilatore online del Documento di Gara Unico Europeo. L’operatore
+economico visualizza il relativo comando nel pannello di partecipazione della gara di interesse,
+dopo aver effettuato l’accesso nella propria area riservata.
+Le dichiarazioni in ordine all’insussistenza delle cause automatiche di esclusione di cui
+all’articolo 94 commi 1 e 2 del Codice sono rese dall’operatore economico nel DGUE, redatto
+digitalmente a sistema, in relazione a tutti i soggetti indicati al comma 3.
+Le dichiarazioni in ordine all’insussistenza delle cause non automatiche di esclusione di cui
+all’articolo 98, comma 3, lettere g) ed h) del Codice sono rese dall’operatore economico in
+relazione ai soggetti di cui al punto precedente.
+Le dichiarazioni in ordine all’insussistenza delle altre cause di esclusione sono rese in relazione
+all’operatore economico.
+Con riferimento alle cause di esclusione di cui all’articolo 95 del Codice, il concorrente dichiara:
+- le gravi infrazioni di cui all’articolo 95, comma 1, lettera a) del Codice commesse nei tre anni
+antecedenti la data di pubblicazione del bando di gara;
+- gli atti e i provvedimenti indicati all’articolo 98 comma 6 del codice emessi nei tre anni
+antecedenti la data di pubblicazione del bando di garaANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 31 a 51
+- tutti gli altri comportamenti di cui all’articolo 98 del Codice, commessi nei tre anni antecedenti
+la data di pubblicazione del bando di gara.
+La dichiarazione di cui sopra deve essere resa anche nel caso di impugnazione in giudizio dei
+relativi provvedimenti, fatta eccezione per la fattispecie di cui all’ articolo 98, comma 3, lett. e),
+per la quale va resa soltanto in caso di accertamento definitivo della violazione.
+L’operatore economico dichiara la sussistenza delle cause di esclusione che si sono verificate
+prima della presentazione dell’offerta e indica le misure di self-cleaning adottate, oppure
+dimostra l’impossibilità di adottare tali misure prima della presentazione dell’offerta.
+L’operatore economico adotta le misure di self-cleaning che è stato impossibilitato ad adottare
+prima della presentazione dell’offerta e quelle relative a cause di esclusione che si sono verificate
+dopo tale momento.
+Se l’operatore economico omette di comunicare alla stazione appaltante la sussistenza dei fatti e
+dei provvedimenti che possono costituire una causa di esclusione ai sensi degli articoli 94 e 95
+del Codice e detti fatti o provvedimenti non risultino nel FVOE, il triennio inizia a decorrere dalla
+data in cui la stazione appaltante ha acquisito gli stessi, anziché dalla commissione del fatto o
+dall’adozione del provvedimento.
+Una volta terminata la compilazione del DGUE a sistema, la PAD mette a disposizione sia il
+formato PDF, sia quello XML del DGUE compilato. L’operatore economico deve:
+1. scaricarlo nel formato richiesto dalla Stazione Appaltante;
+2. sottoscriverlo con firma digitale con le modalità richieste dalla Stazione Appaltante;
+3. ricaricarlo a sistema in corrispondenza della Busta Amministrativa.
+15.4. DOCUMENTAZIONE IN CASO DI AVVALIMENTO
+L’impresa ausiliaria rende le dichiarazioni sul possesso dei requisiti di ordine generale mediante
+compilazione dell’apposita sezione del DGUE.
+Il concorrente, per ciascuna ausiliaria, allega:
+1) il consenso al trattamento dei dati tramite il fascicolo virtuale, nel rispetto di quanto
+previsto dal codice in materia di protezione dei dati personali, di cui al decreto legislativo
+30 giugno 2003, n. 196, ai fini della verifica del possesso dei requisiti dichiarati;
+2) la dichiarazione di avvalimento;
+3) il contratto di avvalimento, anche misto.
+15.5. DOCUMENTAZIONE ULTERIORE PER I SOGGETTI ASSOCIATI
+Per i raggruppamenti temporanei già costituitiANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 32 a 51
+- copia del mandato collettivo irrevocabile con rappresentanza conferito alla mandataria per atto
+pubblico o scrittura privata autenticata;
+- dichiarazione delle parti del servizio/fornitura, ovvero della percentuale in caso di
+servizio/forniture indivisibili, che saranno eseguite dai singoli operatori economici riuniti.
+Per i consorzi ordinari o GEIE già costituiti
+- copia dell’atto costitutivo e dello statuto del consorzio o GEIE, con indicazione del soggetto
+designato quale capofila;
+- dichiarazione sottoscritta delle parti del servizio/fornitura, ovvero la percentuale in caso di
+servizi/forniture indivisibili, che saranno eseguite dai singoli operatori economici consorziati.
+Per i raggruppamenti temporanei o consorzi ordinari o GEIE non ancora costituiti
+- dichiarazioni rese da ciascun concorrente, attestanti:
+a. a quale operatore economico, in caso di aggiudicazione, sarà conferito mandato speciale con
+rappresentanza o funzioni di capogruppo;
+b. l’impegno, in caso di aggiudicazione, ad uniformarsi alla disciplina vigente con riguardo ai
+raggruppamenti temporanei o consorzi o GEIE ai sensi dell’articolo 68 del Codice
+conferendo mandato collettivo speciale con rappresentanza all’impresa qualificata come
+mandataria che stipulerà il contratto in nome e per conto delle mandanti/consorziate;
+c. le parti del servizio/fornitura, ovvero la percentuale in caso di servizio/forniture indivisibili,
+che saranno eseguite dai singoli operatori economici riuniti o consorziati.
+Per le aggregazioni di retisti: se la rete è dotata di un organo comune con potere di
+rappresentanza e soggettività giuridica
+- copia del contratto di rete, con indicazione dell’organo comune che agisce in rappresentanza
+della rete.
+- dichiarazione che indichi per quali imprese la rete concorre;
+- dichiarazione sottoscritta con firma digitale delle parti del servizio o della fornitura, ovvero la
+percentuale in caso di servizi/forniture indivisibili, eseguite dai singoli operatori economici
+aggregati in rete.
+Per le aggregazioni di retisti: se la rete è dotata di un organo comune con potere di
+rappresentanza ma è priva di soggettività giuridica
+- copia del contratto di rete;
+- copia del mandato collettivo irrevocabile con rappresentanza conferito all’organo comune;
+- dichiarazione delle parti del servizio o della fornitura, ovvero la percentuale in caso di
+servizi/forniture indivisibili, eseguite dai singoli operatori economici aggregati in rete.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 33 a 51
+Per le aggregazioni di imprese aderenti al contratto di rete: se la rete è dotata di un organo
+comune privo del potere di rappresentanza o se la rete è sprovvista di organo comune,
+ovvero, se l’organo comune è privo dei requisiti di qualificazione richiesti, partecipa nelle
+forme del raggruppamento temporaneo di imprese costituito o costituendo
+- in caso di raggruppamento temporaneo di imprese costituito:
+- copia del contratto di rete;
+- copia del mandato collettivo irrevocabile con rappresentanza conferito alla mandataria;
+- dichiarazione delle parti del servizio o della fornitura, ovvero la percentuale in caso di
+servizi/forniture indivisibili, eseguite dai singoli operatori economici aggregati in rete;
+- in caso di raggruppamento temporaneo di imprese costituendo:
+- copia del contratto di rete;
+- dichiarazioni, rese da ciascun concorrente aderente all’aggregazione di rete, attestanti:
+a. a quale concorrente, in caso di aggiudicazione, sarà conferito mandato speciale con
+rappresentanza o funzioni di capogruppo;
+b. l’impegno, in caso di aggiudicazione, ad uniformarsi alla disciplina vigente in materia di
+raggruppamenti temporanei;
+c. le parti del servizio o della fornitura, ovvero la percentuale in caso di servizi/forniture
+indivisibili, eseguite dai singoli operatori economici aggregati in rete.
+Per i consorzi di cui all’art. 65, comma 2, lett. b), c) e d) del Codice
+- DGUE compilato e sottoscritto da ciascuna consorziata esecutrice e da ciascuna consorziata
+che presta i requisiti;
+- dichiarazione resa da ciascuna consorziata esecutrice e da ciascuna consorziata che presta i
+requisiti, attestante:
+a. (in caso di adozione di misure di self-cleaning)
+a.1 di avere inserito nel FVOE la relazione che illustra le misure di self cleaning adottate
+in relazione alle cause di esclusione verificate prima della presentazione della presente
+domanda e di aver indicato nel DGUE, il riferimento al documento caricato nel FVOE;
+(o, in alternativa)
+a.2 di essere stato impossibilitato ad adottare misure di self cleaning per i motivi indicati
+nella dichiarazione stessa e di impegnarsi ad adottare misure idonee e a comunicare le
+stesse tempestivamente e comunque prima dell’aggiudicazione;
+b. (in caso di sottoposizione a concordato preventivo con continuità aziendale)
+- che il provvedimento di ammissione al concordato è stato emesso nella data e
+dall’autorità indicate nella dichiarazione;ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 34 a 51
+- che il provvedimento di autorizzazione a partecipare alle gare è stato emesso nella
+data e dall’autorità indicate nella dichiarazione;
+c. (in caso di sottoposizione a sequestro o confisca ai sensi dell'articolo 240-bis del codice
+penale o degli articoli 20 e 24 del decreto legislativo 6 settembre 2011, n. 159, e
+affidamento a custode o amministratore giudiziario o finanziario. La dichiarazione è resa
+per gli effetti dell’articolo 96, comma 13, del codice)
+- che è stato emesso il provvedimento (indicandone tipologia, data e autorità
+emittente) di sottoposizione a sequestro o confisca ai sensi dell'articolo 240-bis del
+codice penale o degli articoli 20 e 24 del decreto legislativo 6 settembre 2011, n.
+159, e affidamento a custode o amministratore giudiziario o finanziario);
+d. (solo per i consorzi stabili) di non partecipare a più di un consorzio stabile;
+e. di non partecipare alla medesima gara contemporaneamente in forme diverse
+(singola/associata, in più forme associate, in forma singola e quale consorziato esecutore
+di un consorzio) e come impresa ausiliaria di altro concorrente che sia ricorso
+all’avvalimento per migliorare la propria offerta;
+(o, in alternativa)
+f. di partecipare in più di una forma, (indicando quali) e di aver inserito nel FVOE idonea
+documentazione atta a dimostrare che la circostanza non ha influito sulla gara, né è idonea
+a incidere sulla capacità di rispettare gli obblighi contrattuali;
+(o, in alternativa)
+g. di avere prestato risorse, in qualità di impresa ausiliaria, al concorrente (indicandone il
+nominativo), che se ne è avvalso ai fini del miglioramento dell’offerta, e inserisce nel
+FVOE idonea documentazione atta a dimostrare che non sussistono collegamenti tali da
+ricondurre entrambe le imprese allo stesso centro decisionale;
+h. di prestare il consenso al trattamento dei dati tramite il FVOE, nel rispetto di quanto
+previsto dal D.lgs. 196 del 30 giugno 2003, ai fini della verifica da parte della stazione
+appaltante del possesso dei requisiti dichiarati.
+16. OFFERTA TECNICA
+L’operatore economico inserisce la documentazione relativa all’offerta tecnica nella PAD.
+L’offerta è firmata secondo le modalità previste al precedente paragrafo 13 e deve contenere, i
+seguenti documenti:
+a) RELAZIONE TECNICA DEI SERVIZI OFFERTI.
+La Relazione contiene una proposta tecnico-organizzativa che sviluppa i criteri e sub-criteri di
+valutazione indicati nella tabella di cui al successivo paragrafo 18.1, descrivendo il progetto di
+fornitura e servizi collegati che intende offrire o organizzare in caso di aggiudicazione; inoltre,
+dovrà conservare la numerazione progressiva che identifica le singole voci per consentire
+l’agevole e puntuale riscontro degli obiettivi e delle evidenze specifiche richieste.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 35 a 51
+La Relazione deve essere redatta in italiano e non dovrà superare indicativamente le 30 facciate
+in formato A/4, carattere Times New Roman, dimensione 12 (esclusi copertina, indice ed
+eventuali allegati tecnici/certificazioni). In particolare, nella trattazione saranno valutati il livello
+di dettaglio, la chiarezza, l’esaustività e l’originalità della trattazione, la funzionalità, la coerenza
+con il progetto, la concretezza e la fruibilità delle soluzioni proposte, allegando eventuale
+modulistica/elaborati.
+L’offerta tecnica deve rispettare, pena l’esclusione dalla procedura di gara, i requisiti minimi
+essenziali e inderogabili stabiliti nei documenti di gara (erogazione SaaS web-native,
+qualificazione Cloud ACN, conformità GDPR/ACN, tempistiche di avvio/migrazione e livelli
+minimi di SLA), nel rispetto del principio di equivalenza; le ulteriori specifiche funzionali e non
+funzionali (RF e RNF) di cui al Paragrafo 20.1 del Capitolato Tecnico costituiscono parametri di
+valutazione qualitativa dell'offerta ai fini dell'attribuzione dei punteggi.
+b) DICHIARAZIONE CONTENENTE LE RAGIONI DELL’OSCURAMENTO
+(EVENTUALE)
+L’operatore economico che intende avanzare richiesta di oscuramento di parte dell’offerta tecnica
+carica sulla PAD, mediante l’apposita funzionalità prevista in corrispondenza dei singoli
+documenti tecnici, la versione oscurata delle parti che ritiene riservate in quanto costituenti
+segreti tecnici o commerciali, anche risultanti da scoperte, innovazioni, progetti tutelati da titoli
+di proprietà industriale, nonché di contenuto altamente tecnologico, e allega nell’apposito slot
+dedicato una dichiarazione firmata digitalmente contenente le ragioni della richiesta. Resta ferma
+la facoltà della stazione appaltante di valutare la fondatezza delle motivazioni addotte e di
+chiedere al concorrente di dimostrare la tangibile sussistenza di eventuali segreti tecnici e
+commerciali.
+c) DEMO DIMOSTRATIVA DELLE FUNZIONALITA’ PROPOSTE
+La DEMO sarà utilizzata dalla Commissione giudicatrice per verificare in concreto la
+rispondenza funzionale e la facilità d'uso di quanto descritto nella Relazione tecnica, nonché per
+l'attribuzione del punteggio previsto al Criterio 4 della tabella di cui al paragrafo 18.1.
+A tal fine, all’interno della busta telematica “OFFERTA TECNICA”, il concorrente deve indicare
+in un apposito documento (o paragrafo dedicato della Relazione):
+• l’URL dell’ambiente Demo web-native;
+• le credenziali di accesso (login e password) con profili abilitati sia lato operatore back-office/front-office sia lato portale contribuente.
+L’ambiente Demo deve rimanere attivo, accessibile in autonomia dalla Commissione giudicatrice
+e invariato nella sua configurazione funzionale dal momento della presentazione dell’offerta fino
+alla conclusione della procedura di gara.
+Inoltre, durante la fase di valutazione delle offerte tecniche, ciascun concorrente ammesso sarà
+convocato dalla Commissione giudicatrice (con preavviso di almeno 5 giorni lavorativi tramiteANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 36 a 51
+la PAD TuttoGare / PEC) per eseguire una sessione pratica dimostrativa (DEMO) della durata
+massima di 2 (due) ore presso la sede di Ancona Entrate S.r.l. (ovvero in modalità
+videoconferenza registrata, secondo quanto sarà indicato nella lettera di convocazione). La
+partecipazione alla sessione dimostrativa è obbligatoria ai fini della valutazione del Criterio 4.
+Nel corso della sessione dimostrativa, il concorrente dovrà illustrare dal vivo il funzionamento
+della piattaforma proposta simulando i seguenti casi d’uso operativi:
+1. inserimento di un nuovo contribuente ai fini TARI;
+2. inserimento di una dichiarazione di iscrizione, di variazione e di cessazione TARI;
+3. gestione di un atto di accertamento esecutivo (variazione, accertamento con adesione,
+contraddittorio, applicazione delle sanzioni con cumulo materiale/giuridico);
+4. ravvedimento operoso;
+5. annullamento di un atto;
+6. verifica dell’operatività dello Sportello Telematico del Contribuente con simulazione di
+accesso tramite SPID/CIE: presentazione di comunicazione/dichiarazione di variazione,
+consultazione dell'estratto conto pagamenti effettuati e dovuti, e simulazione di pagamento
+contestuale tramite nodo PagoPA;
+7. iter istruttorio completo per il rilascio di un’autorizzazione amministrativa in concessione
+(occupazione suolo pubblico / impianti pubblicitari / ordinanze sindacali / gestione SCIA) con
+calcolo integrato del Canone Unico Patrimoniale (CUP) e gestione dei fitti/canoni
+patrimoniali;
+8. prenotazione on-line delle affissioni e generazione del pagamento anche contestuale;
+9. consultazione del cruscotto direzionale / Business Intelligence per l’analisi delle riscossioni
+su più dimensioni di analisi (tributo, anno di competenza, tipologia di entrata);
+10. acquisizione di un’istanza cartacea o digitale, inserimento a sistema, protocollazione
+informatica e predisposizione per la conservazione digitale a norma.
+d) DOCUMENTAZIONE PER L’ATTRIBUZIONE DEI PUNTEGGI TABELLARI
+(EVENTUALE)
+Ai fini dell’attribuzione dei punteggi tabellari di cui ai sub-criteri 2.4, 3.4 e 3.5 della tabella del
+paragrafo 18.1, il concorrente allega copia delle seguenti certificazioni in corso di validità,
+rilasciate da organismi di valutazione della conformità accreditati:
+• certificazioni ISO/IEC 27017 e/o ISO/IEC 27018 (sub-criterio 2.4);
+• certificazioni ISO/IEC 20000-1 e/o ISO 22301 (sub-criterio 3.4);
+• certificazione della Parità di Genere UNI/PdR 125:2022 (sub-criterio 3.5).ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 37 a 51
+La mancata allegazione non comporta l’esclusione dalla gara, bensì la mancata attribuzione del
+relativo punteggio premiale.
+e) IMPEGNO IN MATERIA DI PARI OPPORTUNITÀ GENERAZIONALI E DI GENERE
+L’operatore economico dichiara di assumersi l’obbligo, in caso di aggiudicazione del contratto,
+di assicurare all’occupazione giovanile una quota pari almeno al 30% e all’occupazione
+femminile una quota pari almeno al 30% delle assunzioni necessarie per l’esecuzione del
+contratto o per la realizzazione di attività ad esso connesse o strumentali, secondo quanto indicato
+al paragrafo 9.
+17. OFFERTA ECONOMICA
+L’operatore economico inserisce, a pena di esclusione, la documentazione economica, nella PAD
+secondo le modalità indicate nel documento “Norme tecniche di utilizzo” della PAD accessibili
+all’indirizzo https://anconaentrate.tuttogare.it/norme_tecniche.php e di quanto portato a
+conoscenza degli utenti tramite le comunicazioni sulla Piattaforma.
+L’offerta economica, compilata conformemente al form della piattaforma, in formato pdf e
+firmata secondo le modalità di cui al precedente paragrafo 13, deve indicare, a pena di esclusione,
+i seguenti elementi:
+a) RIBASSO PERCENTUALE da applicarsi sull’importo posto a base di gara, al netto di Iva,
+nonché dei costi della sicurezza dovuti a rischi da interferenze.
+Verranno prese in considerazione fino a 3 cifre decimali.
+b) GLI ONERI AZIENDALI RELATIVI ALLA SALUTE ED ALLA SICUREZZA SUI
+LUOGHI DI LAVORO.
+c) I COSTI DELLA MANODOPERA.
+Nel caso di costi della manodopera inferiori a quelli stimati dalla stazione appaltante,
+l’operatore economico può anticipare nell’offerta economica le motivazioni del ribasso
+derivanti da una più efficiente organizzazione aziendale o da sgravi contributivi che non
+comportano penalizzazioni per la manodopera, allegando i relativi giustificativi. La mancata
+anticipazione di motivazioni e/o giustificativi non costituisce causa di esclusione;
+d) DICHIARAZIONE DI EQUIVALENZA DELLE TUTELE DI CUI ALL’ART.11, COMMA
+4, DEL CODICE. La mancata anticipazione della dichiarazione di equivalenza delle tutele
+non costituisce causa di esclusione.
+Sono inammissibili le offerte economiche che superino l’importo a base d’asta.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 38 a 51
+18. CRITERIO DI AGGIUDICAZIONE
+L’appalto è aggiudicato in base al criterio dell’offerta economicamente più vantaggiosa
+individuata sulla base del miglior rapporto qualità/prezzo.
+La valutazione dell’offerta tecnica e dell’offerta economica è effettuata in base ai seguenti
+punteggi.
+PUNTEGGIO MASSIMO
+Offerta tecnica 80
+Offerta economica 20
+TOTALE 100
+18.1. CRITERI DI VALUTAZIONE DELL’OFFERTA TECNICA
+Il punteggio dell’offerta tecnica è attribuito sulla base dei criteri di valutazione elencati nella
+sottostante tabella con la relativa ripartizione dei punteggi.
+Nella colonna identificata con la lettera D vengono indicati i “Punteggi discrezionali”, vale a dire
+i punteggi il cui coefficiente è attribuito in ragione dell’esercizio della discrezionalità spettante
+alla commissione giudicatrice.
+Nella colonna identificata con la lettera Q vengono indicati i “Punteggi quantitativi”, vale a dire
+i punteggi il cui coefficiente è attribuito mediante applicazione di una formula matematica.
+Nella colonna identificata dalla lettera T vengono indicati i “Punteggi tabellari”, vale a dire i
+punteggi fissi e predefiniti che saranno attribuiti o non attribuiti in ragione dell’offerta o mancata
+offerta di quanto specificamente richiesto.
+Tabella dei criteri discrezionali (D), quantitativi (Q) e tabellari (T) di valutazione dell’offerta
+tecnica
+N. Criteri di valutazione Punti
+Max Sub-criteri di valutazione e elementi motivazionali Punti D
+Punti
+Q
+Punti
+T
+1
+SEZIONE I – FUNZIONI
+DI BASE E
+ARCHITETTURA
+APPLICATIVA (Rif. Par.
+1.1 e Art. 20.1 – Sez. A
+Capitolato)
+26
+1.1 Architettura web-native, usabilità e base dati
+unica
+6 - -
+Completezza e intuitività dell'interfaccia web-native,
+gestione storica dei dati, profilazione granulare e
+facilità di configurazione parametrica alle novità
+normative.
+1.2 Gestione entrate tributarie (IMU, TARI, CUP,
+Imposta di Soggiorno)
+8 - - Efficacia degli automatismi di calcolo, incrocio
+banche dati (catasto, ANPR, utenze), gestione
+ARERA (TARI) e bonifica posizioni.
+1.3 Gestione entrate extratributarie, autorizzazioni
+e concessioni 6 - -ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 39 a 51
+Completezza del workflow istruttorio per il
+rilascio/rinnovo delle autorizzazioni e concessioni
+(suolo pubblico, pubblicità, passi carrabili)
+1.4 Gestione accertamento esecutivo e riscossione
+coattiva:
+Efficacia degli strumenti per l'emissione di 6 - -
+accertamenti esecutivi, rateizzazioni, discarichi e
+gestione delle procedure cautelari ed esecutive (fermi,
+ipoteche, pignoramenti).
+2
+SEZIONE II –
+FUNZIONI
+AVANZATE,
+INTEROPERABILITÀ E
+SICUREZZA (Rif. Par.
+1.1, 2, 12-15, 20.1 – Sez.
+A/B Capitolato)
+24
+2.1 Sportello Telematico del Contribuente
+8 - - Completezza delle funzioni self-service per
+cittadini/imprese (SPID/CIE/CNS, istanze online,
+agende appuntamenti) e dei servizi online.
+2.2 Interoperabilità con ecosistemi nazionali e
+gestionali aziendali
+8 - -
+Qualità e nativezza delle integrazioni con PagoPA,
+App IO, SEND, PDND e con gli applicativi gestionali,
+compreso il Protocollo informatico (Maggioli) in uso
+presso Ancona Entrate, EntraNext, Babylon/Ishtar,
+Contabilità.
+2.3 Sicurezza Cloud, Disaster Recovery e Business
+Continuity
+Solidità delle misure di sicurezza logica/applicativa, 6 - -
+qualificazione Cloud ACN, piani di DR/BC e
+strumenti di exit strategy / portabilità dei dati (anti
+lock-in).
+2.4 Certificazioni specifiche per la sicurezza e la
+protezione dei dati in Cloud
+2
+Possesso di certificazioni volontarie accreditate
+coerenti con l'erogazione SaaS (art. 108, comma 4
+D.lgs. 36/2023):
+• ISO/IEC 27017 (sicurezza servizi Cloud): 1 punto;
+• ISO/IEC 27018 (protezione dati personali PII nel
+Cloud): 1 punto.
+(I due punteggi sono cumulabili fino a un massimo di
+2 punti; assenza = 0 punti).
+3
+SEZIONE III – PIANO
+DI LAVORO,
+MIGRAZIONE,
+FORMAZIONE E SLA
+(Rif. Par. 3, 4, 5, 10 e 20.1
+Capitolato)
+18
+3.1 Piano di migrazione dall'ecosistema Advanced
+Systems S.p.A.
+Metodologia, strumenti di bonifica/quadratura e 6 - -
+garanzie di integrità referenziale nella migrazione da
+IMU++, TARI++, CUP++, Prunes, Nodo, Tourist tax,
+Webcat++, Persone, LinkMate, IUC++.
+3.2 Organizzazione, Project Management e Piano
+di Formazione 6 - -ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 40 a 51
+Qualità ed esperienza del gruppo di lavoro dedicato,
+efficacia del modello di Project Management e
+articolazione del piano formativo (in aula e on the job)
+per operatori e funzionari.
+3.3 Miglioramento dei Livelli di Servizio (SLA)
+rispetto ai minimi di Capitolato
+3 - - Riduzione dei tempi di presa in carico e ripristino dei
+malfunzionamenti bloccanti e miglioramento dei
+parametri di Uptime / RPO / RTO.
+3.4 Certificazione dei sistemi di gestione dei servizi
+IT (ISO/IEC 20000-1) e Business Continuity (ISO
+22301)
+2
+Possesso di certificazioni volontarie accreditate
+relative alla qualità dell'assistenza IT e continuità
+operativa:
+• ISO/IEC 20000-1 (IT Service Management): 1
+punto;
+• ISO 22301 (Business Continuity Management): 1
+punto.
+(I due punteggi sono cumulabili fino a un massimo di
+2 punti; assenza = 0 punti).
+3.5 Possesso della Certificazione della Parità di
+Genere (UNI/PdR 125:2022)
+Criterio premiale tabellare obbligatorio ai sensi - - 1
+dell'art. 108, comma 7 del D.lgs. 36/2023 e Delibera
+ANAC 148/2026): possesso = 1 punto; assenza = 0
+punti.
+4
+SEZIONE IV – PROVA
+PRATICA DI
+DIMOSTRAZIONE
+(DEMO) (Rif. Par. 16
+Disciplinare)
+12
+4.1 Esito della sessione dimostrativa (DEMO) su
+casi d'uso reali
+12 - -
+Chiarezza operativa, fluidità dei flussi, effettiva
+rispondenza funzionale tra quanto dichiarato in
+relazione tecnica e quanto dimostrato dal vivo sui
+processi chiave (tributi, autorizzazioni, portale,
+coattivo).
+TOTALE PUNTI OFFERTA
+TECNICA 80 75 0 5
+Soglia di sbarramento al punteggio tecnico Il concorrente è escluso dalla gara nel caso in cui
+consegua un punteggio inferiore alla soglia minima di sbarramento pari a 50 per il punteggio
+tecnico complessivo.
+Il superamento della soglia di sbarramento è calcolato prima della riparametrazione di cui al
+punto 18.4.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 41 a 51
+18.2. METODO DI ATTRIBUZIONE DEL COEFFICIENTE PER IL CALCOLO DEL
+PUNTEGGIO DELL’OFFERTA TECNICA
+In caso di criteri qualitativi
+A ciascuno degli elementi qualitativi cui è assegnato un punteggio discrezionale nella colonna
+“D” della tabella, è attribuito un coefficiente sulla base dell’attribuzione discrezionale di un
+coefficiente variabile da zero ad uno da parte di ciascun commissario.
+Ciascun commissario attribuisce un coefficiente variabile tra 0 ed 1 a ciascun criterio di
+valutazione dell’offerta, secondo la scala di misurazione riportata nella tabella seguente:
+Coefficiente Rispondenza
+0,0 Nulla
+0,1 Minima
+0,2 Ridotta
+0,3 Limitata
+0,4 Parziale
+0,5 Significativa
+0,6 Sufficiente
+0,7 Discreta
+0,8 Buona
+0,9 Ottima
+1,0 Assoluta
+Una volta che ciascun commissario ha attribuito il coefficiente a ciascun criterio di valutazione,
+la commissione calcolerà la media aritmetica dei coefficienti attribuiti dai singoli commissari
+all’offerta in relazione al sub-criterio in esame, al fine di ottenere il coefficiente medio da
+applicare al medesimo. Tale coefficiente medio verrà quindi moltiplicato, in fase di calcolo del
+punteggio totale, per il punteggio massimo attribuibile in relazione al singolo sub-criterio.
+In caso di criteri tabellari
+Quanto agli elementi cui è assegnato un punteggio tabellare identificato dalla colonna “T” della
+tabella, il relativo punteggio è assegnato, automaticamente e in valore assoluto, sulla base della
+presenza o assenza nell’offerta, dell’elemento richiesto.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 42 a 51
+18.3. METODO DI ATTRIBUZIONE DEL COEFFICIENTE PER IL CALCOLO DEL
+PUNTEGGIO DELL’OFFERTA ECONOMICA
+Quanto all’offerta economica, è attribuito all’elemento economico un coefficiente, variabile da
+zero ad uno, calcolato tramite la Formula con interpolazione lineare
+𝐶𝑖 =
+𝐴𝑖
+𝐴𝑚𝑎𝑥
+dove
+𝐶𝑖 = coefficiente attribuito al concorrente i-esimo
+𝐴𝑖 = ribasso percentuale del concorrente i-esimo
+𝐴𝑚𝑎𝑥 = ribasso percentuale più conveniente
+18.4. METODO DI CALCOLO DEI PUNTEGGI COMPLESSIVI
+La commissione, terminata l’attribuzione dei coefficienti agli elementi qualitativi e quantitativi,
+procede, in relazione a ciascuna offerta, all’attribuzione dei punteggi per ogni singolo criterio
+secondo il metodo aggregativo-compensatore.
+Il punteggio per il concorrente i-esimo è dato dalla seguente formula:
+𝑃𝑖 = ∑𝐶𝑥𝑖 ∙ 𝑃𝑥
+𝑛
+𝑥=1
+dove
+𝑃𝑖= punteggio del concorrente i-esimo
+𝐶𝑥𝑖 = coefficiente criterio di valutazione X per il concorrente i-esimo
+𝑃𝑥 = punteggio criterio X
+X = 1, 2, 3, …n.
+I riparametrazione: Al fine di non alterare i pesi stabiliti tra i vari criteri, se nel singolo criterio
+nessun concorrente ottiene il punteggio massimo, tale punteggio viene riparametrato attribuendo
+all’offerta del concorrente che ha ottenuto il punteggio più alto per il criterio il punteggio
+massimo previsto e alle offerte degli altri concorrenti un punteggio proporzionale decrescente.
+Il punteggio tecnico attribuito in relazione a ciascun elemento di valutazione dell’offerta tecnica
+è arrotondato alla seconda cifra decimale, per difetto se la terza cifra decimale è compresa tra 0
+e 4 e, per eccesso, se la terza cifra decimale è compresa tra 5 e 9.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 43 a 51
+19. COMMISSIONE GIUDICATRICE
+La commissione giudicatrice è nominata dopo la scadenza del termine per la presentazione delle
+offerte ed è composta da un numero dispari pari a n. 3 membri, esperti nello specifico settore cui
+si riferisce l’oggetto del contratto. In capo ai commissari non devono sussistere cause ostative
+alla nomina ai sensi dell’articolo 93 comma 5 del Codice. A tal fine viene richiesta, prima del
+conferimento dell’incarico, apposita dichiarazione.
+La composizione della commissione giudicatrice e i curricula dei componenti sono pubblicati sul
+sito istituzionale nella sezione “Società trasparente”.
+La commissione giudicatrice è responsabile della valutazione delle offerte tecniche ed
+economiche dei concorrenti, può riunirsi con modalità telematiche che salvaguardino la
+riservatezza delle comunicazioni ed opera attraverso la piattaforma di approvvigionamento
+digitale.
+Il RUP può avvalersi dell’ausilio della commissione giudicatrice ai fini della verifica
+dell’anomalia delle offerte.
+20. SVOLGIMENTO DELLE OPERAZIONI DI GARA
+La prima seduta telematica ha luogo il giorno 9/02/2027 alle ore 10:00.
+La partecipazione dei concorrenti alla seduta virtuale avviene in modalità telematica accedendo
+alla propria area riservata sulla PAD TuttoGare all’indirizzo https://anconaentrate.tuttogare.it,
+mediante la specifica funzionalità di Seduta Pubblica.
+La PAD consente lo svolgimento delle sedute di gara preordinate all’esame:
+• della documentazione amministrativa;
+• delle offerte tecniche;
+• delle offerte economiche.
+La PAD garantisce il rispetto delle disposizioni del codice in materia di riservatezza delle
+operazioni e delle informazioni relative alla procedura di gara, nonché il rispetto dei principi di
+trasparenza.
+21. VERIFICA DOCUMENTAZIONE AMMINISTRATIVA
+Il RUP accede alla documentazione amministrativa di ciascun concorrente, mentre l’offerta
+tecnica e l’offerta economica restano, chiuse, segrete e bloccate dal sistema, e procede a:
+a) controllare la completezza della documentazione amministrativa presentata;
+b) verificare la conformità della documentazione amministrativa a quanto richiesto nel presente
+disciplinare;
+c) attivare la procedura di soccorso istruttorio di cui al precedente punto 14, se necessario.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 44 a 51
+Gli eventuali provvedimenti di esclusione dalla procedura di gara sono comunicati entro cinque
+giorni dalla loro adozione. È fatta salva la possibilità di chiedere agli offerenti, in qualsiasi
+momento nel corso della procedura, di presentare tutti i documenti complementari o parte di essi,
+qualora questo sia necessario per assicurare il corretto svolgimento della procedura.
+22. VALUTAZIONE DELLE OFFERTE TECNICHE ED ECONOMICHE
+La data e l’ora in cui si procede all’apertura delle offerte tecniche sono comunicate tramite la
+PAD ai concorrenti ammessi alla presente fase di gara.
+La Commissione giudicatrice procede all’apertura delle offerte presentate. La commissione
+giudicatrice procede all’esame e valutazione delle offerte presentate dai concorrenti e
+all’assegnazione dei relativi punteggi applicando i criteri e le formule indicati nel bando e nel
+presente disciplinare. Gli esiti della valutazione sono registrati dalla PAD.
+La commissione procede alla riparametrazione dei punteggi secondo quanto indicato al punto
+18.4.
+La commissione giudicatrice rende visibile ai concorrenti:
+a) i punteggi tecnici attribuiti alle singole offerte tecniche;
+b) le eventuali esclusioni dalla gara dei concorrenti.
+Al termine delle operazioni di cui sopra la PAD consente la prosecuzione della procedura ai soli
+concorrenti ammessi alla valutazione delle offerte economiche.
+La commissione giudicatrice procede all’apertura delle offerte economiche.
+La commissione giudicatrice procede alla valutazione delle offerte economiche, secondo i criteri
+e le modalità descritte nel disciplinare e, successivamente, all’individuazione dell’unico
+parametro numerico finale per la formulazione della graduatoria.
+Nel caso in cui le offerte di due o più concorrenti ottengano lo stesso punteggio complessivo, ma
+punteggi differenti per il prezzo e per tutti gli altri elementi di valutazione, è collocato primo in
+graduatoria il concorrente che ha ottenuto il miglior punteggio sull’offerta tecnica.
+Nel caso in cui le offerte di due o più concorrenti ottengano lo stesso punteggio complessivo e
+gli stessi punteggi parziali per il prezzo e per l’offerta tecnica, i predetti concorrenti, su richiesta
+della stazione appaltante, presentano un’offerta migliorativa sul prezzo entro 5 (cinque) giorni.
+La richiesta è effettuata secondo le modalità previste al punto 2.3. È collocato primo in
+graduatoria il concorrente che ha presentato la migliore offerta. Ove permanga l’ex aequo la
+commissione procede mediante sorteggio ad individuare il concorrente che verrà collocato primo
+nella graduatoria.
+La data e l’ora in cui si procede al sorteggio sono comunicate tramite la PAD secondo le modalità
+previste al paragrafo 2.3.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 45 a 51
+Nel caso in cui le offerte con identico punteggio complessivo e identici punteggi parziali siano
+più di due la richiesta di offerta migliorativa, da effettuarsi nei termini sopra precisati, va
+presentata a tutti i concorrenti con offerte equivalenti. Ove permanga l’ex aequo, la Commissione
+procede mediante sorteggio ad individuare il concorrente che verrà collocato primo nella
+graduatoria e chi sarà collocato al secondo posto ed eventualmente (in base al numero delle
+offerte risultanti in ex aequo) nei posti successivi. La data e l’ora in cui si procede al sorteggio
+sono comunicate tramite la PAD secondo le modalità previste nel paragrafo 2.3.
+La commissione giudicatrice rende visibile ai concorrenti i prezzi offerti.
+All’esito delle operazioni di cui sopra, la commissione, redige la graduatoria.
+L’offerta è esclusa in caso di:
+- mancata separazione dell’offerta economica dall’offerta tecnica, ovvero inserimento di
+elementi concernenti il prezzo nella documentazione amministrativa o nell’offerta tecnica;
+- presentazione di offerte parziali, plurime, condizionate, alternative oppure irregolari in quanto
+non rispettano i documenti di gara, ivi comprese le specifiche tecniche, o anormalmente basse;
+- presentazione di offerte inammissibili in quanto la commissione giudicatrice ha ritenuto
+sussistenti gli estremi per l’informativa alla Procura della Repubblica per reati di corruzione
+o fenomeni collusivi o ha verificato essere in aumento rispetto all’importo a base di gara;
+- mancato superamento della soglia di sbarramento per l’offerta tecnica.
+23. VERIFICA DI ANOMALIA DELLE OFFERTE
+Sono considerate anormalmente basse le offerte che evidenziano uno scostamento rispetto al
+corrispettivo stimato nel quadro economico tale da apparire non in linea con le condizioni del
+mercato di riferimento.
+La stazione appaltante si riserva la facoltà di sottoporre a verifica un’offerta che, in base anche
+ad altri elementi, appaia anormalmente bassa.
+Nel caso in cui la prima migliore offerta appaia anormalmente bassa, il RUP, avvalendosi della
+commissione giudicatrice, ne valuta la congruità, serietà, sostenibilità e realizzabilità.
+Qualora tale offerta risulti anomala, si procede con le stesse modalità nei confronti delle
+successive offerte ritenute anormalmente basse, fino ad individuare la migliore offerta ritenuta
+non anomala.
+Il concorrente può allegare, in sede di presentazione dell’offerta economica, le giustificazioni
+relative alle voci di prezzo e di costo. La mancata presentazione anticipata delle giustificazioni
+non è causa di esclusione.
+Il RUP richiede al concorrente la presentazione delle spiegazioni, se del caso indicando le
+componenti specifiche dell’offerta ritenute anomale.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 46 a 51
+A tal fine, assegna un termine non superiore a quindici giorni dal ricevimento della richiesta.
+Il RUP, esaminate le spiegazioni fornite dall’offerente, ove le ritenga non sufficienti ad escludere
+l’anomalia, può chiedere, anche mediante audizione orale, ulteriori chiarimenti, assegnando un
+termine perentorio per il riscontro.
+Il RUP esclude le offerte che, in base all’esame degli elementi forniti con le spiegazioni, risultino
+nel complesso inaffidabili.
+24. AGGIUDICAZIONE DELL’APPALTO E STIPULA DEL CONTRATTO
+La proposta di aggiudicazione è formulata in favore del concorrente che ha presentato la migliore
+offerta.
+Qualora nessuna offerta risulti conveniente o idonea in relazione all’oggetto del contratto, la
+stazione appaltante può decidere, entro 30 giorni dalla conclusione delle valutazioni delle offerte,
+di non procedere all’aggiudicazione.
+La stazione appaltante si riserva di procedere all’aggiudicazione anche in caso di presentazione
+di una sola offerta.
+Non si procede all’aggiudicazione dell’appalto all’offerente che ha presentato l’offerta
+economicamente più vantaggiosa qualora venga accertato che tale offerta non soddisfa gli
+obblighi in materia ambientale, sociale e del lavoro stabiliti dalla normativa europea e nazionale,
+dai contratti collettivi o dalle disposizioni internazionali elencate nell’allegato X della direttiva
+2014/24/UE.
+Il RUP procede, laddove non effettuata in sede di verifica di congruità dell’offerta, a verificare,
+ai sensi dell’Allegato I.01 del Codice:
+− l’equivalenza delle tutele nel caso in cui l’aggiudicatario abbia dichiarato di applicare un
+diverso contratto collettivo nazionale rispetto a quello indicato dalla stazione appaltante e il
+rispetto di quanto indicato nella clausola sociale per l’applicazione dei contratti collettivi
+nazionali e territoriali di cui al paragrafo 9;
+− l’attendibilità degli impegni assunti dall’appaltatore in relazione a quanto richiesto dal
+paragrafo 9 e riguardante le pari opportunità generazionali, di genere e di inclusione lavorativa
+per le persone con disabilità o svantaggiate.
+L’aggiudicazione è disposta all’esito positivo della verifica del possesso dei requisiti prescritti
+dal presente disciplinare, fatta salva l’eccezione relativa all’acquisizione della documentazione
+antimafia, ed è immediatamente efficace.
+In caso di esito negativo delle verifiche, si procede all’esclusione e all’eventuale segnalazione
+all’ANAC in presenza delle condizioni di cui all’articolo 96, comma 15.
+Ove ne ricorrono le condizioni, si procede altresì all’incameramento della garanzia provvisoria.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 47 a 51
+Successivamente si procede a ricalcolare i punteggi e a riformulare la graduatoria procedendo
+altresì, alle verifiche nei termini sopra indicati. Nell’ipotesi di ulteriore esito negativo delle
+verifiche si procede nei termini sopra detti.
+Il contratto è stipulato non prima di 32 giorni dall’invio dell’ultima delle comunicazioni del
+provvedimento di aggiudicazione e comunque entro 60 (sessanta) giorni dall’aggiudicazione,
+salvo quanto previsto dall’articolo 18 comma 2 del Codice.
+A seguito di richiesta motivata proveniente dall’aggiudicatario la data di stipula del contratto può
+essere differita purché ritenuta compatibile con la sollecita esecuzione del contratto stesso.
+La garanzia provvisoria dell’aggiudicatario è svincolata automaticamente al momento della
+stipula del contratto; la garanzia provvisoria degli altri concorrenti è svincolata con il
+provvedimento di aggiudicazione e perde, in ogni caso, efficacia entro 30 giorni
+dall’aggiudicazione.
+All’atto della stipulazione del contratto, l’aggiudicatario deve presentare la garanzia definitiva
+da calcolare sull’importo contrattuale, secondo le misure e le modalità previste dall’articolo 117
+del Codice.
+Se la stipula del contratto non avviene nel termine per fatto della stazione appaltante,
+l’aggiudicatario può farne constatare il silenzio inadempimento o, in alternativa, può sciogliersi
+da ogni vincolo mediante atto notificato. All’aggiudicatario non spetta alcun indennizzo, salvo il
+rimborso delle spese contrattuali.
+Se la stipula del contratto non avviene nel termine fissato per fatto dell’aggiudicatario può
+costituire motivo di revoca dell’aggiudicazione.
+La mancata o tardiva stipula del contratto al di fuori delle ipotesi predette, costituisce violazione
+del dovere di buona fede, anche in pendenza di contenzioso.
+L’aggiudicatario deposita, prima o contestualmente alla sottoscrizione del contratto di appalto, i
+contratti continuativi di cooperazione, servizio e/o fornitura di cui all’articolo 119, comma 3, lett.
+d) del Codice.
+L’affidatario comunica, per ogni sub-contratto che non costituisce subappalto, l’importo e
+l’oggetto del medesimo, nonché il nome del sub-contraente, prima dell’inizio della prestazione.
+Il contratto è stipulato in modalità elettronica mediante scrittura privata.
+Sono a carico dell’aggiudicatario tutte le spese contrattuali, gli oneri fiscali quali imposte e tasse
+- ivi comprese quelle di registro ove dovute - relative alla stipulazione del contratto.
+In caso di interpello a seguito di risoluzione, recesso o dichiarazione giudiziale di inefficacia del
+contratto in corso di esecuzione, il nuovo affidamento avviene alle medesime condizioni già
+proposte dall’originario aggiudicatario in sede di offerta.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 48 a 51
+25. OBBLIGHI RELATIVI ALLA TRACCIABILITÀ DEI FLUSSI FINANZIARI
+Il contratto d’appalto, quelli di subappalto e i subcontratti sono soggetti agli obblighi in tema di
+tracciabilità dei flussi finanziari di cui alla legge 13 agosto 2010, n. 136.
+L’affidatario deve comunicare alla stazione appaltante:
+− gli estremi identificativi dei conti correnti bancari o postali dedicati, con l'indicazione
+dell'opera/servizio/fornitura alla quale sono dedicati;
+− le generalità e il codice fiscale delle persone delegate ad operare sugli stessi;
+− ogni modifica relativa ai dati trasmessi.
+La comunicazione deve essere effettuata entro sette giorni dall'accensione del conto corrente
+ovvero, nel caso di conti correnti già esistenti, dalla loro prima utilizzazione in operazioni
+finanziarie relative ad una commessa pubblica. In caso di persone giuridiche, la comunicazione
+de quo deve essere sottoscritta da un legale rappresentante ovvero da un soggetto munito di
+apposita procura. L'omessa, tardiva o incompleta comunicazione degli elementi informativi
+comporta, a carico del soggetto inadempiente, l'applicazione di una sanzione amministrativa
+pecuniaria da 500 a 3.000 euro.
+Il mancato adempimento agli obblighi previsti per la tracciabilità dei flussi finanziari relativi
+all’appalto comporta la risoluzione di diritto del contratto.
+In occasione di ogni pagamento all’appaltatore o di interventi di controllo ulteriori si procede alla
+verifica dell’assolvimento degli obblighi relativi alla tracciabilità dei flussi finanziari.
+Il contratto è sottoposto alla condizione risolutiva in tutti i casi in cui le transazioni siano state
+eseguite senza avvalersi di banche o di Società Poste Italiane S.p.a. o anche senza strumenti
+diversi dal bonifico bancario o postale che siano idonei a garantire la piena tracciabilità delle
+operazioni per il corrispettivo dovuto in dipendenza del presente contratto.
+26. CODICE DI COMPORTAMENTO
+Nello svolgimento delle attività oggetto del contratto di appalto, l’aggiudicatario deve
+uniformarsi ai principi e, per quanto compatibili, ai doveri di condotta richiamati nel Decreto del
+Presidente della Repubblica 16 aprile 2013 n. 62 e nel Codice di comportamento di questa
+stazione appaltante e nel Piano Triennale di Prevenzione della Corruzione e della Trasparenza,
+nonché nel Modello di organizzazione, gestione e controllo adottato dalla medesima ai sensi del
+decreto legislativo n. 231/01.
+In seguito alla comunicazione di aggiudicazione e prima della stipula del contratto,
+l’aggiudicatario ha l’onere di prendere visione dei predetti documenti pubblicati sul sito della
+stazione appaltante ai seguenti link:
+https://anconaentrate.portaleamministrazionetrasparente.it/pagina766_codice-di-condotta-e-codice-etico.htmlANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 49 a 51
+https://anconaentrate.portaleamministrazionetrasparente.it/pagina769_prevenzione-della-corruzione.html
+https://anconaentrate.portaleamministrazionetrasparente.it/pagina39_regolamenti.html
+27. ACCESSO AGLI ATTI
+L’accesso agli atti della procedura è assicurato in modalità digitale mediante acquisizione diretta
+dei dati e delle informazioni inseriti nelle PAD a decorrere dalla comunicazione digitale
+dell’aggiudicazione.
+A tutti i partecipanti non esclusi in via definitiva sono messi a disposizione, mediante la PAD,
+l’offerta dell’operatore economico risultato aggiudicatario, i verbali di gara e gli atti, i dati e le
+informazioni che sono stati valutati ai fini dell’aggiudicazione. La disponibilità dei documenti è
+garantita mediante pubblicazione nell’apposita sezione “Accesso agli atti” del pannello di gara
+all’interno della PAD, accessibile previa autenticazione a tutti gli operatori economici non
+definitivamente esclusi, e comunicata agli interessati tramite messaggio PEC inviato
+automaticamente dalla piattaforma contestualmente alla comunicazione di aggiudicazione.
+Ai partecipanti collocatisi nei primi cinque posti della graduatoria sono rese disponibili,
+reciprocamente, le offerte presentate dagli stessi mediante abilitazione di un’apposita sezione
+(“Accesso agli atti primi cinque classificati”) all’interno della propria area riservata sulla PAD,
+accessibile esclusivamente ai concorrenti collocatisi nelle prime cinque posizioni della
+graduatoria. La disponibilità della documentazione è comunicata agli interessati tramite
+messaggio PEC generato dalla piattaforma.
+I partecipanti collocatisi oltre il quinto posto della graduatoria possono accedere alle offerte dei
+concorrenti diversi dal primo presentando apposita istanza ai sensi degli articoli 3-bis e 22 della
+legge n. 241/1990. L’accesso è consentito, previo accoglimento dell’istanza da parte del RUP,
+mediante trasmissione della documentazione tramite l’area comunicazioni riservate / PEC della
+PAD o mediante abilitazione temporanea alla relativa sezione documentale della PAD.
+Nel caso in cui sia richiesto l’oscuramento di parti delle offerte e dei giustificativi, le decisioni
+in ordine all’accoglimento o al rigetto della richiesta sono rese note dal Responsabile unico di
+progetto al momento della comunicazione digitale dell’aggiudicazione. Le decisioni di cui sopra
+possono essere impugnate innanzi al Tribunale amministrativo regionale competente nel termine
+di dieci giorni dalla comunicazione. Prima del decorso di tale termine, le offerte e i giustificativi
+dei primi cinque classificati sono messi reciprocamente a disposizione, con le modalità
+suindicate, nella versione oscurata.
+Fatti salvi i casi di esclusione di cui all’articolo 35, comma 4, del codice, gli atti della procedura
+sono resi accessibili ai soggetti che presentino apposita istanza di accesso civico ai sensi
+dell’articolo 5 del decreto legislativo 14 marzo 2013, n. 33. L’esercizio del diritto di accesso è
+differito nei casi indicati al comma 2 dell’articolo 35 del codice.ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 50 a 51
+28. DEFINIZIONE DELLE CONTROVERSIE
+Per le controversie derivanti dalla presente procedura di gara è competente il Tribunale
+Amministrativo di Ancona.
+29. TRATTAMENTO DEI DATI PERSONALI
+I dati raccolti, ivi inclusi quelli acquisiti tramite il FVOE, sono trattati e conservati ai sensi del
+Regolamento UE n. 2016/679 relativo alla protezione delle persone fisiche con riguardo al
+trattamento dei dati personali, nonché alla libera circolazione di tali dati, del decreto legislativo
+30 giugno 2003, n.196 recante il “Codice in materia di protezione dei dati personali”, del decreto
+della Presidenza del Consiglio dei ministri n. 148/21 e dei relativi atti di attuazione. In particolare,
+si forniscono le seguenti informazioni sul trattamento dei dati personali:
+a) Titolare del trattamento – Ancona Entrate Srl - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona - Via dell’Artigianato n. 4 60127 Ancona.
+b) Responsabile della protezione di dati di Ancona Entrate Srl – privacy@anconaentrate.it
+c) Finalità del trattamento - I dati che vengono raccolti con il presente documento sono
+finalizzati alla gestione della procedura di gara individuata in oggetto;
+d) Base giuridica - I dati sono richiesti in ottemperanza alle prescrizioni contenute nel codice
+dei contratti (decreto legislativo 31 marzo 2023, n.36), nonché nelle ulteriori disposizioni
+delle Autorità e delle Amministrazioni centrali competenti;
+e) Natura dei dati trattati - I dati acquisiti riguardano la identificazione delle persone in
+rappresentanza degli operatori economici che partecipano alla procedura di gara, anche ai fini
+della verifica dell’assenza di condizioni di esclusione, ai sensi del decreto legislativo 31
+marzo 2023 n. 36;
+f) Modalità del trattamento dei dati – il trattamento si svolge nel rispetto dei principi normati
+dall’art. 5 del Regolamento UE 2016/679 e dei diritti dell’interessato disciplinati nel Capo III
+dello stesso Regolamento. Il trattamento è effettuato con modalità in parte informatizzate e
+comprende le operazioni o il complesso di operazioni necessarie (raccolta, archiviazione
+informatica e cartacea, elaborazione, pubblicazione) per il perseguimento delle finalità di cui
+al precedente punto a);
+g) Comunicazione e diffusione dei dati - I dati personali oggetto di trattamento possono essere
+comunicati a soggetti terzi, pubblici e privati, in ottemperanza ai relativi obblighi di legge, di
+regolamento e/o contrattuali. Indicativamente, i dati vengono comunicati al personale
+dipendente di Ancona Entrate Srl coinvolto nel procedimento e ai membri della eventuale
+commissione di gara. Sono previste, altresì, comunicazioni pubbliche relative alla procedura
+di gara. In caso di contenzioso i dati potranno essere trasmessi all’autorità giudiziaria
+competente;ANCONA ENTRATE SRL - Società unipersonale soggetta alla direzione
+e coordinamento del Comune di Ancona
+Via dell’Artigianato, 4 – 60127 Ancona - C.F./ P. IVA 02278540428
+Centralino 071-659660 Numero Verde 800.551.881 Fax 071-2832119
+PEC anconaentrate@pec.anconaentrate.it
+Pag. 51 a 51
+h) Eventuali processi decisionali automatizzati o trasferimenti di dati: I dati personali trattati
+non sono oggetto di processo decisionale automatizzato. I dati personali trattati non saranno
+oggetto di cessione o trasferimento in paesi estranei allo spazio dell'Unione Europea.
+i) Periodo di conservazione dei dati - I dati sono trattati e conservati per un periodo non
+superiore a quello necessario per il perseguimento delle finalità sopra menzionate, nel rispetto
+di termini previsti per legge. A tal fine, anche mediante controlli periodici, viene verificata
+costantemente la stretta pertinenza, non eccedenza e indispensabilità dei dati rispetto al
+rapporto, alla prestazione o all'incarico in corso, da instaurare o cessati, anche con riferimento
+ai dati forniti di propria iniziativa. I dati personali che, anche a seguito delle verifiche,
+risultano eccedenti o non pertinenti o non indispensabili vengono, laddove possibile,
+eliminati, altrimenti i documenti che li contengono non sono utilizzati, salvo che per
+l'eventuale conservazione ai fini dell'archiviazione nel rispetto del pubblico interesse.
+j) Diritti del concorrente/interessato - L'interessato può in qualsiasi momento chiedere ad
+Ancona Entrate Srl l'accesso ai dati personali, la rettifica, la cancellazione o la limitazione
+del trattamento dei dati personali o di opporsi al loro trattamento oltre al diritto di portabilità
+dei dati stessi, ai sensi del Regolamento UE 679/2016. L'interessato ha diritto a proporre
+reclamo innanzi all'Autorità Garante per la Protezione dei Dati Personali avverso il
+trattamento effettuato da Ancona Entrate Srl. Le modalità di esercizio dei diritti di cui agli
+articoli da 15 a 21 del GDPR sono pubblicate sul sito istituzionale di Ancona Entrate Srl,
+sezione Privacy.
+k) Ulteriori informazioni - I dati potranno essere trattati da Ancona Entrate Srl con mezzi
+elettronici, cartacei o analogici. Al fine di un’adeguata protezione delle informazioni i dati
+personali comunicati saranno oggetto di registrazione, conservazione e trattamento nel
+rispetto di misure tecniche e organizzative adeguate a tutelare i diritti e le libertà degli
+interessati, anche attraverso tecniche di pseudonimizzazione, che impediscono a eventuali
+soggetti non autorizzati di accedere ai dati personali. Si comunica che la stazione appaltante
+potrà, ai sensi del D.lgs. n. 36 del 2023, acquisire autonomamente i Suoi dati personali per
+l’adempimento di obblighi legali.
+L’AMMINISTRATORE UNICO
+ Dott. [nome]
+ (firmato digitalmente)
