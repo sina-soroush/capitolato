@@ -1,13 +1,15 @@
 from datetime import date, datetime
 from decimal import Decimal
-from uuid import UUID
+from uuid import UUID, uuid4
 
+from pgvector.sqlalchemy import Vector
 from sqlalchemy import (
     Computed,
     DateTime,
     ForeignKey,
     Identity,
     Index,
+    LargeBinary,
     Numeric,
     String,
     Text,
@@ -108,3 +110,63 @@ class Import(Base):
     added: Mapped[int]
     changed: Mapped[int]
     skipped: Mapped[int]
+
+
+class Document(Base):
+    """A file that somebody uploaded for a tender. Only who knows the id can open it."""
+
+    __tablename__ = "documents"
+
+    id: Mapped[UUID] = mapped_column(primary_key=True, default=uuid4)
+    tender_id: Mapped[UUID] = mapped_column(
+        ForeignKey("tenders.id", ondelete="CASCADE"), index=True
+    )
+    name: Mapped[str]
+    content: Mapped[bytes] = mapped_column(LargeBinary, deferred=True)
+    sha256: Mapped[str] = mapped_column(index=True)
+    uploaded_at: Mapped[datetime] = mapped_column(server_default=func.now())
+
+    # waiting, reading, ready or failed
+    status: Mapped[str] = mapped_column(default="waiting", index=True)
+    problem: Mapped[str | None]
+    attempts: Mapped[int] = mapped_column(default=0)
+    touched_at: Mapped[datetime] = mapped_column(server_default=func.now())
+    pages: Mapped[int | None]
+
+    tender: Mapped[Tender] = relationship()
+    findings: Mapped[list["Finding"]] = relationship(passive_deletes=True)
+
+
+class Passage(Base):
+    __tablename__ = "passages"
+    __table_args__ = (Index("ix_passages_search", "search", postgresql_using="gin"),)
+
+    id: Mapped[int] = mapped_column(Identity(), primary_key=True)
+    document_id: Mapped[UUID] = mapped_column(
+        ForeignKey("documents.id", ondelete="CASCADE"), index=True
+    )
+    page: Mapped[int]
+    heading: Mapped[str]
+    text: Mapped[str]
+    # No fixed length, because every model has its own.
+    embedding: Mapped[list[float]] = mapped_column(Vector(), deferred=True)
+    search: Mapped[str] = mapped_column(
+        TSVECTOR,
+        Computed("to_tsvector('italian', heading || ' ' || text)", persisted=True),
+        deferred=True,
+    )
+
+
+class Finding(Base):
+    """What a document says about one topic. Without an answer, it says nothing about it."""
+
+    __tablename__ = "findings"
+
+    document_id: Mapped[UUID] = mapped_column(
+        ForeignKey("documents.id", ondelete="CASCADE"), primary_key=True
+    )
+    topic: Mapped[str] = mapped_column(primary_key=True)
+    answer: Mapped[str | None]
+    page: Mapped[int | None]
+    # The sentence in the document that proves the answer. Without it, somebody has to check.
+    quote: Mapped[str | None]

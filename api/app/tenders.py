@@ -7,6 +7,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy import ColumnElement, Select, case, func, or_, select
 from sqlalchemy.orm import Session, selectinload, with_expression
 
+from app.config import settings
 from app.db import Db
 from app.models import Import, Lot, Tender
 from app.schemas import Kind, Overview, TenderDetail, TenderList
@@ -97,4 +98,5 @@ def get_overview(db: Db, now: Now) -> Overview:
         open=db.scalar(select(func.count()).where(is_open)),
         kinds=dict(db.execute(kinds).all()),
         regions=dict(db.execute(regions).all()),
+        assistant=settings.has_model,
     )

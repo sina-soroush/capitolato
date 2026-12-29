@@ -1,9 +1,10 @@
 from datetime import date, datetime
 from decimal import Decimal
 from enum import StrEnum
+from typing import Annotated, Literal
 from uuid import UUID
 
-from pydantic import BaseModel, ConfigDict, computed_field
+from pydantic import AfterValidator, BaseModel, ConfigDict, computed_field
 
 
 class Kind(StrEnum):
@@ -14,6 +15,14 @@ class Kind(StrEnum):
     SYSTEMS = "systems"
     DATA = "data"
     SERVICES = "services"
+
+
+def one_line(text: str) -> str:
+    """Without line breaks and other characters that do not belong in a search or a subject."""
+    return " ".join("".join(c if c.isprintable() else " " for c in text).split())
+
+
+Line = Annotated[str, AfterValidator(one_line)]
 
 
 class FromRow(BaseModel):
@@ -69,3 +78,24 @@ class Overview(BaseModel):
     open: int
     kinds: dict[Kind, int]
     regions: dict[str, int]
+    # Reading documents needs a language model.
+    assistant: bool
+
+
+class FindingDetail(FromRow):
+    topic: str
+    answer: str | None
+    page: int | None
+    quote: str | None
+
+
+class DocumentDetail(FromRow):
+    id: UUID
+    tender_id: UUID
+    name: str
+    status: Literal["waiting", "reading", "ready", "failed"]
+    problem: Literal["broken", "locked", "scanned", "long", "model"] | None
+    pages: int | None
+    findings: list[FindingDetail]
+    # The closing day in the document, when the notice names another one.
+    other_deadline: date | None = None

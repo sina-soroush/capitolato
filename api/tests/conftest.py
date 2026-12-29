@@ -8,13 +8,21 @@ from fastapi.testclient import TestClient
 from sqlalchemy import create_engine, make_url, text
 from sqlalchemy.orm import Session
 
+from app import llm
 from app.config import settings
 from app.db import connect, get_session
 from app.main import app
 from app.models import Lot, Tender
 from app.tenders import get_now
+from tests.fakes import FakeModel
 
 NOW = datetime(2026, 12, 29, 15, tzinfo=UTC)
+
+
+@pytest.fixture(autouse=True)
+def nothing_set_up(monkeypatch):
+    """The tests do not depend on your .env. They set up what they need themselves."""
+    monkeypatch.setattr(settings, "llm_url", "")
 
 
 @pytest.fixture(scope="session")
@@ -52,8 +60,17 @@ def db(engine):
 def client(db):
     app.dependency_overrides[get_session] = lambda: db
     app.dependency_overrides[get_now] = lambda: NOW
-    yield TestClient(app)
+    yield TestClient(app, client=(uuid4().hex, 0))  # A new visitor, for the limits per hour.
     app.dependency_overrides.clear()
+
+
+@pytest.fixture
+def model(monkeypatch):
+    fake = FakeModel()
+    monkeypatch.setattr(llm, "_client", fake.client)
+    for name in ("llm_url", "llm_model", "embedding_model"):
+        monkeypatch.setattr(settings, name, "fake")
+    return fake
 
 
 @pytest.fixture

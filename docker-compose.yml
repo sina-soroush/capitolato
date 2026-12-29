@@ -1,14 +1,25 @@
 name: capitolato
 
+x-api: &api
+  build: ./api
+  init: true
+  volumes:
+    - ./api:/app
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    DATABASE_URL: &database postgresql://capitolato:capitolato@db/capitolato
+
 services:
   db:
-    image: postgres:18-alpine
+    image: pgvector/pgvector:pg18
     environment:
       POSTGRES_DB: capitolato
       POSTGRES_USER: capitolato
       POSTGRES_PASSWORD: capitolato # For development only. Nothing outside Docker can reach it.
     volumes:
-      - db:/var/lib/postgresql
+      - data:/var/lib/postgresql
     healthcheck:
       test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "capitolato"]
       interval: 2s
@@ -16,12 +27,7 @@ services:
       retries: 30
 
   api:
-    build: ./api
-    init: true
-    volumes:
-      - ./api:/app
-    environment: &database
-      DATABASE_URL: postgresql://capitolato:capitolato@db/capitolato
+    <<: *api
     ports:
       - "127.0.0.1:${API_PORT:-8000}:8000"
     depends_on:
@@ -33,6 +39,15 @@ services:
       timeout: 5s
       start_period: 60s
       start_interval: 1s
+
+  # Reads documents, next to the API.
+  worker:
+    <<: *api
+    command: python -m app.worker
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy # It creates the tables.
 
   web:
     build: ./web
@@ -63,10 +78,35 @@ services:
     volumes:
       - ./importer:/app
       - /app/node_modules
-    environment: *database
+    environment:
+      DATABASE_URL: *database
     depends_on:
       api:
         condition: service_healthy # It creates the tables.
 
+  # A language model on this computer. It only starts with the settings in .env.example.
+  ollama:
+    image: ollama/ollama:0.40.26
+    profiles: [ollama]
+    environment:
+      OLLAMA_CONTEXT_LENGTH: 8192
+      MODELS: ${LLM_MODEL:-} ${EMBEDDING_MODEL:-}
+    entrypoint:
+      - sh
+      - -c
+      - |
+        ollama serve &
+        until ollama list > /dev/null 2>&1; do sleep 1; done
+        for model in $$MODELS; do ollama pull $$model || exit 1; done
+        touch /tmp/ready
+        wait
+    volumes:
+      - models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "test", "-f", "/tmp/ready"]
+      interval: 5s
+      start_period: 2h # The first time it downloads the models.
+
 volumes:
-  db:
+  data:
+  models:

@@ -143,6 +143,7 @@ def test_the_overview_counts_open_tenders_only(add, client, db):
         "open": 2,
         "kinds": {"data": 2},
         "regions": {"ITC1": 2, "ITC4": 1},
+        "assistant": False,
     }
 
 
@@ -152,4 +153,5 @@ def test_the_overview_works_before_the_first_import(client):
         "open": 0,
         "kinds": {},
         "regions": {},
+        "assistant": False,
     }
