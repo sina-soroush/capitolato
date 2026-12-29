@@ -2,9 +2,10 @@ from datetime import date, datetime
 from decimal import Decimal
 from enum import StrEnum
 from typing import Annotated, Literal
+from urllib.parse import urlencode
 from uuid import UUID
 
-from pydantic import AfterValidator, BaseModel, ConfigDict, computed_field
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field, computed_field
 
 
 class Kind(StrEnum):
@@ -23,6 +24,33 @@ def one_line(text: str) -> str:
 
 
 Line = Annotated[str, AfterValidator(one_line)]
+
+
+class Filters(BaseModel):
+    """One search, the same for the website and the assistant."""
+
+    q: Line = Field("", max_length=200, description="Words to look for")
+    kind: Kind | None = None
+    region: str | None = Field(None, pattern=r"^IT[A-Z]\d$", examples=["ITC1"])
+    min_value: Decimal | None = Field(None, gt=0)
+    max_value: Decimal | None = Field(None, gt=0)
+    min_days: int = Field(0, ge=0, le=365)
+    max_days: int | None = Field(None, ge=0, le=365)
+
+    @property
+    def address(self) -> str | None:
+        """Where the website shows this search. Its form has no lowest value and no last day."""
+        if self.min_value is not None or self.max_days is not None:
+            return None
+        fields = {
+            "q": self.q,
+            "kind": self.kind,
+            "region": self.region,
+            "max": int(self.max_value or 0),
+            "days": self.min_days,
+        }
+        query = urlencode({name: value for name, value in fields.items() if value})
+        return f"/?{query}" if query else "/"
 
 
 class FromRow(BaseModel):
@@ -78,7 +106,7 @@ class Overview(BaseModel):
     open: int
     kinds: dict[Kind, int]
     regions: dict[str, int]
-    # Reading documents needs a language model.
+    # Documents and questions need a language model.
     assistant: bool
 
 

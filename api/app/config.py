@@ -5,6 +5,7 @@ from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
     database_url: str = "postgresql://capitolato:capitolato@localhost/capitolato"
+    site_url: str = "http://localhost:5173"
 
     # Any service that speaks the OpenAI API, also one on your own computer.
     # Without it the search still works, but nothing reads documents or answers questions.

@@ -5,7 +5,7 @@ import pytest
 from sqlalchemy import func, select, update
 
 from app import checklist, worker
-from app.checklist import TOPICS, day_in, find_quote, has_numbers_of
+from app.checklist import TOPICS, day_in, find_quote, has_numbers_of, in_their_words
 from app.config import settings
 from app.models import Document, Finding, Passage
 from app.passages import search
@@ -239,6 +239,13 @@ def test_a_search_finds_words_and_meaning(read_document, db):
     assert headings("Quanto dura il contratto?")[0] == "1.1 DURATA"
     assert "3. GARANZIA PROVVISORIA" in headings("cauzione o garanzia")
     assert search(db, [uuid4()], "Quanto dura il contratto?") == []
+
+
+def test_a_question_is_also_asked_in_the_words_of_the_documents(model):
+    visit = "È previsto un sopralluogo? sopralluogo obbligatorio o facoltativo"
+    assert in_their_words("Devo fare un sopralluogo negli uffici?") == visit
+    asked = "Quando e come mi paga il comune?"
+    assert in_their_words(asked) == f"{asked} fatturazione e pagamenti, rate, fattura"
 
 
 def test_after_a_change_of_model_words_are_still_found(read_document, db):

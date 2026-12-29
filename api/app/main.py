@@ -1,12 +1,13 @@
 from fastapi import FastAPI
 from sqlalchemy import select
 
-from app import documents, tenders
+from app import assistant, documents, tenders
 from app.db import Db
 
 app = FastAPI(title="Capitolato API", version="0.2.0")
 app.include_router(tenders.router)
 app.include_router(documents.router)
+app.include_router(assistant.router)
 
 
 @app.get("/health", include_in_schema=False)

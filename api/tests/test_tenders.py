@@ -4,6 +4,7 @@ from uuid import uuid4
 import pytest
 
 from app.models import Import
+from app.schemas import Filters
 from tests.conftest import NOW
 
 
@@ -155,3 +156,10 @@ def test_the_overview_works_before_the_first_import(client):
         "regions": {},
         "assistant": False,
     }
+
+
+@pytest.mark.parametrize("q", ["\x00portale", "portale\r\nBcc: a@example.com", " portale "])
+def test_strange_characters_in_a_search_do_no_harm(client, add, q):
+    add()
+    assert client.get("/api/v1/tenders", params={"q": q}).status_code == 200
+    assert "\n" not in Filters(q=q).q

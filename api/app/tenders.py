@@ -1,5 +1,4 @@
 from datetime import UTC, datetime, timedelta
-from decimal import Decimal
 from typing import Annotated
 from uuid import UUID
 
@@ -10,7 +9,7 @@ from sqlalchemy.orm import Session, selectinload, with_expression
 from app.config import settings
 from app.db import Db
 from app.models import Import, Lot, Tender
-from app.schemas import Kind, Overview, TenderDetail, TenderList
+from app.schemas import Filters, Overview, TenderDetail, TenderList
 
 router = APIRouter(prefix="/api/v1", tags=["tenders"])
 
@@ -30,42 +29,59 @@ def count(db: Session, query: Select) -> int:
     return db.scalar(select(func.count()).select_from(query.subquery()))
 
 
+def matching(now: datetime, filters: Filters) -> Select:
+    """The ids of the open tenders that fit everything but the limits on the value."""
+    closes_at = next_deadline(now)
+    query = select(Tender.id).where(closes_at >= now + timedelta(days=filters.min_days))
+    if filters.max_days is not None:
+        query = query.where(closes_at <= now + timedelta(days=filters.max_days))
+    if filters.q:
+        words = func.websearch_to_tsquery("italian", filters.q)
+        query = query.where(Tender.search.op("@@")(words))
+    if filters.kind:
+        query = query.where(Tender.kind == filters.kind)
+    if filters.region:
+        query = query.where(Tender.regions.contains([filters.region]))
+    return query
+
+
+def within_value(query: Select, filters: Filters) -> Select:
+    # A small company can bid for a single lot of a large tender.
+    if filters.min_value is not None:
+        query = query.where(Tender.value >= filters.min_value)
+    if filters.max_value is not None:
+        lot = Tender.lots.any(Lot.value <= filters.max_value)
+        query = query.where(or_(Tender.value <= filters.max_value, lot))
+    return query
+
+
+def find(now: datetime, query: Select, *order: ColumnElement) -> Select:
+    """The tenders themselves, the next deadline first unless there is another order."""
+    closes_at = next_deadline(now)
+    return (
+        select(Tender)
+        .options(with_expression(Tender.closes_at, closes_at))
+        .where(Tender.id.in_(query))
+        .order_by(*order, closes_at, Tender.value.desc().nulls_last(), Tender.id)
+    )
+
+
 @router.get("/tenders", response_model=TenderList)
 def list_tenders(
     db: Db,
     now: Now,
-    q: Annotated[str, Query(max_length=200, description="Words to look for")] = "",
-    kind: Kind | None = None,
-    region: Annotated[str | None, Query(pattern=r"^IT[A-Z]\d$", examples=["ITC1"])] = None,
-    max_value: Annotated[Decimal | None, Query(gt=0)] = None,
-    min_days: Annotated[int, Query(ge=0, le=365)] = 0,
+    filters: Annotated[Filters, Query()],
     limit: Annotated[int, Query(ge=1, le=100)] = 50,
     offset: Annotated[int, Query(ge=0)] = 0,
 ):
-    closes_at = next_deadline(now)
-    query = select(Tender.id).where(closes_at >= now + timedelta(days=min_days))
-    if q.strip():
-        query = query.where(Tender.search.op("@@")(func.websearch_to_tsquery("italian", q)))
-    if kind:
-        query = query.where(Tender.kind == kind)
-    if region:
-        query = query.where(Tender.regions.contains([region]))
-
-    without_value = 0
-    if max_value is not None:
-        without_value = count(db, query.where(Tender.value.is_(None)))
-        # A small company can bid for a single lot of a large tender.
-        query = query.where(or_(Tender.value <= max_value, Tender.lots.any(Lot.value <= max_value)))
-
-    tenders = db.scalars(
-        select(Tender)
-        .options(with_expression(Tender.closes_at, closes_at))
-        .where(Tender.id.in_(query))
-        .order_by(closes_at, Tender.value.desc().nulls_last(), Tender.id)
-        .limit(limit)
-        .offset(offset)
-    ).all()
-    return {"total": count(db, query), "without_value": without_value, "tenders": tenders}
+    fits = matching(now, filters)
+    query = within_value(fits, filters)
+    limited = filters.min_value is not None or filters.max_value is not None
+    return {
+        "total": count(db, query),
+        "without_value": count(db, fits.where(Tender.value.is_(None))) if limited else 0,
+        "tenders": db.scalars(find(now, query).limit(limit).offset(offset)).all(),
+    }
 
 
 @router.get(

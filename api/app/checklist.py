@@ -7,6 +7,8 @@ from contextlib import suppress
 from dataclasses import dataclass
 from datetime import date
 from difflib import SequenceMatcher
+from functools import cache
+from math import hypot, sumprod
 from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict
@@ -168,6 +170,25 @@ def judge(document: UUID, topic: Topic, excerpts: Sequence[Passage], reply: Repl
         finding.page = source.page
         finding.quote = quote if quote and has_numbers_of(source.text, reply.answer) else None
     return finding
+
+
+def in_their_words(question: str) -> str:
+    """Another way to ask, with the words that these documents use for the topic."""
+    named = [topic for topic in TOPICS if re.search(topic.needs[0], question, re.I)]
+    [asked] = llm.embed([question])
+    vectors = _topic_vectors()
+    nearest = max(named or TOPICS, key=lambda topic: _closeness(asked, vectors[topic.key]))
+    return f"{nearest.question if named else question} {nearest.words}"
+
+
+@cache
+def _topic_vectors() -> dict[str, list[float]]:
+    vectors = llm.embed([topic.question for topic in TOPICS])
+    return {topic.key: vector for topic, vector in zip(TOPICS, vectors, strict=True)}
+
+
+def _closeness(one: list[float], other: list[float]) -> float:
+    return sumprod(one, other) / (hypot(*one) * hypot(*other))
 
 
 def numbered(excerpts: Sequence[Passage]) -> str:
