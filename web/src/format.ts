@@ -43,3 +43,7 @@ export function money(value: string | number, currency: string | null, language:
     maximumFractionDigits: 0,
   }).format(Number(value))
 }
+
+/** "one, two and three" */
+export const list = (items: string[], language: Language) =>
+  new Intl.ListFormat(LOCALE[language]).format(items)

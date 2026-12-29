@@ -2,6 +2,9 @@ import { Route, Routes } from 'react-router'
 import Footer from './components/Footer'
 import Header from './components/Header'
 import { useLanguage } from './language'
+import Alert from './pages/Alert'
+import Ask from './pages/Ask'
+import Quality from './pages/Quality'
 import Tender from './pages/Tender'
 import Tenders from './pages/Tenders'
 
@@ -19,6 +22,9 @@ export default function App() {
       <main id="content">
         <Routes>
           <Route path="/tender/:id" element={<Tender />} />
+          <Route path="/ask" element={<Ask />} />
+          <Route path="/quality" element={<Quality />} />
+          <Route path="/alert/:id" element={<Alert />} />
           <Route path="*" element={<Tenders />} />
         </Routes>
       </main>

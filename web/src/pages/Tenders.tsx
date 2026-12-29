@@ -1,17 +1,19 @@
 import { keepPreviousData, useInfiniteQuery, useQuery } from '@tanstack/react-query'
+import { useState } from 'react'
+import { Link } from 'react-router'
 import { getOverview, getTenders, PAGE_SIZE, type Tender } from '../api'
 import ClosingDay from '../components/ClosingDay'
+import NewAlert from '../components/NewAlert'
 import Sentence from '../components/Sentence'
 import TenderRow from '../components/TenderRow'
 import { useFilters } from '../filters'
 import { date, dayOf, number } from '../format'
 import { useLanguage } from '../language'
 
-const link = 'min-h-11 text-left font-medium text-pencil underline underline-offset-4'
-
 export default function Tenders() {
   const { t, language } = useLanguage()
   const { filters, change, active } = useFilters()
+  const [alerting, setAlerting] = useState(false)
 
   const overview = useQuery({
     queryKey: ['overview'],
@@ -46,7 +48,7 @@ export default function Tenders() {
               <button
                 type="button"
                 onClick={() => change({ q: '', kind: '', region: '', max: '', days: '' })}
-                className={link}
+                className="link min-h-11"
               >
                 {t.form.clear}
               </button>
@@ -64,6 +66,24 @@ export default function Tenders() {
               </p>
             )}
           </div>
+          <div className="flex flex-wrap gap-x-6 text-[0.9375rem]">
+            {overview.data?.alerts && (
+              <button
+                type="button"
+                aria-expanded={alerting}
+                onClick={() => setAlerting(!alerting)}
+                className="link min-h-11"
+              >
+                {t.alert.link}
+              </button>
+            )}
+            {overview.data?.assistant && (
+              <Link to="/ask" className="link min-h-11 content-center">
+                {t.ask.link}
+              </Link>
+            )}
+          </div>
+          {alerting && <NewAlert key={JSON.stringify(filters)} filters={filters} />}
         </div>
       </section>
 
@@ -94,7 +114,7 @@ export default function Tenders() {
           {tenders.isError && (
             <>
               <p role="alert">{t.list.problem}</p>
-              <button type="button" onClick={() => tenders.refetch()} className={link}>
+              <button type="button" onClick={() => tenders.refetch()} className="link min-h-11">
                 {t.list.retry}
               </button>
             </>
@@ -103,7 +123,7 @@ export default function Tenders() {
           {page && page.without_value > 0 && (
             <>
               <p>{t.list.withoutValue(page.without_value)}</p>
-              <button type="button" onClick={() => change({ max: '' })} className={link}>
+              <button type="button" onClick={() => change({ max: '' })} className="link min-h-11">
                 {t.list.anyValue}
               </button>
             </>
@@ -113,7 +133,7 @@ export default function Tenders() {
               type="button"
               disabled={tenders.isFetchingNextPage}
               onClick={() => tenders.fetchNextPage()}
-              className={link}
+              className="link min-h-11"
             >
               {tenders.isFetchingNextPage ? t.list.loading : t.list.more}
             </button>

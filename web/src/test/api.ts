@@ -1,4 +1,13 @@
-import type { Overview, Tender, TenderDetail } from '../api'
+import type {
+  Alert,
+  AnswerEvent,
+  Evaluation,
+  Finding,
+  Overview,
+  Tender,
+  TenderDetail,
+  TenderDocument,
+} from '../api'
 
 export const NOW = new Date('2026-12-29T15:00:00Z')
 
@@ -32,6 +41,85 @@ export const detail = (changes: Partial<TenderDetail> = {}): TenderDetail => ({
   ...changes,
 })
 
+export const finding = (changes: Partial<Finding> = {}): Finding => ({
+  topic: 'turnover',
+  answer: 'Almeno 720.000 euro.',
+  page: 8,
+  quote: 'un fatturato globale non inferiore a € 720.000,00',
+  ...changes,
+})
+
+export const rules = (changes: Partial<TenderDocument> = {}): TenderDocument => ({
+  id: 'rules',
+  tender_id: 'digital-twin',
+  name: 'disciplinare.pdf',
+  status: 'ready',
+  problem: null,
+  pages: 34,
+  findings: [finding(), finding({ topic: 'visit', answer: null, page: null, quote: null })],
+  other_deadline: null,
+  ...changes,
+})
+
+const measured = { date: '2026-12-29', model: 'some-model' }
+
+export const evaluation: Evaluation = {
+  search: {
+    ...measured,
+    queries: 63,
+    found: {
+      words: { first: 0.71, among_five: 0.9 },
+      meaning: { first: 0.68, among_five: 0.89 },
+      both: { first: 0.76, among_five: 0.94 },
+    },
+  },
+  topics: {
+    ...measured,
+    answers: [
+      {
+        document: 'a',
+        held_out: false,
+        topic: 'visit',
+        verdict: 'right',
+        answer: 'No.',
+        expected: 'No.',
+      },
+      {
+        document: 'b',
+        held_out: true,
+        topic: 'team',
+        verdict: 'invented',
+        answer: 'Due.',
+        expected: null,
+      },
+    ],
+  },
+  questions: {
+    ...measured,
+    tenders: 105,
+    answers: [
+      {
+        about: 'tenders',
+        held_out: false,
+        question: 'Quante gare nel Lazio?',
+        document: null,
+        answer: '39 [1].',
+        expected: '39.',
+        right: true,
+      },
+      {
+        about: 'document',
+        held_out: true,
+        question: 'Quanto dura?',
+        document: 'a',
+        answer: '12 mesi.',
+        expected: '24 mesi.',
+        right: false,
+      },
+    ],
+  },
+}
+
 /** Answers like the real API. A test can change what it knows, or take it down. */
 export function fakeApi() {
   const api = {
@@ -48,13 +136,43 @@ export function fakeApi() {
       open: 3,
       kinds: { development: 2, support: 1 },
       regions: { ITC1: 1, ITI4: 2 },
+      assistant: true,
+      alerts: true,
     } as Overview,
+    documents: [] as TenderDocument[],
+    upload: rules(),
+    events: [] as AnswerEvent[],
+    alert: undefined as Alert | undefined,
+    evaluation: evaluation as Evaluation | undefined,
+    refuse: 0,
     down: false,
     searches: [] as Record<string, string>[],
+    sent: [] as { path: string; body: unknown }[],
 
-    async fetch(address: string) {
+    async fetch(address: string, { method = 'GET', body }: RequestInit = {}) {
       if (api.down) throw new TypeError('Failed to fetch')
       const url = new URL(address, 'http://localhost')
+      const path = url.pathname.replace('/api/v1', '')
+      if (method !== 'GET') {
+        api.sent.push({
+          path: `${method} ${path}${url.search}`,
+          body: typeof body === 'string' ? JSON.parse(body) : body,
+        })
+        if (api.refuse) return new Response('Refused', { status: api.refuse })
+      }
+      if (path === '/evaluation' && api.evaluation) return Response.json(api.evaluation)
+      if (path === '/ask') {
+        return new Response(api.events.map((event) => `${JSON.stringify(event)}\n`).join(''))
+      }
+      if (path.endsWith('/documents')) {
+        api.documents.push(api.upload)
+        return Response.json(api.upload, { status: 201 })
+      }
+      if (path.startsWith('/alerts') && method !== 'GET') return new Response(null, { status: 204 })
+      if (path.startsWith('/alerts/') && api.alert) return Response.json(api.alert)
+      const document = api.documents.find(({ id }) => path === `/documents/${id}`)
+      if (document && method === 'DELETE') return new Response(null, { status: 204 })
+      if (document) return Response.json(document)
       if (url.pathname === '/api/v1/overview') return Response.json(api.overview)
       if (url.pathname === '/api/v1/tenders') {
         api.searches.push(Object.fromEntries(url.searchParams))

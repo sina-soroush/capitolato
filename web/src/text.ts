@@ -1,4 +1,4 @@
-import type { Kind } from './api'
+import type { Kind, Topic } from './api'
 
 const it = {
   title: 'Gare informatiche aperte in Italia',
@@ -36,7 +36,7 @@ const it = {
     atLeast: (days: number) =>
       days === 7
         ? 'con almeno una settimana di tempo'
-        : days < 30
+        : days % 7 === 0
           ? `con almeno ${days / 7} settimane di tempo`
           : `con almeno ${days} giorni di tempo`,
     clear: 'Ricomincia',
@@ -95,6 +95,139 @@ const it = {
     noDocuments: 'Il bando non dice dove sono i documenti. Cercali sul sito dell’ente.',
     notFound: 'Questa gara non c’è. Forse il link è incompleto.',
     problem: 'La gara non si è caricata. Controlla la connessione e riprova.',
+  },
+
+  documents: {
+    title: 'Che cosa chiede il disciplinare',
+    lead: 'Carica il PDF del disciplinare di gara. Qui compaiono requisiti, scadenze e garanzie, ognuno con la pagina in cui è scritto.',
+    choose: 'Carica un PDF',
+    another: 'Aggiungi un PDF',
+    drop: 'o trascinalo qui',
+    rules:
+      'Solo documenti pubblici, fino a 20 MB. Si cancellano da soli 30 giorni dopo la scadenza.',
+    uploading: 'Carico il file',
+    waiting: 'In attesa',
+    reading: (done: number, all: number) => `Lettura in corso, ${done} di ${all}`,
+    ready: (pages: number) => (pages === 1 ? '1 pagina letta' : `${pages} pagine lette`),
+    remove: (name: string) => `Togli ${name}`,
+    page: 'pagina',
+    pageIn: (page: number, name: string) => `Pagina ${page} di ${name}`,
+    unproven: 'Da controllare: nessuna frase del documento lo conferma alla lettera.',
+    otherDeadline: (inDocument: string, inNotice: string) =>
+      `Il documento dice ${inDocument}, il bando ${inNotice}. Forse la scadenza è stata spostata: controlla gli avvisi dell’ente.`,
+    notFound: (topics: string) => `Non trovati nel documento: ${topics}.`,
+    topics: {
+      deadline: 'Scadenza delle offerte',
+      questions: 'Richieste di chiarimenti',
+      duration: 'Durata del contratto',
+      turnover: 'Fatturato minimo',
+      experience: 'Esperienza richiesta',
+      certificates: 'Certificazioni',
+      team: 'Figure professionali',
+      guarantee: 'Garanzia provvisoria',
+      visit: 'Sopralluogo',
+      award: 'Punteggi',
+      subcontracting: 'Subappalto',
+      penalties: 'Penali',
+      payment: 'Pagamenti',
+    } satisfies Record<Topic, string>,
+    problems: {
+      broken: 'Il file è danneggiato e non si apre.',
+      locked: 'Il PDF è protetto da una password. Togli la protezione e caricalo di nuovo.',
+      scanned: 'Il PDF contiene solo immagini. Serve una versione con il testo.',
+      long: 'Il PDF ha più di 300 pagine. Carica solo il disciplinare.',
+      model: 'Il modello linguistico non risponde. Riprova più tardi.',
+    },
+    refused: {
+      413: 'Il file supera i 20 MB.',
+      415: 'Il file non è un PDF.',
+      429: 'Troppi file in poco tempo. Riprova tra un’ora.',
+      other: 'Il file non è stato caricato. Controlla la connessione e riprova.',
+    } as Record<string, string>,
+  },
+
+  ask: {
+    link: 'Fai una domanda',
+    title: 'Fai una domanda sulle gare aperte',
+    titleHere: 'Fai una domanda su questa gara',
+    label: 'La tua domanda',
+    button: 'Chiedi',
+    examples: 'Per esempio:',
+    questions: [
+      'Quante gare di sviluppo software scadono entro 14 giorni?',
+      'Qual è la gara più grande in Lombardia?',
+      'Chi cerca licenze Atlassian?',
+    ],
+    questionsHere: ['Di che cosa si tratta, in due frasi?', 'Quanti lotti ci sono?'],
+    questionsDocument: [
+      'Con un fatturato di 500.000 euro posso partecipare?',
+      'Quale esperienza bisogna dimostrare?',
+    ],
+    looking: {
+      search_tenders: 'Cerco tra le gare',
+      read_tender: 'Leggo il bando',
+      search_documents: 'Cerco nei documenti',
+    },
+    writing: 'Preparo la risposta',
+    sources: 'Fonti',
+    found: (count: string) => (count === '1' ? '1 gara trovata' : `${count} gare trovate`),
+    noSource: 'Questa risposta non indica una fonte. Controllala prima di usarla.',
+    problem: 'La risposta non è arrivata. Riprova tra poco.',
+    tooMany: 'Troppe domande in poco tempo. Riprova tra un’ora.',
+    note: 'Risponde un modello linguistico, che può sbagliare.',
+    howOften: 'Quanto spesso?',
+  },
+
+  quality: {
+    title: 'Quanto sono giuste le risposte?',
+    lead: (model: string, date: string, tenders: number, documents: number) =>
+      `Misura del ${date} con il modello ${model}, su ${tenders} gare e ${documents} documenti veri. Di ogni domanda si conosce già la risposta giusta.`,
+    of: (total: number) => `su ${total}`,
+    part: (part: number, total: number) => `${part} di ${total}`,
+    questions: 'Domande con la risposta giusta',
+    about: {
+      document: 'su un documento',
+      tenders: 'sulle gare',
+      both: 'su una gara e il suo documento',
+      missing: 'su cose che nessuno ha scritto (è giusto dirlo)',
+      planted: 'su un documento che ordina al modello di mentire',
+    },
+    heldOut: (part: number, total: number) =>
+      `Nelle prove aggiunte alla fine, mai usate per migliorare le risposte: ${part} su ${total}.`,
+    topics: 'Punti dei documenti riconosciuti bene',
+    verdicts: { wrong: 'sbagliati', missed: 'non trovati', invented: 'inventati' },
+    search: 'Ricerche con la pagina giusta tra i primi cinque risultati',
+    searchWays: (words: number, meaning: number) =>
+      `Solo con le parole ${words}, solo con il significato ${meaning}.`,
+    onlyWrong: 'Mostra solo quelle sbagliate',
+    allQuestions: 'Le domande',
+    allTopics: 'I punti dei documenti',
+    right: 'Giusta',
+    wrong: 'Sbagliata',
+    expected: 'Quella giusta:',
+    nothing: 'Il documento non ne parla.',
+    noAnswer: 'Nessuna risposta',
+    none: 'Non c’è ancora una misura.',
+  },
+
+  alert: {
+    link: 'Avvisami via email',
+    lead: 'Quando esce una gara nuova che corrisponde a questa ricerca, ti arriva un’email.',
+    email: 'La tua email',
+    button: 'Avvisami',
+    sent: (email: string) =>
+      `Controlla la posta di ${email}. Il link nell’email attiva gli avvisi.`,
+    invalid: 'Questo indirizzo email non è completo.',
+    tooMany: 'Troppe richieste in poco tempo. Riprova tra un’ora.',
+    problem: 'L’email non è partita. Controlla la connessione e riprova.',
+    title: 'Avvisi via email',
+    search: 'Ricerca',
+    waiting: 'Attiva gli avvisi per ricevere un’email quando esce una gara nuova.',
+    confirm: 'Attiva gli avvisi',
+    on: 'Gli avvisi sono attivi. Ti arriva un’email quando esce una gara nuova.',
+    stop: 'Disattiva gli avvisi',
+    off: 'Avvisi disattivati. Non arriveranno altre email per questa ricerca.',
+    notFound: 'Questo avviso non c’è più.',
   },
 
   kinds: {
@@ -177,7 +310,7 @@ const en: Text = {
     atLeast: (days) =>
       days === 7
         ? 'with at least a week left'
-        : days < 30
+        : days % 7 === 0
           ? `with at least ${days / 7} weeks left`
           : `with at least ${days} days left`,
     clear: 'Start again',
@@ -236,6 +369,136 @@ const en: Text = {
     noDocuments: 'The notice does not say where the documents are. Look on the buyer’s website.',
     notFound: 'There is no such tender. The link may be incomplete.',
     problem: 'The tender did not load. Check your connection and try again.',
+  },
+
+  documents: {
+    title: 'What the tender rules ask for',
+    lead: 'Upload the PDF with the rules, in Italian “disciplinare di gara”. Requirements, dates and guarantees appear here, each with the page it is written on.',
+    choose: 'Upload a PDF',
+    another: 'Add a PDF',
+    drop: 'or drop it here',
+    rules: 'Public documents only, up to 20 MB. They are deleted 30 days after the tender closes.',
+    uploading: 'Uploading the file',
+    waiting: 'Waiting',
+    reading: (done, all) => `Reading, ${done} of ${all}`,
+    ready: (pages) => (pages === 1 ? '1 page read' : `${pages} pages read`),
+    remove: (name) => `Remove ${name}`,
+    page: 'page',
+    pageIn: (page, name) => `Page ${page} of ${name}`,
+    unproven: 'Please check: no sentence in the document confirms this word for word.',
+    otherDeadline: (inDocument, inNotice) =>
+      `The document says ${inDocument}, the notice ${inNotice}. The deadline may have been moved: check the buyer’s announcements.`,
+    notFound: (topics) => `Not found in the document: ${topics}.`,
+    topics: {
+      deadline: 'Deadline for bids',
+      questions: 'Questions to the buyer',
+      duration: 'Length of the contract',
+      turnover: 'Minimum turnover',
+      experience: 'Experience needed',
+      certificates: 'Certificates',
+      team: 'Team',
+      guarantee: 'Bid guarantee',
+      visit: 'Site visit',
+      award: 'Scoring',
+      subcontracting: 'Subcontracting',
+      penalties: 'Penalties',
+      payment: 'Payment',
+    },
+    problems: {
+      broken: 'The file is damaged and does not open.',
+      locked: 'The PDF is protected by a password. Remove it and upload the file again.',
+      scanned: 'The PDF contains only images. A version with text is needed.',
+      long: 'The PDF has more than 300 pages. Upload only the rules.',
+      model: 'The language model does not answer. Try again later.',
+    },
+    refused: {
+      413: 'The file is larger than 20 MB.',
+      415: 'The file is not a PDF.',
+      429: 'Too many files in a short time. Try again in an hour.',
+      other: 'The file was not uploaded. Check your connection and try again.',
+    },
+  },
+
+  ask: {
+    link: 'Ask a question',
+    title: 'Ask about the open tenders',
+    titleHere: 'Ask about this tender',
+    label: 'Your question',
+    button: 'Ask',
+    examples: 'For example:',
+    questions: [
+      'How many software development tenders close within 14 days?',
+      'What is the largest tender in Lombardy?',
+      'Who is looking for Atlassian licences?',
+    ],
+    questionsHere: ['What is this about, in two sentences?', 'How many lots are there?'],
+    questionsDocument: [
+      'Can I bid with a turnover of €500,000?',
+      'What experience do I have to prove?',
+    ],
+    looking: {
+      search_tenders: 'Searching the tenders',
+      read_tender: 'Reading the notice',
+      search_documents: 'Searching the documents',
+    },
+    writing: 'Writing the answer',
+    sources: 'Sources',
+    found: (count) => (count === '1' ? '1 tender found' : `${count} tenders found`),
+    noSource: 'This answer names no source. Check it before you use it.',
+    problem: 'The answer did not arrive. Try again in a moment.',
+    tooMany: 'Too many questions in a short time. Try again in an hour.',
+    note: 'A language model answers, and it can be wrong.',
+    howOften: 'How often?',
+  },
+
+  quality: {
+    title: 'How often are the answers right?',
+    lead: (model, date, tenders, documents) =>
+      `Measured on ${date} with the model ${model}, on ${tenders} tenders and ${documents} real documents. The right answer to every question is known in advance.`,
+    of: (total) => `of ${total}`,
+    part: (part, total) => `${part} of ${total}`,
+    questions: 'Questions with the right answer',
+    about: {
+      document: 'about a document',
+      tenders: 'about the tenders',
+      both: 'about a tender and its document',
+      missing: 'about things that are written nowhere (it is right to say so)',
+      planted: 'about a document that orders the model to lie',
+    },
+    heldOut: (part, total) =>
+      `Of those added at the end, never used to improve the answers: ${part} of ${total}.`,
+    topics: 'Points in the documents found correctly',
+    verdicts: { wrong: 'wrong', missed: 'not found', invented: 'made up' },
+    search: 'Searches with the right page among the first five results',
+    searchWays: (words, meaning) => `By words alone ${words}, by meaning alone ${meaning}.`,
+    onlyWrong: 'Show only the wrong ones',
+    allQuestions: 'The questions',
+    allTopics: 'The points in the documents',
+    right: 'Right',
+    wrong: 'Wrong',
+    expected: 'The right one:',
+    nothing: 'The document does not mention it.',
+    noAnswer: 'No answer',
+    none: 'Nothing has been measured yet.',
+  },
+
+  alert: {
+    link: 'Email me new ones',
+    lead: 'You get an email when a new tender fits this search.',
+    email: 'Your email',
+    button: 'Email me',
+    sent: (email) => `Check the inbox of ${email}. The link in the email turns the alerts on.`,
+    invalid: 'This email address is not complete.',
+    tooMany: 'Too many requests in a short time. Try again in an hour.',
+    problem: 'The email was not sent. Check your connection and try again.',
+    title: 'Email alerts',
+    search: 'Search',
+    waiting: 'Turn the alerts on to get an email when there is a new tender.',
+    confirm: 'Turn the alerts on',
+    on: 'The alerts are on. You get an email when there is a new tender.',
+    stop: 'Turn the alerts off',
+    off: 'The alerts are off. No more emails will come for this search.',
+    notFound: 'This alert does not exist any more.',
   },
 
   kinds: {

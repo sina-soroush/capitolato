@@ -7,13 +7,13 @@ export default function Footer() {
       <div className="col-start-2 max-w-[70ch] px-4 py-8 md:px-6">
         <p>
           {footer.before}
-          <a href="https://ted.europa.eu" className="text-pencil underline">
+          <a href="https://ted.europa.eu" className="link">
             {footer.source}
           </a>
           {footer.after}
         </p>
         <p className="mt-2">
-          <a href="https://github.com/sina-soroush/capitolato" className="text-pencil underline">
+          <a href="https://github.com/sina-soroush/capitolato" className="link">
             {footer.code}
           </a>
         </p>

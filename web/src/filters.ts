@@ -8,6 +8,8 @@ export const DAYS = ['7', '14', '21', '30']
 const oneOf = <T extends string>(value: string | null, allowed: readonly T[]): T | '' =>
   allowed.find((one) => one === value) ?? ''
 
+const amount = (value: string | null) => (/^[1-9]\d{0,8}$/.test(value ?? '') ? value! : '')
+
 /** The filters live in the address, so that a search can be shared or bookmarked. */
 export function useFilters() {
   const [params, setParams] = useSearchParams()
@@ -16,8 +18,8 @@ export function useFilters() {
     q: params.get('q') ?? '',
     kind: oneOf<Kind>(params.get('kind'), KINDS),
     region: oneOf(params.get('region'), Object.keys(text.it.regions)),
-    max: oneOf(params.get('max'), MAX_VALUES),
-    days: oneOf(params.get('days'), DAYS),
+    max: amount(params.get('max')),
+    days: Number(params.get('days')) > 365 ? '' : amount(params.get('days')),
   }
 
   const change = (changes: Partial<Filters>) => {
