@@ -16,7 +16,7 @@ from sqlalchemy import (
     func,
     select,
 )
-from sqlalchemy.dialects.postgresql import ARRAY, TSVECTOR
+from sqlalchemy.dialects.postgresql import ARRAY, JSONB, TSVECTOR
 from sqlalchemy.orm import (
     DeclarativeBase,
     Mapped,
@@ -67,6 +67,7 @@ class Tender(Base):
 
     documents_url: Mapped[str | None]
     submission_url: Mapped[str | None]
+    added_at: Mapped[datetime] = mapped_column(server_default=func.now())
 
     search: Mapped[str] = mapped_column(
         TSVECTOR,
@@ -170,3 +171,22 @@ class Finding(Base):
     page: Mapped[int | None]
     # The sentence in the document that proves the answer. Without it, somebody has to check.
     quote: Mapped[str | None]
+
+
+class Alert(Base):
+    """A saved search. The id is secret: whoever has the link can stop the emails."""
+
+    __tablename__ = "alerts"
+
+    id: Mapped[UUID] = mapped_column(primary_key=True, default=uuid4)
+    email: Mapped[str] = mapped_column(index=True)
+    language: Mapped[str]
+    filters: Mapped[dict] = mapped_column(JSONB)
+    created_at: Mapped[datetime] = mapped_column(server_default=func.now())
+    confirmed_at: Mapped[datetime | None]
+    # Tenders that were added after this moment are news.
+    checked_at: Mapped[datetime] = mapped_column(server_default=func.now())
+
+    @property
+    def confirmed(self) -> bool:
+        return self.confirmed_at is not None

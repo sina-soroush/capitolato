@@ -115,4 +115,5 @@ def get_overview(db: Db, now: Now) -> Overview:
         kinds=dict(db.execute(kinds).all()),
         regions=dict(db.execute(regions).all()),
         assistant=settings.has_model,
+        alerts=bool(settings.smtp_url),
     )

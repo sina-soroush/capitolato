@@ -8,7 +8,7 @@ from openai import OpenAIError
 from sqlalchemy import delete, func, insert, literal, select
 from sqlalchemy.orm import Session
 
-from app import llm
+from app import alerts, llm
 from app.checklist import TOPICS, look_up
 from app.config import settings
 from app.db import engine
@@ -20,7 +20,7 @@ log = logging.getLogger("worker")
 ATTEMPTS = 3
 SILENCE = timedelta(minutes=10)  # After this, whoever was reading a document has stopped.
 KEEP = timedelta(days=30)  # Documents are deleted this long after their tender has closed.
-ROUND = 300  # Every so many seconds it cleans up.
+ROUND = 300  # Every so many seconds it cleans up and looks whether an import brought news.
 
 
 def claim(db: Session) -> Document | None:
@@ -125,6 +125,9 @@ def forget_old_documents(db: Session) -> None:
 
 def tidy_up(db: Session) -> None:
     forget_old_documents(db)
+    alerts.forget_unconfirmed(db)
+    if settings.smtp_url:
+        alerts.send_news(db)
 
 
 def main() -> None:

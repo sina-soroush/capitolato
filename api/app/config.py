@@ -15,6 +15,10 @@ class Settings(BaseSettings):
     llm_options: dict[str, Any] = {}
     embedding_model: str = ""
 
+    # smtp://user:password@host:port
+    smtp_url: str = ""
+    mail_from: str = "Capitolato <avvisi@capitolato.example>"
+
     @property
     def has_model(self) -> bool:
         return bool(self.llm_url and self.llm_model and self.embedding_model)

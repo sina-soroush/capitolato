@@ -27,7 +27,7 @@ Line = Annotated[str, AfterValidator(one_line)]
 
 
 class Filters(BaseModel):
-    """One search, the same for the website and the assistant."""
+    """One search, the same for the website, the assistant and the emails."""
 
     q: Line = Field("", max_length=200, description="Words to look for")
     kind: Kind | None = None
@@ -106,8 +106,9 @@ class Overview(BaseModel):
     open: int
     kinds: dict[Kind, int]
     regions: dict[str, int]
-    # Documents and questions need a language model.
+    # What this installation can do. Both need settings of their own.
     assistant: bool
+    alerts: bool
 
 
 class FindingDetail(FromRow):

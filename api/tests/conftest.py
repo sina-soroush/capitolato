@@ -23,6 +23,7 @@ NOW = datetime(2026, 12, 29, 15, tzinfo=UTC)
 def nothing_set_up(monkeypatch):
     """The tests do not depend on your .env. They set up what they need themselves."""
     monkeypatch.setattr(settings, "site_url", "http://localhost:5173")
+    monkeypatch.setattr(settings, "smtp_url", "")
     monkeypatch.setattr(settings, "llm_url", "")
 
 

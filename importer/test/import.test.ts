@@ -41,8 +41,10 @@ describe('importTenders', () => {
     expect(await everything()).toEqual(before)
   })
 
-  it('replaces a tender when a correction is published', async () => {
+  it('replaces a tender when a correction is published, but not as a new one', async () => {
+    const added_at = new Date('2026-12-01T06:00:00Z')
     await run([notice('905914-2026')])
+    await db('tenders').update({ added_at })
 
     const counts = await run([
       notice('905914-2026', {
@@ -55,7 +57,11 @@ describe('importTenders', () => {
     expect(counts).toMatchObject({ added: 0, changed: 1 })
     const { tenders, lots } = await everything()
     expect(tenders).toHaveLength(1)
-    expect(tenders[0]).toMatchObject({ publication_number: '1200-2027', value: '1875390.66' })
+    expect(tenders[0]).toMatchObject({
+      publication_number: '1200-2027',
+      value: '1875390.66',
+      added_at,
+    })
     expect(lots).toHaveLength(1)
   })
 
