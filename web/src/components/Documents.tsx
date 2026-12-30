@@ -186,7 +186,7 @@ function Row({ finding, document, name, named, note }: RowProps) {
         {quote ? (
           <blockquote
             lang="it"
-            className="mt-2 line-clamp-6 max-w-[68ch] text-[0.9375rem]/6 text-soft xl:mt-6"
+            className="mt-2 line-clamp-6 max-w-[68ch] text-[0.9375rem]/6 text-soft xl:mt-6 xl:self-start"
           >
             {quote}
           </blockquote>
