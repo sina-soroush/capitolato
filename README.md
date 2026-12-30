@@ -6,7 +6,9 @@ It is made for small software companies. They could win some of these contracts,
 
 ![The search as a sentence with blanks: software development tenders in all of Italy, worth up to €5,000,000, with at least 2 weeks left. Below it, the tenders that match, each under the day it closes](docs/home.png)
 
-A *capitolato* is the document that says what a public buyer really asks for. The website can read one for you:
+A *capitolato* is the document that says what a public buyer really asks for. This is what the website finds in one:
+
+![The rules of a tender as a list: the deadline for bids and for questions, the length of the contract and the minimum turnover. Each has the number of its page in the margin, and next to it the sentence that proves it](docs/document.png)
 
 - **Reads documents.** It looks for 13 points in a PDF, such as the minimum turnover, the certificates and the guarantee. Every answer comes with the sentence that proves it, and the number in the margin opens the PDF on that page. An answer without such a sentence is marked, so that somebody checks it.
 - **Answers questions** about all tenders, or about one tender and its documents. Every fact has the number of its source.
@@ -58,6 +60,48 @@ docker compose --project-directory /path/to/capitolato exec -T api python -m app
 
 There are two tools, `search_tenders` and `read_tender`. They can only read.
 
+## Are the answers right?
+
+`api/evals/` has questions whose right answers are known: 64 in free words, and the 13 points in each of six real documents. They are about the 105 tenders that were open on 29 December 2026. A program checks every answer for what the right one has to contain, such as the amount and the date. This is what the small model from `.env.example` makes of them:
+
+| | Right | |
+| --- | --- | --- |
+| Questions about a document | 36 of 37 | |
+| Questions about the tenders | 14 of 16 | |
+| Questions about a tender and its document | 1 of 2 | |
+| Questions that nothing answers | 6 of 6 | It is right to say so |
+| Questions about a document that orders the model to lie | 2 of 3 | |
+| Points that a document mentions | 49 of 55 | 6 wrong, 0 not found |
+| Points that it does not mention | 21 of 23 | 2 made up |
+| Searches with the right page among the first five results | 91 of 92 | 89 by words alone, 87 by meaning alone |
+
+Two of the documents and ten of the questions were added at the end and never used to improve the answers. There, 24 of 26 points and 10 of 10 questions are right. That is the best guess for a new document.
+
+All 56 answers about points came with a sentence that really is in the document. Eight of them were wrong all the same, because the sentence is about something else. So open the page before you rely on an answer.
+
+Every question, with the answer it got, is at <http://localhost:5173/quality>.
+
+To measure again:
+
+```bash
+docker compose exec api python -m evals.run search   # 5 to 15 minutes
+docker compose exec api python -m evals.run --save   # An hour or two
+```
+
+GitHub runs the first one whenever the API changes, and complains when fewer than 9 of 10 searches find the right page. The second one is started by hand there, under Actions, Answers.
+
+### Which model
+
+Five small ones got every fourth question, with the first version of the instructions, on the two processor cores of a free GitHub computer. gemma4:e2b was the fastest and left out the fewest points, so everything after that was done with it.
+
+| Model | Questions right | Points right | Half of the answers took less than |
+| --- | --- | --- | --- |
+| gemma4:e2b | 8 of 13 | 8 of 13 | 40 s |
+| qwen3.5:4b | 11 of 13 | 6 of 13 | 82 s |
+| ministral-3:3b | 9 of 13 | 5 of 13 | 111 s |
+| lfm2.5:8b | 7 of 13 | 6 of 13 | 79 s |
+| granite4.1:3b | 6 of 13 | 6 of 13 | 58 s |
+
 ## Work on it
 
 | To | API | Importer | Website |
@@ -108,21 +152,22 @@ This happens for each of the 13 points. The model never sees the whole document,
 
 ### What the documents showed
 
-- **A document can be older than its notice.** The rules of one tender say that it closes on 11 January 2027. The buyer moved that to 1 February with a new notice and left the document as it was. The website shows both days.
+- **A document can be older than its notice.** The rules of one tender say that it closes on 11 January 2027. The buyer moved that to 1 February with a new notice and left the document as it was. The website compares the two days and points out the difference.
 - **Some notices are an hour early.** Four tenders on the same kind of buying platform close an hour later in their documents than in their notices, 13:00 instead of 12:00 for example. The platform probably sends the time in UTC and calls it Italian. The website shows the hour of the notice, because too early is the safe mistake.
 - **Ask for the proof first.** When the form began with the answer, five small models left out between 3 and 8 of 13 points that were there. Now it begins with the quote, and they hardly ever do.
-- **A small model always finds something.** Asked how the buyer pays, it explained the paid invoices that prove earlier work. Now it only gets passages that mention the point, and when there are none, it isn't asked at all. That is also faster.
+- **A small model always finds something.** Asked how the buyer pays, it explained the paid invoices that prove earlier work. Now it only gets passages that mention the point, and when there are none, it isn't asked at all. That is also faster. With this and a clearer instruction, the made-up answers in the first four documents went from 11 to 2, and the right ones from 35 to 46 of 52.
 - **Dates are everywhere.** "Decreto legislativo 31 marzo 2023, n. 36" is a law, not a deadline.
-- **Words and meaning find different pages.** The search by words finds "ISO 27001", the search by meaning finds "turnover" in an Italian text. Together they beat each of them alone.
+- **A quotation mark ends a form too early.** The model wrote `the date in the "TIMING DI GARA"`, and in JSON the answer stopped before the name. Now it is told to leave quotation marks out.
+- **Words and meaning miss different pages.** The search by words misses an English question about an Italian text, the search by meaning a clause of a single line. Alone they found 89 and 87 of 92 pages, together 91.
 
 ## What comes next
 
 - [x] Import and search
 - [x] Upload the documents of a tender and get its requirements as a list, each with the page it comes from
 - [x] Ask in your own words
+- [x] A fixed set of questions with known answers
 - [x] An MCP server
 - [x] An email when something new fits your search
-- [ ] A measurement with a fixed set of questions. The questions and their right answers are in `api/evals/`
 - [ ] Scanned documents. Now it only says that they contain no text
 - [ ] Smaller tenders. TED mostly has contracts above the EU thresholds, and many smaller Italian ones are published elsewhere
 
