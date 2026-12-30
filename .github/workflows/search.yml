@@ -1,0 +1,26 @@
+name: Search
+
+# Does the search in the documents still find the right page? Comparing meanings takes up to a
+# quarter of an hour here, so this only runs when the API changes.
+on:
+  push:
+    branches: [main]
+    paths: ["api/**", ".github/workflows/search.yml"]
+  pull_request:
+    paths: ["api/**", ".github/workflows/search.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    name: Finding the right page
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - run: cp .env.example .env
+      - run: docker compose up --build --wait db ollama
+        env:
+          LLM_MODEL: "" # The search only needs the smaller model.
+      - run: docker compose run --rm api python -m evals.run search --at-least 0.9
